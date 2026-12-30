@@ -38,7 +38,7 @@ The demo uses an invented company, invented people and saved AI answers. It is n
 
 AI does only the part that needs language. The warnings and the options come from fixed rules, so they can be explained and tested.
 
-**What if the AI misses a line?** After each meeting note or email, the program manager can open the lines the AI did not use, except very short ones. A line with both a person and a date also appears in the next steps, with the question "Did the AI miss this line?" A rule whose task is not on the board is kept and shown too, until somebody says which task has to wait.
+**What if the AI misses a line?** After each meeting note or email, the program manager can open the lines the AI did not use, except very short ones. If the AI used only part of a line, the rest of it is not shown there yet. A line with both a person and a date also appears in the next steps, with the question "Did the AI miss this line?" A rule whose task is not on the board is kept and shown too, until somebody says which task has to wait.
 
 ## How it was tested
 

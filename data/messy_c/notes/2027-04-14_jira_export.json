@@ -1,0 +1,9 @@
+{"tickets":[
+{"id":"QM-101","summary":"External penetration test - tenant storage layer","assignee":"Priya Raman","due":"2027-04-09","status":"Done","blocked_by":[],"comment":{"by":"Priya Raman","text":"Final report attached, closing"}},
+{"id":"QM-140","summary":"Remediate storage isolation findings (3)","assignee":"Jonas Weil","due":"2027-04-23","status":"In progress","blocked_by":[],"comment":{"by":"Jonas Weil","text":"Cross-tenant listing needs a schema change, pushing the date"}},
+{"id":"QM-141","summary":"Restrict public access on logging bucket","assignee":"Jonas Weil","due":"2027-04-16","status":"Done","blocked_by":[],"comment":{"by":"Jonas Weil","text":"Locked down and verified"}},
+{"id":"QM-102","summary":"Cutover: first 12 tenants to hosted platform","assignee":"Oskar Lindqvist","due":"2027-04-20","status":"In progress","blocked_by":[],"comment":{"by":"Oskar Lindqvist","text":"Dry run scheduled, runbook in review"}},
+{"id":"QM-150","summary":"Wave 1 customer notification","assignee":"Lucia Ferrante","due":"2027-04-12","status":"Done","blocked_by":[],"comment":{"by":"Lucia Ferrante","text":"Sent Monday, two replies so far, both fine"}},
+{"id":"QM-110","summary":"Build offline evaluation set for answer quality","assignee":"Daniel Okoye","due":"2027-04-09","status":"Done","blocked_by":[],"comment":null},
+{"id":"QM-131","summary":"Shared prompt snippets repo for engineers","assignee":"Kasper Holm","due":"2027-04-22","status":"In progress","blocked_by":[],"comment":null}
+]}

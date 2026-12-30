@@ -1,0 +1,26 @@
+{
+"items":[
+{"id":"wave1_migration","phrases":["wave 1 customers moved mid march","no customer moves before","date fixed: Mon the 15th","still on for Monday 15th"],"owner":"Priya Natarajan","due":"2027-03-15","status":"open","initiative":"cloud_move"},
+{"id":"pentest_criticals","phrases":["pentest firm starts this wk","before pentest crits are closed","crit fixes done by 12th","T still thinks crits closed","realistic close is now Fri 19th"],"owner":"Tomas Berg","due":"2027-03-19","status":"open","initiative":"cloud_move"},
+{"id":"restore_test","phrases":["only after a full restore test","restore drill = Nils Aho","restore drill PASSED yesterday"],"owner":"Nils Aho","due":"2027-03-05","status":"done","initiative":"cloud_move"},
+{"id":"backup_shutdown","phrases":["Nils to switch them off","old backup hw goes off"],"owner":"Nils Aho","due":"2027-03-31","status":"open","initiative":"cloud_move"},
+{"id":"cost_dashboard","phrases":["cost dashboard for the cloud bill","cost dash waiting on tags","cost dashbord slips, now","Cost dashboard: few more days"],"owner":"Dev Kapoor","due":"2027-03-16","status":"open","initiative":"cloud_move"},
+{"id":"customer_mail","phrases":["send the heads-up mail","hannah's customer mail went out"],"owner":"Hannah Weiss","due":"2027-03-10","status":"done","initiative":"cloud_move"},
+{"id":"assistant_beta","phrases":["beta to pilot customers","beta waits for the golden","beta date moves 19th","beta stays 22nd"],"owner":"Lena Hoffmann","due":"2027-03-22","status":"open","initiative":"ai_assistant"},
+{"id":"golden_questions","phrases":["waits for the golden questions run","q set for the assistant","test sheet w/ the 200","Golden set run finished Wed"],"owner":"Dev Kapoor","due":"2027-03-10","status":"done","initiative":"ai_assistant"},
+{"id":"human_handoff_button","phrases":["\"talk to a human\" button","Talk-to-human button on track"],"owner":"Jonas Pfeiffer","due":"2027-03-17","status":"open","initiative":"ai_assistant"},
+{"id":"welcome_refresh","phrases":["new welcome text + avatar","welcome screen refresh"],"owner":"Jonas Pfeiffer","due":"2027-03-19","status":"open","initiative":"ai_assistant"},
+{"id":"agent_mode_rollout","phrases":["agent mode in the code tool","agent mode rollout: still aiming","gets agent mode before","pulling agent mode fwd","Agent mode went live"],"owner":"Marcus Oyelaran","due":"2027-03-11","status":"done","initiative":"ai_engineering"},
+{"id":"data_training","phrases":["did the data handling session","session = Sofia, proposed","data session now Thu","data handling training for the 18th"],"owner":"Sofia Ruiz","due":"2027-03-18","status":"open","initiative":"ai_engineering"},
+{"id":"licence_count","phrases":["count the tool licences","Licence count for the renewal"],"owner":null,"due":"2027-03-31","status":"open","initiative":"ai_engineering"}
+],
+"links":[["wave1_migration","pentest_criticals"],["agent_mode_rollout","data_training"],["assistant_beta","golden_questions"],["backup_shutdown","restore_test"]],
+"pushed_after_each_meeting":[
+[],
+[],
+[],
+[["agent_mode_rollout","data_training"]],
+[["agent_mode_rollout","data_training"],["wave1_migration","pentest_criticals"]]
+],
+"not_items":["voice mode for the AI assistant (parked, raised twice)","hosting in Asia (parked until at least Q3)","internal hackathon in May (idea, no decision)","ReviewBot trial on the payments repo (agreed then cancelled)","new ticketing tool (later)","fine-tuning an own model (not on roadmap)","recorded version of the data session (maybe later)","broken coffee machine","dog visit on Friday","lunch order for Thursday"]
+}

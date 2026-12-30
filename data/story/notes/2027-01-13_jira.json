@@ -1,0 +1,6 @@
+{"tickets": [
+ {"id": "SEC-41", "summary": "External security review of the cloud platform", "assignee": "Mira Vogt", "due": "2027-01-27", "status": "In progress", "blocked_by": [], "comment": {"by": "Mira Vogt", "text": "The outside testers are not available this week, new date is 27 January."}},
+ {"id": "SEC-44", "summary": "Replace shared admin passwords in the cloud accounts", "assignee": "Oskar Lindt", "due": "2027-01-15", "status": "In progress", "blocked_by": [], "comment": null},
+ {"id": "ENG-09", "summary": "Start AI coding tool with the billing team", "assignee": "Lena Hartwig", "due": "2027-01-18", "status": "To do", "blocked_by": [], "comment": null},
+ {"id": "ENG-12", "summary": "Security training for engineers on the AI coding tool", "assignee": "Lena Hartwig", "due": "2027-02-05", "status": "To do", "blocked_by": [], "comment": {"by": "Lena Hartwig", "text": "Moved from 22 January, nobody is waiting for it."}}
+]}

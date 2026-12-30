@@ -1,0 +1,2330 @@
+{
+ "model": "haiku",
+ "run": 2,
+ "when": "2026-12-30T14:54",
+ "score": {
+  "push_missed": [],
+  "push_false": [],
+  "fields_checked": 48,
+  "expected": 13,
+  "found": 12,
+  "missed": [
+   "backup_shutdown"
+  ],
+  "extra": [
+   "Full restore test of backups",
+   "ReviewBot trial on payments repo",
+   "Tags from finance for cost dashboard"
+  ],
+  "wrong_fields": [
+   "restore_test: due is 2027-03-31, should be 2027-03-05",
+   "restore_test: status is open, should be done",
+   "golden_questions: owner is Lena + Dev, should be Dev Kapoor",
+   "human_handoff_button: owner is JP, should be Jonas Pfeiffer",
+   "welcome_refresh: owner is jonas, should be Jonas Pfeiffer"
+  ],
+  "links_ok": false,
+  "links": [
+   [
+    "agent_mode_rollout",
+    "data_training"
+   ],
+   [
+    "assistant_beta",
+    "golden_questions"
+   ],
+   [
+    "cost_dashboard",
+    "cost-dashboard-finance-tags"
+   ],
+   [
+    "restore_test",
+    "restore-test"
+   ],
+   [
+    "wave1_migration",
+    "pentest_criticals"
+   ]
+  ],
+  "push_ok": true,
+  "pushed": [
+   [],
+   [],
+   [],
+   [
+    [
+     "agent_mode_rollout",
+     "data_training"
+    ]
+   ],
+   [
+    [
+     "wave1_migration",
+     "pentest_criticals"
+    ],
+    [
+     "agent_mode_rollout",
+     "data_training"
+    ]
+   ]
+  ]
+ },
+ "states": [
+  {
+   "meeting": {
+    "file": "2027-03-01_leadership-sync.md",
+    "date": "2027-03-01",
+    "name": "# Mon 1/3 leadership sync (my notes",
+    "notes": "# Mon 1/3 leadership sync (my notes, sorry for typos)\nthere: Priya Natarajan, Tomas Berg, Lena Hoffmann, Marcus Oyelaran, me\n- coffee machine on 3rd floor dead again. facilites knows\n- cloud: Priya wants wave 1 customers moved mid march, exact day fri\n- Tomas B: pentest firm starts this wk. HARD RULE no customer moves before pentest crits are closed. all agreed\n- old backup boxes: Nils to switch them off end of month, but only after a full restore test works\n- restore drill = Nils Aho, this week\n- AI asst: beta to pilot customers the 19th?? Lena says yes, 19th\n- beta waits for the golden questions run (Lena + Dev), no run no beta\n- Marcus: agent mode in the code tool for all eng, target 22nd\n- Lena floated voice mode for the asst. nice. not now\n- cost dashboard for the cloud bill - Dev Kapoor, by next Mon (8th)\n- M. asks if we shud host in Asia too. parked til Q3 at least\n"
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "cloud-wave1-move",
+      "title": "Move wave 1 customers to cloud",
+      "initiative": "cloud_move",
+      "owner": "Priya",
+      "date_text": "mid march",
+      "status": "open",
+      "quote": "cloud: Priya wants wave 1 customers moved mid march, exact day fri",
+      "depends_on": [
+       {
+        "key": "cloud-pentest",
+        "quote": "HARD RULE no customer moves before pentest crits are closed."
+       }
+      ]
+     },
+     {
+      "key": "cloud-pentest",
+      "title": "Cloud security pentest, critical findings closed",
+      "initiative": "cloud_move",
+      "owner": "Tomas B",
+      "date_text": null,
+      "status": "open",
+      "quote": "Tomas B: pentest firm starts this wk.",
+      "depends_on": []
+     },
+     {
+      "key": "backup-switch-off",
+      "title": "Switch off old backup boxes",
+      "initiative": "cloud_move",
+      "owner": "Nils",
+      "date_text": "end of month",
+      "status": "open",
+      "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works",
+      "depends_on": [
+       {
+        "key": "restore-test",
+        "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works"
+       }
+      ]
+     },
+     {
+      "key": "restore-test",
+      "title": "Full restore test of backups",
+      "initiative": "cloud_move",
+      "owner": "Nils Aho",
+      "date_text": "this week",
+      "status": "open",
+      "quote": "restore drill = Nils Aho, this week",
+      "depends_on": []
+     },
+     {
+      "key": "ai-assistant-beta",
+      "title": "AI assistant beta for pilot customers",
+      "initiative": "ai_assistant",
+      "owner": null,
+      "date_text": "the 19th",
+      "status": "open",
+      "quote": "AI asst: beta to pilot customers the 19th?? Lena says yes, 19th",
+      "depends_on": [
+       {
+        "key": "golden-questions-run",
+        "quote": "beta waits for the golden questions run (Lena + Dev), no run no beta"
+       }
+      ]
+     },
+     {
+      "key": "golden-questions-run",
+      "title": "Golden questions run for AI assistant",
+      "initiative": "ai_assistant",
+      "owner": "Lena + Dev",
+      "date_text": null,
+      "status": "open",
+      "quote": "beta waits for the golden questions run (Lena + Dev), no run no beta",
+      "depends_on": []
+     },
+     {
+      "key": "agent-mode-code-tool",
+      "title": "Agent mode in code tool for all engineers",
+      "initiative": "ai_engineering",
+      "owner": "Marcus",
+      "date_text": "22nd",
+      "status": "open",
+      "quote": "Marcus: agent mode in the code tool for all eng, target 22nd",
+      "depends_on": []
+     },
+     {
+      "key": "cloud-cost-dashboard",
+      "title": "Cloud bill cost dashboard",
+      "initiative": "cloud_move",
+      "owner": "Dev Kapoor",
+      "date_text": "next Mon (8th)",
+      "status": "open",
+      "quote": "cost dashboard for the cloud bill - Dev Kapoor, by next Mon (8th)",
+      "depends_on": []
+     }
+    ]
+   },
+   "problems": [
+    "'Move wave 1 customers to cloud': date 'mid march' is not clear.",
+    "'Switch off old backup boxes': date 'end of month' is not clear.",
+    "'Full restore test of backups': date 'this week' is not clear."
+   ],
+   "board": {
+    "cloud-wave1-move": {
+     "key": "cloud-wave1-move",
+     "title": "Move wave 1 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Priya Natarajan",
+     "due": null,
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": true,
+     "depends_on": [
+      {
+       "key": "cloud-pentest",
+       "quote": "HARD RULE no customer moves before pentest crits are closed.",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "cloud: Priya wants wave 1 customers moved mid march, exact day fri"
+      }
+     ]
+    },
+    "cloud-pentest": {
+     "key": "cloud-pentest",
+     "title": "Cloud security pentest, critical findings closed",
+     "initiative": "cloud_move",
+     "owner": "Tomas Berg",
+     "due": null,
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "Tomas B: pentest firm starts this wk."
+      }
+     ]
+    },
+    "backup-switch-off": {
+     "key": "backup-switch-off",
+     "title": "Switch off old backup boxes",
+     "initiative": "cloud_move",
+     "owner": "Nils Aho",
+     "due": null,
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": true,
+     "depends_on": [
+      {
+       "key": "restore-test",
+       "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works"
+      }
+     ]
+    },
+    "restore-test": {
+     "key": "restore-test",
+     "title": "Full restore test of backups",
+     "initiative": "cloud_move",
+     "owner": "Nils Aho",
+     "due": null,
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": true,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "restore drill = Nils Aho, this week"
+      }
+     ]
+    },
+    "ai-assistant-beta": {
+     "key": "ai-assistant-beta",
+     "title": "AI assistant beta for pilot customers",
+     "initiative": "ai_assistant",
+     "owner": null,
+     "due": "2027-03-19",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "golden-questions-run",
+       "quote": "beta waits for the golden questions run (Lena + Dev), no run no beta",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "AI asst: beta to pilot customers the 19th?? Lena says yes, 19th"
+      }
+     ]
+    },
+    "golden-questions-run": {
+     "key": "golden-questions-run",
+     "title": "Golden questions run for AI assistant",
+     "initiative": "ai_assistant",
+     "owner": "Lena + Dev",
+     "due": null,
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "beta waits for the golden questions run (Lena + Dev), no run no beta"
+      }
+     ]
+    },
+    "agent-mode-code-tool": {
+     "key": "agent-mode-code-tool",
+     "title": "Agent mode in code tool for all engineers",
+     "initiative": "ai_engineering",
+     "owner": "Marcus Oyelaran",
+     "due": "2027-03-22",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "Marcus: agent mode in the code tool for all eng, target 22nd"
+      }
+     ]
+    },
+    "cloud-cost-dashboard": {
+     "key": "cloud-cost-dashboard",
+     "title": "Cloud bill cost dashboard",
+     "initiative": "cloud_move",
+     "owner": "Dev Kapoor",
+     "due": "2027-03-08",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "cost dashboard for the cloud bill - Dev Kapoor, by next Mon (8th)"
+      }
+     ]
+    }
+   },
+   "pushed": [],
+   "watch": [
+    {
+     "key": "cloud-wave1-move",
+     "why": "Has to wait for 'Cloud security pentest, critical findings closed', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "cloud-wave1-move",
+     "why": "The latest date is unclear."
+    },
+    {
+     "key": "backup-switch-off",
+     "why": "Has to wait for 'Full restore test of backups', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "backup-switch-off",
+     "why": "The latest date is unclear."
+    },
+    {
+     "key": "restore-test",
+     "why": "The latest date is unclear."
+    },
+    {
+     "key": "ai-assistant-beta",
+     "why": "Has to wait for 'Golden questions run for AI assistant', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "ai-assistant-beta",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "at risk",
+    "ai_assistant": "at risk",
+    "ai_engineering": "on track"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-03-03_eng-tooling.md",
+    "date": "2027-03-03",
+    "name": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+    "notes": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO, Sofia Ruiz, Dev K, two folks from payments\n\n* agent mode rollout: still aiming 22.3. Marcus owns flipping the switch\n* Sofia: NOBODY gets agent mode before they did the data handling session. MO: fine, agreed\n* session = Sofia, proposed Thu 11th, recorded version later maybe\n* trial ReviewBot on payments repo from next week -> yes do it\n* ...actually no. 20 min later: legal terms unclear, ReviewBot trial is OFF\n* Dev: q set for the assistant at ~120 of 200 qs, on track for the 10th\n* someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)\n* idea: internal hackathon in may?? Sofia likes, no decision\n* Dev also: cost dash waiting on tags from finance, still says 8th\n* side: payments team dog visits friday, allergic ppl pls note\n"
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "agent-mode-code-tool",
+      "title": "Agent mode rollout in code tool",
+      "initiative": "ai_engineering",
+      "owner": "Marcus",
+      "date_text": "22.3",
+      "status": "open",
+      "quote": "agent mode rollout: still aiming 22.3. Marcus owns flipping the switch",
+      "depends_on": [
+       {
+        "key": "data-handling-session",
+        "quote": "Sofia: NOBODY gets agent mode before they did the data handling session."
+       }
+      ]
+     },
+     {
+      "key": "data-handling-session",
+      "title": "Data handling session before agent mode",
+      "initiative": "ai_engineering",
+      "owner": "Sofia",
+      "date_text": null,
+      "status": "open",
+      "quote": "session = Sofia, proposed Thu 11th, recorded version later maybe",
+      "depends_on": []
+     },
+     {
+      "key": "reviewbot-payments-trial",
+      "title": "ReviewBot trial on payments repo",
+      "initiative": "ai_engineering",
+      "owner": null,
+      "date_text": null,
+      "status": "dropped",
+      "quote": "...actually no. 20 min later: legal terms unclear, ReviewBot trial is OFF",
+      "depends_on": []
+     },
+     {
+      "key": "golden-questions-run",
+      "title": "Golden questions run for AI assistant",
+      "initiative": "ai_assistant",
+      "owner": "Dev",
+      "date_text": "the 10th",
+      "status": "open",
+      "quote": "Dev: q set for the assistant at ~120 of 200 qs, on track for the 10th",
+      "depends_on": []
+     },
+     {
+      "key": "count-tool-licences",
+      "title": "Count tool licences before renewal",
+      "initiative": "ai_engineering",
+      "owner": null,
+      "date_text": "31/3",
+      "status": "open",
+      "quote": "someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)",
+      "depends_on": []
+     },
+     {
+      "key": "cloud-cost-dashboard",
+      "title": "Cloud bill cost dashboard",
+      "initiative": "cloud_move",
+      "owner": "Dev",
+      "date_text": "8th",
+      "status": "open",
+      "quote": "Dev also: cost dash waiting on tags from finance, still says 8th",
+      "depends_on": [
+       {
+        "key": "cost-dashboard-finance-tags",
+        "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+       }
+      ]
+     },
+     {
+      "key": "cost-dashboard-finance-tags",
+      "title": "Tags from finance for cost dashboard",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": null,
+      "status": "open",
+      "quote": "Dev also: cost dash waiting on tags from finance, still says 8th",
+      "depends_on": []
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "cloud-wave1-move": {
+     "key": "cloud-wave1-move",
+     "title": "Move wave 1 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Priya Natarajan",
+     "due": null,
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": true,
+     "depends_on": [
+      {
+       "key": "cloud-pentest",
+       "quote": "HARD RULE no customer moves before pentest crits are closed.",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "cloud: Priya wants wave 1 customers moved mid march, exact day fri"
+      }
+     ]
+    },
+    "cloud-pentest": {
+     "key": "cloud-pentest",
+     "title": "Cloud security pentest, critical findings closed",
+     "initiative": "cloud_move",
+     "owner": "Tomas Berg",
+     "due": null,
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "Tomas B: pentest firm starts this wk."
+      }
+     ]
+    },
+    "backup-switch-off": {
+     "key": "backup-switch-off",
+     "title": "Switch off old backup boxes",
+     "initiative": "cloud_move",
+     "owner": "Nils Aho",
+     "due": null,
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": true,
+     "depends_on": [
+      {
+       "key": "restore-test",
+       "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works"
+      }
+     ]
+    },
+    "restore-test": {
+     "key": "restore-test",
+     "title": "Full restore test of backups",
+     "initiative": "cloud_move",
+     "owner": "Nils Aho",
+     "due": null,
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": true,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "restore drill = Nils Aho, this week"
+      }
+     ]
+    },
+    "ai-assistant-beta": {
+     "key": "ai-assistant-beta",
+     "title": "AI assistant beta for pilot customers",
+     "initiative": "ai_assistant",
+     "owner": null,
+     "due": "2027-03-19",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "golden-questions-run",
+       "quote": "beta waits for the golden questions run (Lena + Dev), no run no beta",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "AI asst: beta to pilot customers the 19th?? Lena says yes, 19th"
+      }
+     ]
+    },
+    "golden-questions-run": {
+     "key": "golden-questions-run",
+     "title": "Golden questions run for AI assistant",
+     "initiative": "ai_assistant",
+     "owner": "Lena + Dev",
+     "due": "2027-03-10",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "beta waits for the golden questions run (Lena + Dev), no run no beta"
+      },
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "Dev: q set for the assistant at ~120 of 200 qs, on track for the 10th"
+      }
+     ]
+    },
+    "agent-mode-code-tool": {
+     "key": "agent-mode-code-tool",
+     "title": "Agent mode in code tool for all engineers",
+     "initiative": "ai_engineering",
+     "owner": "Marcus Oyelaran",
+     "due": "2027-03-22",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "data-handling-session",
+       "quote": "Sofia: NOBODY gets agent mode before they did the data handling session.",
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "Marcus: agent mode in the code tool for all eng, target 22nd"
+      },
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "agent mode rollout: still aiming 22.3. Marcus owns flipping the switch"
+      }
+     ]
+    },
+    "cloud-cost-dashboard": {
+     "key": "cloud-cost-dashboard",
+     "title": "Cloud bill cost dashboard",
+     "initiative": "cloud_move",
+     "owner": "Dev Kapoor",
+     "due": "2027-03-08",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "cost-dashboard-finance-tags",
+       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th",
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "cost dashboard for the cloud bill - Dev Kapoor, by next Mon (8th)"
+      },
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+      }
+     ]
+    },
+    "data-handling-session": {
+     "key": "data-handling-session",
+     "title": "Data handling session before agent mode",
+     "initiative": "ai_engineering",
+     "owner": "Sofia Ruiz",
+     "due": null,
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "session = Sofia, proposed Thu 11th, recorded version later maybe"
+      }
+     ]
+    },
+    "reviewbot-payments-trial": {
+     "key": "reviewbot-payments-trial",
+     "title": "ReviewBot trial on payments repo",
+     "initiative": "ai_engineering",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "status": "dropped",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "...actually no. 20 min later: legal terms unclear, ReviewBot trial is OFF"
+      }
+     ]
+    },
+    "count-tool-licences": {
+     "key": "count-tool-licences",
+     "title": "Count tool licences before renewal",
+     "initiative": "ai_engineering",
+     "owner": null,
+     "due": "2027-03-31",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)"
+      }
+     ]
+    },
+    "cost-dashboard-finance-tags": {
+     "key": "cost-dashboard-finance-tags",
+     "title": "Tags from finance for cost dashboard",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+      }
+     ]
+    }
+   },
+   "pushed": [],
+   "watch": [
+    {
+     "key": "cloud-wave1-move",
+     "why": "Has to wait for 'Cloud security pentest, critical findings closed', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "cloud-wave1-move",
+     "why": "The latest date is unclear."
+    },
+    {
+     "key": "backup-switch-off",
+     "why": "Has to wait for 'Full restore test of backups', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "backup-switch-off",
+     "why": "The latest date is unclear."
+    },
+    {
+     "key": "restore-test",
+     "why": "The latest date is unclear."
+    },
+    {
+     "key": "ai-assistant-beta",
+     "why": "No owner yet."
+    },
+    {
+     "key": "agent-mode-code-tool",
+     "why": "Has to wait for 'Data handling session before agent mode', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "cloud-cost-dashboard",
+     "why": "Has to wait for 'Tags from finance for cost dashboard', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "count-tool-licences",
+     "why": "No owner yet."
+    },
+    {
+     "key": "cost-dashboard-finance-tags",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "at risk",
+    "ai_assistant": "at risk",
+    "ai_engineering": "at risk"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-03-05_cloud-move-checkin.md",
+    "date": "2027-03-05",
+    "name": "## Cloud move check-in",
+    "notes": "## Cloud move check-in, 5 March\nPriya / Tomas / Nils / Dev (Lena joined last 5 min)\n(Hannah Weiss out sick-ish, Sofia not here)\n\nWave 1\n- date fixed: Mon the 15th. first 12 customers move. PN owns\n- Hannah to send the heads-up mail to wave 1 custs by Wed 10th (she's not here, Priya will tell her)\n\nSecurity\n- pentesters began Wed, report ~9th. Tomas: crit fixes done by 12th, tight but ok\n\nOps\n- Nils: restore drill PASSED yesterday, 3h40. \n- so old backup hw goes off 31/3 as planned\n- cost dashbord slips, now the 12th (finance tags). nobody blocked\n\nAOB\n- Lena: beta date moves 19th -> Mon 22nd, pilot custs on holiday\n- Sofia msg'd: cant do the 11th, data session now Thu the 18th\n- Nils wants to try a new ticketing tool. later, not now\n"
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "cloud-wave1-move",
+      "title": "Move wave 1 customers to cloud",
+      "initiative": "cloud_move",
+      "owner": "PN",
+      "date_text": "Mon the 15th",
+      "status": "open",
+      "quote": "date fixed: Mon the 15th. first 12 customers move. PN owns",
+      "depends_on": []
+     },
+     {
+      "key": "wave1-heads-up-mail",
+      "title": "Send heads-up mail to wave 1 customers",
+      "initiative": "cloud_move",
+      "owner": "Hannah",
+      "date_text": "Wed 10th",
+      "status": "open",
+      "quote": "Hannah to send the heads-up mail to wave 1 custs by Wed 10th (she's not here, Priya will tell her)",
+      "depends_on": []
+     },
+     {
+      "key": "cloud-pentest",
+      "title": "Cloud security pentest, critical findings closed",
+      "initiative": "cloud_move",
+      "owner": "Tomas",
+      "date_text": "12th",
+      "status": "open",
+      "quote": "Tomas: crit fixes done by 12th, tight but ok",
+      "depends_on": []
+     },
+     {
+      "key": "restore-test",
+      "title": "Full restore test of backups",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": "yesterday",
+      "status": "done",
+      "quote": "Nils: restore drill PASSED yesterday, 3h40.",
+      "depends_on": []
+     },
+     {
+      "key": "backup-switch-off",
+      "title": "Switch off old backup boxes",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": "31/3",
+      "status": "open",
+      "quote": "so old backup hw goes off 31/3 as planned",
+      "depends_on": []
+     },
+     {
+      "key": "cloud-cost-dashboard",
+      "title": "Cloud bill cost dashboard",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": "12th",
+      "status": "open",
+      "quote": "cost dashbord slips, now the 12th (finance tags). nobody blocked",
+      "depends_on": []
+     },
+     {
+      "key": "ai-assistant-beta",
+      "title": "AI assistant beta for pilot customers",
+      "initiative": "ai_assistant",
+      "owner": "Lena",
+      "date_text": "Mon 22nd",
+      "status": "open",
+      "quote": "Lena: beta date moves 19th -> Mon 22nd, pilot custs on holiday",
+      "depends_on": []
+     },
+     {
+      "key": "data-handling-session",
+      "title": "Data handling session before agent mode",
+      "initiative": "ai_engineering",
+      "owner": null,
+      "date_text": "Thu the 18th",
+      "status": "open",
+      "quote": "Sofia msg'd: cant do the 11th, data session now Thu the 18th",
+      "depends_on": []
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "cloud-wave1-move": {
+     "key": "cloud-wave1-move",
+     "title": "Move wave 1 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Priya Natarajan",
+     "due": "2027-03-15",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "cloud-pentest",
+       "quote": "HARD RULE no customer moves before pentest crits are closed.",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "cloud: Priya wants wave 1 customers moved mid march, exact day fri"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "date fixed: Mon the 15th. first 12 customers move. PN owns"
+      }
+     ]
+    },
+    "cloud-pentest": {
+     "key": "cloud-pentest",
+     "title": "Cloud security pentest, critical findings closed",
+     "initiative": "cloud_move",
+     "owner": "Tomas Berg",
+     "due": "2027-03-12",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "Tomas B: pentest firm starts this wk."
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Tomas: crit fixes done by 12th, tight but ok"
+      }
+     ]
+    },
+    "backup-switch-off": {
+     "key": "backup-switch-off",
+     "title": "Switch off old backup boxes",
+     "initiative": "cloud_move",
+     "owner": "Nils Aho",
+     "due": "2027-03-31",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "restore-test",
+       "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "so old backup hw goes off 31/3 as planned"
+      }
+     ]
+    },
+    "restore-test": {
+     "key": "restore-test",
+     "title": "Full restore test of backups",
+     "initiative": "cloud_move",
+     "owner": "Nils Aho",
+     "due": null,
+     "moved_from": null,
+     "status": "done",
+     "date_unclear": true,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "restore drill = Nils Aho, this week"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Nils: restore drill PASSED yesterday, 3h40."
+      }
+     ]
+    },
+    "ai-assistant-beta": {
+     "key": "ai-assistant-beta",
+     "title": "AI assistant beta for pilot customers",
+     "initiative": "ai_assistant",
+     "owner": "Lena Hoffmann",
+     "due": "2027-03-22",
+     "moved_from": "2027-03-19",
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "golden-questions-run",
+       "quote": "beta waits for the golden questions run (Lena + Dev), no run no beta",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "AI asst: beta to pilot customers the 19th?? Lena says yes, 19th"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Lena: beta date moves 19th -> Mon 22nd, pilot custs on holiday"
+      }
+     ]
+    },
+    "golden-questions-run": {
+     "key": "golden-questions-run",
+     "title": "Golden questions run for AI assistant",
+     "initiative": "ai_assistant",
+     "owner": "Lena + Dev",
+     "due": "2027-03-10",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "beta waits for the golden questions run (Lena + Dev), no run no beta"
+      },
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "Dev: q set for the assistant at ~120 of 200 qs, on track for the 10th"
+      }
+     ]
+    },
+    "agent-mode-code-tool": {
+     "key": "agent-mode-code-tool",
+     "title": "Agent mode in code tool for all engineers",
+     "initiative": "ai_engineering",
+     "owner": "Marcus Oyelaran",
+     "due": "2027-03-22",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "data-handling-session",
+       "quote": "Sofia: NOBODY gets agent mode before they did the data handling session.",
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "Marcus: agent mode in the code tool for all eng, target 22nd"
+      },
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "agent mode rollout: still aiming 22.3. Marcus owns flipping the switch"
+      }
+     ]
+    },
+    "cloud-cost-dashboard": {
+     "key": "cloud-cost-dashboard",
+     "title": "Cloud bill cost dashboard",
+     "initiative": "cloud_move",
+     "owner": "Dev Kapoor",
+     "due": "2027-03-12",
+     "moved_from": "2027-03-08",
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "cost-dashboard-finance-tags",
+       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th",
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "cost dashboard for the cloud bill - Dev Kapoor, by next Mon (8th)"
+      },
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "cost dashbord slips, now the 12th (finance tags). nobody blocked"
+      }
+     ]
+    },
+    "data-handling-session": {
+     "key": "data-handling-session",
+     "title": "Data handling session before agent mode",
+     "initiative": "ai_engineering",
+     "owner": "Sofia Ruiz",
+     "due": "2027-03-18",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "session = Sofia, proposed Thu 11th, recorded version later maybe"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Sofia msg'd: cant do the 11th, data session now Thu the 18th"
+      }
+     ]
+    },
+    "reviewbot-payments-trial": {
+     "key": "reviewbot-payments-trial",
+     "title": "ReviewBot trial on payments repo",
+     "initiative": "ai_engineering",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "status": "dropped",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "...actually no. 20 min later: legal terms unclear, ReviewBot trial is OFF"
+      }
+     ]
+    },
+    "count-tool-licences": {
+     "key": "count-tool-licences",
+     "title": "Count tool licences before renewal",
+     "initiative": "ai_engineering",
+     "owner": null,
+     "due": "2027-03-31",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)"
+      }
+     ]
+    },
+    "cost-dashboard-finance-tags": {
+     "key": "cost-dashboard-finance-tags",
+     "title": "Tags from finance for cost dashboard",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+      }
+     ]
+    },
+    "wave1-heads-up-mail": {
+     "key": "wave1-heads-up-mail",
+     "title": "Send heads-up mail to wave 1 customers",
+     "initiative": "cloud_move",
+     "owner": "Hannah Weiss",
+     "due": "2027-03-10",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Hannah to send the heads-up mail to wave 1 custs by Wed 10th (she's not here, Priya will tell her)"
+      }
+     ]
+    }
+   },
+   "pushed": [],
+   "watch": [
+    {
+     "key": "cloud-cost-dashboard",
+     "why": "Has to wait for 'Tags from finance for cost dashboard', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "count-tool-licences",
+     "why": "No owner yet."
+    },
+    {
+     "key": "cost-dashboard-finance-tags",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "at risk",
+    "ai_assistant": "on track",
+    "ai_engineering": "at risk"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-03-09_product-standup.md",
+    "date": "2027-03-09",
+    "name": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+    "notes": "tue 9.3 product standup (LH typing on phone)\n\nlena, jonas pfeiffer, marcus, priya (half)\n- \"talk to a human\" button in asst: DECIDED, JP builds, live by wed 17th\n- jonas: new welcome text + avatar slipping, was this fri, now end of next week. fine, cosmetic\n- test sheet w/ the 200 qs: Dev says done tmrw\n- beta stays 22nd\n- MO: eng are begging, pulling agent mode fwd to thu the 11th. whole eng org. ok'd in room\n- P: hannah's customer mail went out this morn :)\n- P: pentest report late, lands thu. T still thinks crits closed by fri\n- voice mode again (jonas). still parked!!\n- lunch order for thursday, reply in thread\n"
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "talk-to-human-button",
+      "title": "Talk-to-a-human button in assistant",
+      "initiative": "ai_assistant",
+      "owner": "JP",
+      "date_text": "wed 17th",
+      "status": "open",
+      "quote": "\"talk to a human\" button in asst: DECIDED, JP builds, live by wed 17th",
+      "depends_on": []
+     },
+     {
+      "key": "assistant-welcome-text-avatar",
+      "title": "New welcome text and avatar for assistant",
+      "initiative": "ai_assistant",
+      "owner": "jonas",
+      "date_text": "end of next week",
+      "status": "open",
+      "quote": "jonas: new welcome text + avatar slipping, was this fri, now end of next week.",
+      "depends_on": []
+     },
+     {
+      "key": "golden-questions-run",
+      "title": "Golden questions test sheet for AI assistant",
+      "initiative": "ai_assistant",
+      "owner": "Dev",
+      "date_text": "tmrw",
+      "status": "open",
+      "quote": "test sheet w/ the 200 qs: Dev says done tmrw",
+      "depends_on": []
+     },
+     {
+      "key": "ai-assistant-beta",
+      "title": "AI assistant beta for pilot customers",
+      "initiative": "ai_assistant",
+      "owner": null,
+      "date_text": "22nd",
+      "status": "open",
+      "quote": "beta stays 22nd",
+      "depends_on": []
+     },
+     {
+      "key": "agent-mode-code-tool",
+      "title": "Agent mode in code tool for all engineers",
+      "initiative": "ai_engineering",
+      "owner": "MO",
+      "date_text": "thu the 11th",
+      "status": "open",
+      "quote": "MO: eng are begging, pulling agent mode fwd to thu the 11th.",
+      "depends_on": []
+     },
+     {
+      "key": "wave1-heads-up-mail",
+      "title": "Send heads-up mail to wave 1 customers",
+      "initiative": "cloud_move",
+      "owner": "hannah",
+      "date_text": "this morn",
+      "status": "done",
+      "quote": "P: hannah's customer mail went out this morn :)",
+      "depends_on": []
+     },
+     {
+      "key": "cloud-pentest",
+      "title": "Cloud security pentest, critical findings closed",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": "thu",
+      "status": "open",
+      "quote": "P: pentest report late, lands thu.",
+      "depends_on": []
+     }
+    ]
+   },
+   "problems": [
+    "'Golden questions test sheet for AI assistant': date 'tmrw' is not clear."
+   ],
+   "board": {
+    "cloud-wave1-move": {
+     "key": "cloud-wave1-move",
+     "title": "Move wave 1 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Priya Natarajan",
+     "due": "2027-03-15",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "cloud-pentest",
+       "quote": "HARD RULE no customer moves before pentest crits are closed.",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "cloud: Priya wants wave 1 customers moved mid march, exact day fri"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "date fixed: Mon the 15th. first 12 customers move. PN owns"
+      }
+     ]
+    },
+    "cloud-pentest": {
+     "key": "cloud-pentest",
+     "title": "Cloud security pentest, critical findings closed",
+     "initiative": "cloud_move",
+     "owner": "Tomas Berg",
+     "due": "2027-03-11",
+     "moved_from": "2027-03-12",
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "Tomas B: pentest firm starts this wk."
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Tomas: crit fixes done by 12th, tight but ok"
+      },
+      {
+       "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+       "date": "2027-03-09",
+       "quote": "P: pentest report late, lands thu."
+      }
+     ]
+    },
+    "backup-switch-off": {
+     "key": "backup-switch-off",
+     "title": "Switch off old backup boxes",
+     "initiative": "cloud_move",
+     "owner": "Nils Aho",
+     "due": "2027-03-31",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "restore-test",
+       "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "so old backup hw goes off 31/3 as planned"
+      }
+     ]
+    },
+    "restore-test": {
+     "key": "restore-test",
+     "title": "Full restore test of backups",
+     "initiative": "cloud_move",
+     "owner": "Nils Aho",
+     "due": null,
+     "moved_from": null,
+     "status": "done",
+     "date_unclear": true,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "restore drill = Nils Aho, this week"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Nils: restore drill PASSED yesterday, 3h40."
+      }
+     ]
+    },
+    "ai-assistant-beta": {
+     "key": "ai-assistant-beta",
+     "title": "AI assistant beta for pilot customers",
+     "initiative": "ai_assistant",
+     "owner": "Lena Hoffmann",
+     "due": "2027-03-22",
+     "moved_from": "2027-03-19",
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "golden-questions-run",
+       "quote": "beta waits for the golden questions run (Lena + Dev), no run no beta",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "AI asst: beta to pilot customers the 19th?? Lena says yes, 19th"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Lena: beta date moves 19th -> Mon 22nd, pilot custs on holiday"
+      },
+      {
+       "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+       "date": "2027-03-09",
+       "quote": "beta stays 22nd"
+      }
+     ]
+    },
+    "golden-questions-run": {
+     "key": "golden-questions-run",
+     "title": "Golden questions run for AI assistant",
+     "initiative": "ai_assistant",
+     "owner": "Lena + Dev",
+     "due": "2027-03-10",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": true,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "beta waits for the golden questions run (Lena + Dev), no run no beta"
+      },
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "Dev: q set for the assistant at ~120 of 200 qs, on track for the 10th"
+      },
+      {
+       "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+       "date": "2027-03-09",
+       "quote": "test sheet w/ the 200 qs: Dev says done tmrw"
+      }
+     ]
+    },
+    "agent-mode-code-tool": {
+     "key": "agent-mode-code-tool",
+     "title": "Agent mode in code tool for all engineers",
+     "initiative": "ai_engineering",
+     "owner": "Marcus Oyelaran",
+     "due": "2027-03-11",
+     "moved_from": "2027-03-22",
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "data-handling-session",
+       "quote": "Sofia: NOBODY gets agent mode before they did the data handling session.",
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "Marcus: agent mode in the code tool for all eng, target 22nd"
+      },
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "agent mode rollout: still aiming 22.3. Marcus owns flipping the switch"
+      },
+      {
+       "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+       "date": "2027-03-09",
+       "quote": "MO: eng are begging, pulling agent mode fwd to thu the 11th."
+      }
+     ]
+    },
+    "cloud-cost-dashboard": {
+     "key": "cloud-cost-dashboard",
+     "title": "Cloud bill cost dashboard",
+     "initiative": "cloud_move",
+     "owner": "Dev Kapoor",
+     "due": "2027-03-12",
+     "moved_from": "2027-03-08",
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "cost-dashboard-finance-tags",
+       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th",
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "cost dashboard for the cloud bill - Dev Kapoor, by next Mon (8th)"
+      },
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "cost dashbord slips, now the 12th (finance tags). nobody blocked"
+      }
+     ]
+    },
+    "data-handling-session": {
+     "key": "data-handling-session",
+     "title": "Data handling session before agent mode",
+     "initiative": "ai_engineering",
+     "owner": "Sofia Ruiz",
+     "due": "2027-03-18",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "session = Sofia, proposed Thu 11th, recorded version later maybe"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Sofia msg'd: cant do the 11th, data session now Thu the 18th"
+      }
+     ]
+    },
+    "reviewbot-payments-trial": {
+     "key": "reviewbot-payments-trial",
+     "title": "ReviewBot trial on payments repo",
+     "initiative": "ai_engineering",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "status": "dropped",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "...actually no. 20 min later: legal terms unclear, ReviewBot trial is OFF"
+      }
+     ]
+    },
+    "count-tool-licences": {
+     "key": "count-tool-licences",
+     "title": "Count tool licences before renewal",
+     "initiative": "ai_engineering",
+     "owner": null,
+     "due": "2027-03-31",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)"
+      }
+     ]
+    },
+    "cost-dashboard-finance-tags": {
+     "key": "cost-dashboard-finance-tags",
+     "title": "Tags from finance for cost dashboard",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+      }
+     ]
+    },
+    "wave1-heads-up-mail": {
+     "key": "wave1-heads-up-mail",
+     "title": "Send heads-up mail to wave 1 customers",
+     "initiative": "cloud_move",
+     "owner": "Hannah Weiss",
+     "due": "2027-03-10",
+     "moved_from": null,
+     "status": "done",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Hannah to send the heads-up mail to wave 1 custs by Wed 10th (she's not here, Priya will tell her)"
+      },
+      {
+       "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+       "date": "2027-03-09",
+       "quote": "P: hannah's customer mail went out this morn :)"
+      }
+     ]
+    },
+    "talk-to-human-button": {
+     "key": "talk-to-human-button",
+     "title": "Talk-to-a-human button in assistant",
+     "initiative": "ai_assistant",
+     "owner": "JP",
+     "due": "2027-03-17",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+       "date": "2027-03-09",
+       "quote": "\"talk to a human\" button in asst: DECIDED, JP builds, live by wed 17th"
+      }
+     ]
+    },
+    "assistant-welcome-text-avatar": {
+     "key": "assistant-welcome-text-avatar",
+     "title": "New welcome text and avatar for assistant",
+     "initiative": "ai_assistant",
+     "owner": "jonas",
+     "due": "2027-03-19",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+       "date": "2027-03-09",
+       "quote": "jonas: new welcome text + avatar slipping, was this fri, now end of next week."
+      }
+     ]
+    }
+   },
+   "pushed": [
+    {
+     "kind": "wrong_order",
+     "waits": "agent-mode-code-tool",
+     "first": "data-handling-session",
+     "gap_days": 7,
+     "decide_by": "2027-03-09",
+     "rule_quote": {
+      "key": "data-handling-session",
+      "quote": "Sofia: NOBODY gets agent mode before they did the data handling session.",
+      "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+      "date": "2027-03-03"
+     },
+     "change_quote": {
+      "meeting": "## Cloud move check-in",
+      "date": "2027-03-05",
+      "quote": "Sofia msg'd: cant do the 11th, data session now Thu the 18th"
+     }
+    }
+   ],
+   "watch": [
+    {
+     "key": "ai-assistant-beta",
+     "why": "Has to wait for 'Golden questions run for AI assistant', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "golden-questions-run",
+     "why": "The latest date is unclear."
+    },
+    {
+     "key": "cloud-cost-dashboard",
+     "why": "Has to wait for 'Tags from finance for cost dashboard', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "count-tool-licences",
+     "why": "No owner yet."
+    },
+    {
+     "key": "cost-dashboard-finance-tags",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "at risk",
+    "ai_assistant": "at risk",
+    "ai_engineering": "blocked"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-03-12_weekly-recap.md",
+    "date": "2027-03-12",
+    "name": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
+    "notes": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick, sorry)\n\nHi all,\n- Agent mode went live for all of engineering yesterday, thanks Marcus. Early feedback good.\n- Pentest report came in late Thu. 2 criticals. Tomas says realistic close is now Fri 19th, not today.\n- Wave 1: we're still on for Monday 15th, runbook looks good.\n- Golden set run finished Wed, scores above bar. Nice work Dev + Lena.\n- Cost dashboard: few more days, say Tue 16th. No drama.\n- Talk-to-human button on track for the 17th.\n- Sofia confirms the data handling training for the 18th, invites out.\n- Licence count for the renewal: still nobody on it??\n- Jonas's welcome screen refresh: end of next week still.\n- Fine-tuning our own model came up at lunch. Not on the roadmap, pls don't start.\nHave a good weekend\nP.\n"
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "agent-mode-code-tool",
+      "title": "Agent mode in code tool for all engineers",
+      "initiative": "ai_engineering",
+      "owner": null,
+      "date_text": null,
+      "status": "done",
+      "quote": "Agent mode went live for all of engineering yesterday, thanks Marcus.",
+      "depends_on": []
+     },
+     {
+      "key": "cloud-pentest",
+      "title": "Cloud security pentest, critical findings closed",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": "Fri 19th",
+      "status": "open",
+      "quote": "Tomas says realistic close is now Fri 19th, not today.",
+      "depends_on": []
+     },
+     {
+      "key": "cloud-wave1-move",
+      "title": "Move wave 1 customers to cloud",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": "Monday 15th",
+      "status": "open",
+      "quote": "Wave 1: we're still on for Monday 15th, runbook looks good.",
+      "depends_on": []
+     },
+     {
+      "key": "golden-questions-run",
+      "title": "Golden questions run for AI assistant",
+      "initiative": "ai_assistant",
+      "owner": "Dev + Lena",
+      "date_text": "Wed",
+      "status": "done",
+      "quote": "Golden set run finished Wed, scores above bar.",
+      "depends_on": []
+     },
+     {
+      "key": "cloud-cost-dashboard",
+      "title": "Cloud bill cost dashboard",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": "Tue 16th",
+      "status": "open",
+      "quote": "Cost dashboard: few more days, say Tue 16th. No drama.",
+      "depends_on": []
+     },
+     {
+      "key": "talk-to-human-button",
+      "title": "Talk-to-a-human button in assistant",
+      "initiative": "ai_assistant",
+      "owner": null,
+      "date_text": "17th",
+      "status": "open",
+      "quote": "Talk-to-a-human button on track for the 17th.",
+      "depends_on": []
+     },
+     {
+      "key": "data-handling-session",
+      "title": "Data handling session before agent mode",
+      "initiative": "ai_engineering",
+      "owner": "Sofia",
+      "date_text": "18th",
+      "status": "open",
+      "quote": "Sofia confirms the data handling training for the 18th, invites out.",
+      "depends_on": []
+     },
+     {
+      "key": "count-tool-licences",
+      "title": "Count tool licences before renewal",
+      "initiative": "ai_engineering",
+      "owner": null,
+      "date_text": null,
+      "status": "open",
+      "quote": "Licence count for the renewal: still nobody on it??",
+      "depends_on": []
+     },
+     {
+      "key": "assistant-welcome-text-avatar",
+      "title": "New welcome text and avatar for assistant",
+      "initiative": "ai_assistant",
+      "owner": "Jonas",
+      "date_text": "end of next week",
+      "status": "open",
+      "quote": "Jonas's welcome screen refresh: end of next week still.",
+      "depends_on": []
+     }
+    ]
+   },
+   "problems": [
+    "'Talk-to-a-human button in assistant' left out: its quote is not in the notes."
+   ],
+   "board": {
+    "cloud-wave1-move": {
+     "key": "cloud-wave1-move",
+     "title": "Move wave 1 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Priya Natarajan",
+     "due": "2027-03-15",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "cloud-pentest",
+       "quote": "HARD RULE no customer moves before pentest crits are closed.",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "cloud: Priya wants wave 1 customers moved mid march, exact day fri"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "date fixed: Mon the 15th. first 12 customers move. PN owns"
+      },
+      {
+       "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
+       "date": "2027-03-12",
+       "quote": "Wave 1: we're still on for Monday 15th, runbook looks good."
+      }
+     ]
+    },
+    "cloud-pentest": {
+     "key": "cloud-pentest",
+     "title": "Cloud security pentest, critical findings closed",
+     "initiative": "cloud_move",
+     "owner": "Tomas Berg",
+     "due": "2027-03-19",
+     "moved_from": "2027-03-11",
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "Tomas B: pentest firm starts this wk."
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Tomas: crit fixes done by 12th, tight but ok"
+      },
+      {
+       "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+       "date": "2027-03-09",
+       "quote": "P: pentest report late, lands thu."
+      },
+      {
+       "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
+       "date": "2027-03-12",
+       "quote": "Tomas says realistic close is now Fri 19th, not today."
+      }
+     ]
+    },
+    "backup-switch-off": {
+     "key": "backup-switch-off",
+     "title": "Switch off old backup boxes",
+     "initiative": "cloud_move",
+     "owner": "Nils Aho",
+     "due": "2027-03-31",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "restore-test",
+       "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "so old backup hw goes off 31/3 as planned"
+      }
+     ]
+    },
+    "restore-test": {
+     "key": "restore-test",
+     "title": "Full restore test of backups",
+     "initiative": "cloud_move",
+     "owner": "Nils Aho",
+     "due": null,
+     "moved_from": null,
+     "status": "done",
+     "date_unclear": true,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "restore drill = Nils Aho, this week"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Nils: restore drill PASSED yesterday, 3h40."
+      }
+     ]
+    },
+    "ai-assistant-beta": {
+     "key": "ai-assistant-beta",
+     "title": "AI assistant beta for pilot customers",
+     "initiative": "ai_assistant",
+     "owner": "Lena Hoffmann",
+     "due": "2027-03-22",
+     "moved_from": "2027-03-19",
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "golden-questions-run",
+       "quote": "beta waits for the golden questions run (Lena + Dev), no run no beta",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "AI asst: beta to pilot customers the 19th?? Lena says yes, 19th"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Lena: beta date moves 19th -> Mon 22nd, pilot custs on holiday"
+      },
+      {
+       "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+       "date": "2027-03-09",
+       "quote": "beta stays 22nd"
+      }
+     ]
+    },
+    "golden-questions-run": {
+     "key": "golden-questions-run",
+     "title": "Golden questions run for AI assistant",
+     "initiative": "ai_assistant",
+     "owner": "Lena + Dev",
+     "due": "2027-03-10",
+     "moved_from": null,
+     "status": "done",
+     "date_unclear": true,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "beta waits for the golden questions run (Lena + Dev), no run no beta"
+      },
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "Dev: q set for the assistant at ~120 of 200 qs, on track for the 10th"
+      },
+      {
+       "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+       "date": "2027-03-09",
+       "quote": "test sheet w/ the 200 qs: Dev says done tmrw"
+      },
+      {
+       "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
+       "date": "2027-03-12",
+       "quote": "Golden set run finished Wed, scores above bar."
+      }
+     ]
+    },
+    "agent-mode-code-tool": {
+     "key": "agent-mode-code-tool",
+     "title": "Agent mode in code tool for all engineers",
+     "initiative": "ai_engineering",
+     "owner": "Marcus Oyelaran",
+     "due": "2027-03-11",
+     "moved_from": "2027-03-22",
+     "status": "done",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "data-handling-session",
+       "quote": "Sofia: NOBODY gets agent mode before they did the data handling session.",
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "Marcus: agent mode in the code tool for all eng, target 22nd"
+      },
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "agent mode rollout: still aiming 22.3. Marcus owns flipping the switch"
+      },
+      {
+       "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+       "date": "2027-03-09",
+       "quote": "MO: eng are begging, pulling agent mode fwd to thu the 11th."
+      },
+      {
+       "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
+       "date": "2027-03-12",
+       "quote": "Agent mode went live for all of engineering yesterday, thanks Marcus."
+      }
+     ]
+    },
+    "cloud-cost-dashboard": {
+     "key": "cloud-cost-dashboard",
+     "title": "Cloud bill cost dashboard",
+     "initiative": "cloud_move",
+     "owner": "Dev Kapoor",
+     "due": "2027-03-16",
+     "moved_from": "2027-03-12",
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [
+      {
+       "key": "cost-dashboard-finance-tags",
+       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th",
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "cost dashboard for the cloud bill - Dev Kapoor, by next Mon (8th)"
+      },
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "cost dashbord slips, now the 12th (finance tags). nobody blocked"
+      },
+      {
+       "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
+       "date": "2027-03-12",
+       "quote": "Cost dashboard: few more days, say Tue 16th. No drama."
+      }
+     ]
+    },
+    "data-handling-session": {
+     "key": "data-handling-session",
+     "title": "Data handling session before agent mode",
+     "initiative": "ai_engineering",
+     "owner": "Sofia Ruiz",
+     "due": "2027-03-18",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "session = Sofia, proposed Thu 11th, recorded version later maybe"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Sofia msg'd: cant do the 11th, data session now Thu the 18th"
+      },
+      {
+       "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
+       "date": "2027-03-12",
+       "quote": "Sofia confirms the data handling training for the 18th, invites out."
+      }
+     ]
+    },
+    "reviewbot-payments-trial": {
+     "key": "reviewbot-payments-trial",
+     "title": "ReviewBot trial on payments repo",
+     "initiative": "ai_engineering",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "status": "dropped",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "...actually no. 20 min later: legal terms unclear, ReviewBot trial is OFF"
+      }
+     ]
+    },
+    "count-tool-licences": {
+     "key": "count-tool-licences",
+     "title": "Count tool licences before renewal",
+     "initiative": "ai_engineering",
+     "owner": null,
+     "due": "2027-03-31",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)"
+      },
+      {
+       "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
+       "date": "2027-03-12",
+       "quote": "Licence count for the renewal: still nobody on it??"
+      }
+     ]
+    },
+    "cost-dashboard-finance-tags": {
+     "key": "cost-dashboard-finance-tags",
+     "title": "Tags from finance for cost dashboard",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+      }
+     ]
+    },
+    "wave1-heads-up-mail": {
+     "key": "wave1-heads-up-mail",
+     "title": "Send heads-up mail to wave 1 customers",
+     "initiative": "cloud_move",
+     "owner": "Hannah Weiss",
+     "due": "2027-03-10",
+     "moved_from": null,
+     "status": "done",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Hannah to send the heads-up mail to wave 1 custs by Wed 10th (she's not here, Priya will tell her)"
+      },
+      {
+       "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+       "date": "2027-03-09",
+       "quote": "P: hannah's customer mail went out this morn :)"
+      }
+     ]
+    },
+    "talk-to-human-button": {
+     "key": "talk-to-human-button",
+     "title": "Talk-to-a-human button in assistant",
+     "initiative": "ai_assistant",
+     "owner": "JP",
+     "due": "2027-03-17",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+       "date": "2027-03-09",
+       "quote": "\"talk to a human\" button in asst: DECIDED, JP builds, live by wed 17th"
+      }
+     ]
+    },
+    "assistant-welcome-text-avatar": {
+     "key": "assistant-welcome-text-avatar",
+     "title": "New welcome text and avatar for assistant",
+     "initiative": "ai_assistant",
+     "owner": "jonas",
+     "due": "2027-03-19",
+     "moved_from": null,
+     "status": "open",
+     "date_unclear": false,
+     "depends_on": [],
+     "proof": [
+      {
+       "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+       "date": "2027-03-09",
+       "quote": "jonas: new welcome text + avatar slipping, was this fri, now end of next week."
+      },
+      {
+       "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
+       "date": "2027-03-12",
+       "quote": "Jonas's welcome screen refresh: end of next week still."
+      }
+     ]
+    }
+   },
+   "pushed": [
+    {
+     "kind": "wrong_order",
+     "waits": "cloud-wave1-move",
+     "first": "cloud-pentest",
+     "gap_days": 4,
+     "decide_by": "2027-03-12",
+     "rule_quote": {
+      "key": "cloud-pentest",
+      "quote": "HARD RULE no customer moves before pentest crits are closed.",
+      "meeting": "# Mon 1/3 leadership sync (my notes",
+      "date": "2027-03-01"
+     },
+     "change_quote": {
+      "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
+      "date": "2027-03-12",
+      "quote": "Tomas says realistic close is now Fri 19th, not today."
+     }
+    },
+    {
+     "kind": "done_early",
+     "waits": "agent-mode-code-tool",
+     "first": "data-handling-session",
+     "gap_days": 7,
+     "decide_by": "2027-03-12",
+     "rule_quote": {
+      "key": "data-handling-session",
+      "quote": "Sofia: NOBODY gets agent mode before they did the data handling session.",
+      "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+      "date": "2027-03-03"
+     },
+     "change_quote": {
+      "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
+      "date": "2027-03-12",
+      "quote": "Sofia confirms the data handling training for the 18th, invites out."
+     }
+    }
+   ],
+   "watch": [
+    {
+     "key": "cloud-cost-dashboard",
+     "why": "Has to wait for 'Tags from finance for cost dashboard', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "count-tool-licences",
+     "why": "No owner yet."
+    },
+    {
+     "key": "cost-dashboard-finance-tags",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "blocked",
+    "ai_assistant": "on track",
+    "ai_engineering": "blocked"
+   }
+  }
+ ]
+}

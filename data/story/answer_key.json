@@ -1,0 +1,15 @@
+{
+ "written": "2026-12-30, before the first model run of version 2",
+ "items": [
+  {"id": "customer move", "anchor": "first 20 customers", "owner": "Daniel Kruse", "due": "2027-01-20", "status": "open", "initiative": "cloud_move"},
+  {"id": "security review", "anchor": "review is planned|SEC-41|External security review", "owner": "Mira Vogt", "due": "2027-01-27", "status": "open", "initiative": "cloud_move"},
+  {"id": "admin passwords", "anchor": "SEC-44|Replace shared admin passwords", "owner": "Oskar Lindt", "due": "2027-01-15", "status": "open", "initiative": "cloud_move"},
+  {"id": "move instructions", "anchor": "move instructions", "owner": "Tomas Brandt", "due": "2027-01-14", "status": "done", "initiative": "cloud_move"},
+  {"id": "coding tool start", "anchor": "ENG-09|billing team", "owner": "Lena Hartwig", "due": "2027-01-18", "status": "done", "initiative": "ai_engineering"},
+  {"id": "security training", "anchor": "ENG-12|Security training", "owner": "Lena Hartwig", "due": "2027-02-05", "status": "open", "initiative": "ai_engineering"},
+  {"id": "assistant pilot", "anchor": "ten pilot customers", "owner": "Priya Nair", "due": "2027-02-01", "status": "open", "initiative": "ai_assistant"},
+  {"id": "assistant rules", "anchor": "rules are due|cannot start before we have written rules", "owner": null, "due": "2027-01-22", "status": "open", "initiative": "ai_assistant"}
+ ],
+ "links": [["customer move", "security review"], ["customer move", "admin passwords"], ["assistant pilot", "assistant rules"]],
+ "pushed_after_each_meeting": [[], [], [["customer move", "security review"]], [["customer move", "security review"]], [["customer move", "security review"], ["customer move", "admin passwords"]]]
+}

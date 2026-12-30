@@ -1,0 +1,9 @@
+{"tickets":[
+{"id":"QM-101","summary":"External penetration test - tenant storage layer","assignee":"Priya Raman","due":"2027-04-09","status":"In progress","blocked_by":[],"comment":{"by":"Priya Raman","text":"Testers have access since Tuesday, early notes look busy"}},
+{"id":"QM-102","summary":"Cutover: first 12 tenants to hosted platform","assignee":"Oskar Lindqvist","due":"2027-04-27","status":"To do","blocked_by":[],"comment":null},
+{"id":"QM-110","summary":"Build offline evaluation set for answer quality","assignee":"Daniel Okoye","due":"2027-04-09","status":"In progress","blocked_by":[],"comment":{"by":"Daniel Okoye","text":"160 of 200 questions labelled"}},
+{"id":"QM-111","summary":"Release help-article answering to beta customers","assignee":"Mei Tanaka","due":"2027-04-19","status":"To do","blocked_by":["QM-110"],"comment":null},
+{"id":"QM-120","summary":"Enable Codelark for all developers","assignee":"Farah Haddad","due":"2027-04-19","status":"To do","blocked_by":[],"comment":null},
+{"id":"QM-121","summary":"Mandatory session: what code and data may go into AI tools","assignee":"Ben Adeyemi","due":"2027-04-15","status":"To do","blocked_by":[],"comment":{"by":"Ben Adeyemi","text":"Slides half done, room booked"}},
+{"id":"QM-130","summary":"Admin-facing assistant usage stats page","assignee":"Sofia Marek","due":"2027-04-23","status":"In progress","blocked_by":[],"comment":{"by":"Sofia Marek","text":"Moved from 9 April, chart library fight"}}
+]}

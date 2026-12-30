@@ -1,0 +1,32 @@
+{
+"items":[
+{"id":"wave1_move","phrases":["first 12 customers go to cloud","Cutover: first 12 tenants","wave 1 moves UP","heads-up mail must say 20th","dry run for the 12","Dry run scheduled, runbook in review"],"owner":"Oskar Lindqvist","due":"2027-04-20","status":"open","initiative":"cloud_move"},
+{"id":"pen_test","phrases":["test on the new tenant storage","External penetration test","PT report landed","Final report attached, closing"],"owner":"Priya Raman","due":"2027-04-09","status":"done","initiative":"cloud_move"},
+{"id":"pen_test_fixes","phrases":["anything nasty is fixed","fixing the findings = Jonas","holes closed before anyone moves","Remediate storage isolation findings","Cross-tenant listing needs a schema change","isolation fixes moving along"],"owner":"Jonas Weil","due":"2027-04-23","status":"open","initiative":"cloud_move"},
+{"id":"log_bucket","phrases":["log bucket that's open","Restrict public access on logging bucket"],"owner":"Jonas Weil","due":"2027-04-16","status":"done","initiative":"cloud_move"},
+{"id":"restore_drill","phrases":["restore drill - we havent done","restore drill: still no name","restore drill... still nobody"],"owner":null,"due":"2027-04-30","status":"open","initiative":"cloud_move"},
+{"id":"customer_headsup","phrases":["wave 1 customers the heads-up mail","heads-up mail must say","Wave 1 customer notification","customers have been told"],"owner":"Lucia Ferrante","due":"2027-04-12","status":"done","initiative":"cloud_move"},
+{"id":"eval_set","phrases":["needs the eval question set","test questions for the assistant","Build offline evaluation set","eval set - DO got it","eval numbers good enough"],"owner":"Daniel Okoye","due":"2027-04-09","status":"done","initiative":"ai_assistant"},
+{"id":"help_beta","phrases":["help-centre answers beta","answers from help articles only","Release help-article answering to beta","beta on track","beta opens Monday"],"owner":"Mei Tanaka","due":"2027-04-19","status":"open","initiative":"ai_assistant"},
+{"id":"usage_dashboard","phrases":["usage dashboard for account admins","Admin-facing assistant usage stats page","usage stats page: Sofia"],"owner":"Sofia Marek","due":"2027-04-23","status":"open","initiative":"ai_assistant"},
+{"id":"codelark_seats","phrases":["buying seats this week","Codelark seats are bought","licences assigned"],"owner":"Farah Haddad","due":"2027-04-09","status":"done","initiative":"ai_engineering"},
+{"id":"codelark_rollout","phrases":["rollout to all eng Mon 19th","Enable Codelark for all developers","rollout still 19th","Codelark switch-on Monday 19th"],"owner":"Farah Haddad","due":"2027-04-19","status":"open","initiative":"ai_engineering"},
+{"id":"data_training","phrases":["data handling training has to happen","what code and data may go","training still the 15th","move the AI data rules training"],"owner":"Ben Adeyemi","due":"2027-04-29","status":"open","initiative":"ai_engineering"},
+{"id":"prompt_library","phrases":["Kasper's shared prompt library","Shared prompt snippets repo"],"owner":"Kasper Holm","due":"2027-04-22","status":"open","initiative":"ai_engineering"}
+],
+"links":[
+["wave1_move","pen_test_fixes"],
+["help_beta","eval_set"],
+["codelark_rollout","data_training"]
+],
+"pushed_after_each_meeting":[
+[],
+[],
+[],
+[],
+[["codelark_rollout","data_training"]],
+[["codelark_rollout","data_training"],["wave1_move","pen_test_fixes"]],
+[["codelark_rollout","data_training"],["wave1_move","pen_test_fixes"]]
+],
+"not_items":["voice mode for the assistant","assistant issuing refunds (dropped from beta, maybe Q3)","Slack bot promised by sales","fine tune our own model on the monorepo","second EU region","wave 2 dates","offsite in June","broken coffee machine","HDMI adapter","Friday cake"]
+}

@@ -1,0 +1,1241 @@
+{
+ "model": "haiku",
+ "run": 2,
+ "when": "2026-12-30T15:38",
+ "score": {
+  "push_missed": [],
+  "push_false": [],
+  "fields_checked": 32,
+  "expected": 8,
+  "found": 8,
+  "missed": [],
+  "extra": [],
+  "split": [],
+  "wrong_fields": [],
+  "links_ok": true,
+  "links": [
+   [
+    "assistant pilot",
+    "assistant rules"
+   ],
+   [
+    "customer move",
+    "admin passwords"
+   ],
+   [
+    "customer move",
+    "security review"
+   ]
+  ],
+  "push_ok": true,
+  "pushed": [
+   [],
+   [],
+   [
+    [
+     "customer move",
+     "security review"
+    ]
+   ],
+   [
+    [
+     "customer move",
+     "security review"
+    ]
+   ],
+   [
+    [
+     "customer move",
+     "admin passwords"
+    ],
+    [
+     "customer move",
+     "security review"
+    ]
+   ]
+  ]
+ },
+ "states": [
+  {
+   "meeting": {
+    "file": "2027-01-11_cloud.md",
+    "date": "2027-01-11",
+    "name": "Cloud weekly",
+    "kind": "meeting notes",
+    "notes": "Cloud weekly, Monday 11 January 2027\nAttendees: Daniel Kruse, Mira Vogt, Tomas Brandt\n\n- We move the first 20 customers to the cloud on 20 January. Daniel Kruse owns this.\n- No customer moves before the security review is signed off and the shared admin passwords are replaced.\n- The security review is planned for 15 January. Mira Vogt owns it.\n- Tomas Brandt sends the move instructions to these customers by Thursday.\n- We talked about switching off the old servers in spring. No decision today.\n",
+    "tickets": {}
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "move-first-20-customers-cloud",
+      "title": "Move first 20 customers to cloud",
+      "initiative": "cloud_move",
+      "owner": "Daniel Kruse",
+      "date_text": "20 January",
+      "status": "open",
+      "quote": "We move the first 20 customers to the cloud on 20 January."
+     },
+     {
+      "key": "security-review-cloud",
+      "title": "Security review of cloud systems",
+      "initiative": "cloud_move",
+      "owner": "Mira Vogt",
+      "date_text": "15 January",
+      "status": "open",
+      "quote": "The security review is planned for 15 January."
+     },
+     {
+      "key": "replace-shared-admin-passwords",
+      "title": "Replace shared admin passwords",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": null,
+      "status": "open",
+      "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced."
+     },
+     {
+      "key": "send-move-instructions-customers",
+      "title": "Send move instructions to first customers",
+      "initiative": "cloud_move",
+      "owner": "Tomas Brandt",
+      "date_text": "Thursday",
+      "status": "open",
+      "quote": "Tomas Brandt sends the move instructions to these customers by Thursday."
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "move-first-20-customers-cloud",
+      "first": [
+       "security-review-cloud",
+       "replace-shared-admin-passwords"
+      ],
+      "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced."
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "move-first-20-customers-cloud": {
+     "key": "move-first-20-customers-cloud",
+     "title": "Move first 20 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Daniel Kruse",
+     "due": "2027-01-20",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "security-review-cloud",
+        "replace-shared-admin-passwords"
+       ],
+       "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced.",
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "We move the first 20 customers to the cloud on 20 January."
+      }
+     ]
+    },
+    "security-review-cloud": {
+     "key": "security-review-cloud",
+     "title": "Security review of cloud systems",
+     "initiative": "cloud_move",
+     "owner": "Mira Vogt",
+     "due": "2027-01-15",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "The security review is planned for 15 January."
+      }
+     ]
+    },
+    "replace-shared-admin-passwords": {
+     "key": "replace-shared-admin-passwords",
+     "title": "Replace shared admin passwords",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced."
+      }
+     ]
+    },
+    "send-move-instructions-customers": {
+     "key": "send-move-instructions-customers",
+     "title": "Send move instructions to first customers",
+     "initiative": "cloud_move",
+     "owner": "Tomas Brandt",
+     "due": "2027-01-14",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "Tomas Brandt sends the move instructions to these customers by Thursday."
+      }
+     ]
+    }
+   },
+   "pushed": [],
+   "watch": [
+    {
+     "key": "move-first-20-customers-cloud",
+     "why": "Has to wait for 'Replace shared admin passwords', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "replace-shared-admin-passwords",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "at risk",
+    "ai_assistant": "no news yet",
+    "ai_engineering": "no news yet"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-01-12_email.txt",
+    "date": "2027-01-12",
+    "name": "Email from Tomas Brandt",
+    "kind": "email",
+    "notes": "From: Tomas Brandt\nTo: Daniel Kruse\nDate: Tuesday 12 January 2027\nSubject: Customers are informed\n\nHi Daniel,\nthe move instructions went out to all 20 customers this morning.\nThey now expect the move on 20 January and have planned their own staff for that day.\nBest, Tomas\n",
+    "tickets": {}
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "send-move-instructions-customers",
+      "title": "Send move instructions to first customers",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": null,
+      "status": "done",
+      "quote": "the move instructions went out to all 20 customers this morning."
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "move-first-20-customers-cloud",
+      "first": [
+       "security-review-cloud",
+       "replace-shared-admin-passwords"
+      ],
+      "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced."
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "move-first-20-customers-cloud": {
+     "key": "move-first-20-customers-cloud",
+     "title": "Move first 20 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Daniel Kruse",
+     "due": "2027-01-20",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "security-review-cloud",
+        "replace-shared-admin-passwords"
+       ],
+       "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced.",
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "We move the first 20 customers to the cloud on 20 January."
+      }
+     ]
+    },
+    "security-review-cloud": {
+     "key": "security-review-cloud",
+     "title": "Security review of cloud systems",
+     "initiative": "cloud_move",
+     "owner": "Mira Vogt",
+     "due": "2027-01-15",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "The security review is planned for 15 January."
+      }
+     ]
+    },
+    "replace-shared-admin-passwords": {
+     "key": "replace-shared-admin-passwords",
+     "title": "Replace shared admin passwords",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced."
+      }
+     ]
+    },
+    "send-move-instructions-customers": {
+     "key": "send-move-instructions-customers",
+     "title": "Send move instructions to first customers",
+     "initiative": "cloud_move",
+     "owner": "Tomas Brandt",
+     "due": "2027-01-14",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "Tomas Brandt sends the move instructions to these customers by Thursday."
+      },
+      {
+       "meeting": "Email from Tomas Brandt",
+       "date": "2027-01-12",
+       "quote": "the move instructions went out to all 20 customers this morning."
+      }
+     ]
+    }
+   },
+   "pushed": [],
+   "watch": [
+    {
+     "key": "move-first-20-customers-cloud",
+     "why": "Has to wait for 'Replace shared admin passwords', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "replace-shared-admin-passwords",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "at risk",
+    "ai_assistant": "no news yet",
+    "ai_engineering": "no news yet"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-01-13_jira.json",
+    "date": "2027-01-13",
+    "name": "Jira",
+    "kind": "Jira",
+    "notes": "SEC-41 External security review of the cloud platform | assignee: Mira Vogt | due: 2027-01-27 | status: In progress | comment by Mira Vogt: The outside testers are not available this week, new date is 27 January.\nSEC-44 Replace shared admin passwords in the cloud accounts | assignee: Oskar Lindt | due: 2027-01-15 | status: In progress\nENG-09 Start AI coding tool with the billing team | assignee: Lena Hartwig | due: 2027-01-18 | status: To do\nENG-12 Security training for engineers on the AI coding tool | assignee: Lena Hartwig | due: 2027-02-05 | status: To do | comment by Lena Hartwig: Moved from 22 January, nobody is waiting for it.",
+    "tickets": {
+     "SEC-41": {
+      "id": "SEC-41",
+      "summary": "External security review of the cloud platform",
+      "assignee": "Mira Vogt",
+      "due": "2027-01-27",
+      "status": "In progress",
+      "blocked_by": [],
+      "comment": {
+       "by": "Mira Vogt",
+       "text": "The outside testers are not available this week, new date is 27 January."
+      }
+     },
+     "SEC-44": {
+      "id": "SEC-44",
+      "summary": "Replace shared admin passwords in the cloud accounts",
+      "assignee": "Oskar Lindt",
+      "due": "2027-01-15",
+      "status": "In progress",
+      "blocked_by": [],
+      "comment": null
+     },
+     "ENG-09": {
+      "id": "ENG-09",
+      "summary": "Start AI coding tool with the billing team",
+      "assignee": "Lena Hartwig",
+      "due": "2027-01-18",
+      "status": "To do",
+      "blocked_by": [],
+      "comment": null
+     },
+     "ENG-12": {
+      "id": "ENG-12",
+      "summary": "Security training for engineers on the AI coding tool",
+      "assignee": "Lena Hartwig",
+      "due": "2027-02-05",
+      "status": "To do",
+      "blocked_by": [],
+      "comment": {
+       "by": "Lena Hartwig",
+       "text": "Moved from 22 January, nobody is waiting for it."
+      }
+     }
+    }
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "security-review-cloud",
+      "title": "External security review of cloud platform",
+      "initiative": "cloud_move",
+      "owner": "Mira Vogt",
+      "date_text": "27 January",
+      "status": "open",
+      "quote": "The outside testers are not available this week, new date is 27 January."
+     },
+     {
+      "key": "replace-shared-admin-passwords",
+      "title": "Replace shared admin passwords in cloud accounts",
+      "initiative": "cloud_move",
+      "owner": "Oskar Lindt",
+      "date_text": "2027-01-15",
+      "status": "open",
+      "quote": "SEC-44 Replace shared admin passwords in the cloud accounts | assignee: Oskar Lindt | due: 2027-01-15 | status: In progress"
+     },
+     {
+      "key": "start-ai-coding-tool-billing-team",
+      "title": "Start AI coding tool with billing team",
+      "initiative": "ai_engineering",
+      "owner": "Lena Hartwig",
+      "date_text": "2027-01-18",
+      "status": "open",
+      "quote": "ENG-09 Start AI coding tool with the billing team | assignee: Lena Hartwig | due: 2027-01-18 | status: To do"
+     },
+     {
+      "key": "security-training-engineers-ai-coding-tool",
+      "title": "Security training for engineers on AI coding tool",
+      "initiative": "ai_engineering",
+      "owner": "Lena Hartwig",
+      "date_text": "2027-02-05",
+      "status": "open",
+      "quote": "Moved from 22 January, nobody is waiting for it."
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "move-first-20-customers-cloud",
+      "first": [
+       "security-review-cloud",
+       "replace-shared-admin-passwords"
+      ],
+      "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced."
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "move-first-20-customers-cloud": {
+     "key": "move-first-20-customers-cloud",
+     "title": "Move first 20 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Daniel Kruse",
+     "due": "2027-01-20",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "security-review-cloud",
+        "replace-shared-admin-passwords"
+       ],
+       "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced.",
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "We move the first 20 customers to the cloud on 20 January."
+      }
+     ]
+    },
+    "security-review-cloud": {
+     "key": "security-review-cloud",
+     "title": "Security review of cloud systems",
+     "initiative": "cloud_move",
+     "owner": "Mira Vogt",
+     "due": "2027-01-27",
+     "moved_from": "2027-01-15",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "SEC-41",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "The security review is planned for 15 January."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-01-13",
+       "quote": "SEC-41 External security review of the cloud platform | assignee: Mira Vogt | due: 2027-01-27 | status: In progress | comment by Mira Vogt: The outside testers are not available this week, new date is 27 January."
+      }
+     ]
+    },
+    "replace-shared-admin-passwords": {
+     "key": "replace-shared-admin-passwords",
+     "title": "Replace shared admin passwords",
+     "initiative": "cloud_move",
+     "owner": "Oskar Lindt",
+     "due": "2027-01-15",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "SEC-44",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-01-13",
+       "quote": "SEC-44 Replace shared admin passwords in the cloud accounts | assignee: Oskar Lindt | due: 2027-01-15 | status: In progress"
+      }
+     ]
+    },
+    "send-move-instructions-customers": {
+     "key": "send-move-instructions-customers",
+     "title": "Send move instructions to first customers",
+     "initiative": "cloud_move",
+     "owner": "Tomas Brandt",
+     "due": "2027-01-14",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "Tomas Brandt sends the move instructions to these customers by Thursday."
+      },
+      {
+       "meeting": "Email from Tomas Brandt",
+       "date": "2027-01-12",
+       "quote": "the move instructions went out to all 20 customers this morning."
+      }
+     ]
+    },
+    "start-ai-coding-tool-billing-team": {
+     "key": "start-ai-coding-tool-billing-team",
+     "title": "Start AI coding tool with billing team",
+     "initiative": "ai_engineering",
+     "owner": "Lena Hartwig",
+     "due": "2027-01-18",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "ENG-09",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Jira",
+       "date": "2027-01-13",
+       "quote": "ENG-09 Start AI coding tool with the billing team | assignee: Lena Hartwig | due: 2027-01-18 | status: To do"
+      }
+     ]
+    },
+    "security-training-engineers-ai-coding-tool": {
+     "key": "security-training-engineers-ai-coding-tool",
+     "title": "Security training for engineers on AI coding tool",
+     "initiative": "ai_engineering",
+     "owner": "Lena Hartwig",
+     "due": "2027-02-05",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "ENG-12",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Jira",
+       "date": "2027-01-13",
+       "quote": "ENG-12 Security training for engineers on the AI coding tool | assignee: Lena Hartwig | due: 2027-02-05 | status: To do | comment by Lena Hartwig: Moved from 22 January, nobody is waiting for it."
+      }
+     ]
+    }
+   },
+   "pushed": [
+    {
+     "kind": "wrong_order",
+     "waits": "move-first-20-customers-cloud",
+     "first": "security-review-cloud",
+     "gap_days": 7,
+     "decide_by": "2027-01-18",
+     "rule_quote": {
+      "key": "security-review-cloud",
+      "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced.",
+      "meeting": "Cloud weekly",
+      "date": "2027-01-11"
+     },
+     "change_quote": {
+      "meeting": "Jira",
+      "date": "2027-01-13",
+      "quote": "SEC-41 External security review of the cloud platform | assignee: Mira Vogt | due: 2027-01-27 | status: In progress | comment by Mira Vogt: The outside testers are not available this week, new date is 27 January."
+     }
+    }
+   ],
+   "watch": [],
+   "initiatives": {
+    "cloud_move": "blocked",
+    "ai_assistant": "no news yet",
+    "ai_engineering": "on track"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-01-14_product.md",
+    "date": "2027-01-14",
+    "name": "Product weekly",
+    "kind": "meeting notes",
+    "notes": "Product weekly, Thursday 14 January 2027\nAttendees: Priya Nair, Lena Hartwig, Tomas Brandt\n\n- The AI assistant goes to ten pilot customers on 1 February. Priya Nair owns the pilot.\n- The pilot cannot start before we have written rules for what the assistant may do without asking.\n- The rules are due on 22 January. Nobody took this yet.\n- Priya Nair would like a mobile version of the assistant one day. Parked, not decided.\n",
+    "tickets": {}
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "pilot-ai-assistant-ten-customers",
+      "title": "AI assistant pilot with ten customers",
+      "initiative": "ai_assistant",
+      "owner": "Priya Nair",
+      "date_text": "1 February",
+      "status": "open",
+      "quote": "The AI assistant goes to ten pilot customers on 1 February."
+     },
+     {
+      "key": "write-assistant-autonomy-rules",
+      "title": "Write rules for assistant actions without asking",
+      "initiative": "ai_assistant",
+      "owner": null,
+      "date_text": "22 January",
+      "status": "open",
+      "quote": "The rules are due on 22 January."
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "move-first-20-customers-cloud",
+      "first": [
+       "security-review-cloud",
+       "replace-shared-admin-passwords"
+      ],
+      "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced."
+     },
+     {
+      "waiting": "pilot-ai-assistant-ten-customers",
+      "first": [
+       "write-assistant-autonomy-rules"
+      ],
+      "quote": "The pilot cannot start before we have written rules for what the assistant may do without asking."
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "move-first-20-customers-cloud": {
+     "key": "move-first-20-customers-cloud",
+     "title": "Move first 20 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Daniel Kruse",
+     "due": "2027-01-20",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "security-review-cloud",
+        "replace-shared-admin-passwords"
+       ],
+       "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced.",
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "We move the first 20 customers to the cloud on 20 January."
+      }
+     ]
+    },
+    "security-review-cloud": {
+     "key": "security-review-cloud",
+     "title": "Security review of cloud systems",
+     "initiative": "cloud_move",
+     "owner": "Mira Vogt",
+     "due": "2027-01-27",
+     "moved_from": "2027-01-15",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "SEC-41",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "The security review is planned for 15 January."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-01-13",
+       "quote": "SEC-41 External security review of the cloud platform | assignee: Mira Vogt | due: 2027-01-27 | status: In progress | comment by Mira Vogt: The outside testers are not available this week, new date is 27 January."
+      }
+     ]
+    },
+    "replace-shared-admin-passwords": {
+     "key": "replace-shared-admin-passwords",
+     "title": "Replace shared admin passwords",
+     "initiative": "cloud_move",
+     "owner": "Oskar Lindt",
+     "due": "2027-01-15",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "SEC-44",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-01-13",
+       "quote": "SEC-44 Replace shared admin passwords in the cloud accounts | assignee: Oskar Lindt | due: 2027-01-15 | status: In progress"
+      }
+     ]
+    },
+    "send-move-instructions-customers": {
+     "key": "send-move-instructions-customers",
+     "title": "Send move instructions to first customers",
+     "initiative": "cloud_move",
+     "owner": "Tomas Brandt",
+     "due": "2027-01-14",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "Tomas Brandt sends the move instructions to these customers by Thursday."
+      },
+      {
+       "meeting": "Email from Tomas Brandt",
+       "date": "2027-01-12",
+       "quote": "the move instructions went out to all 20 customers this morning."
+      }
+     ]
+    },
+    "start-ai-coding-tool-billing-team": {
+     "key": "start-ai-coding-tool-billing-team",
+     "title": "Start AI coding tool with billing team",
+     "initiative": "ai_engineering",
+     "owner": "Lena Hartwig",
+     "due": "2027-01-18",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "ENG-09",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Jira",
+       "date": "2027-01-13",
+       "quote": "ENG-09 Start AI coding tool with the billing team | assignee: Lena Hartwig | due: 2027-01-18 | status: To do"
+      }
+     ]
+    },
+    "security-training-engineers-ai-coding-tool": {
+     "key": "security-training-engineers-ai-coding-tool",
+     "title": "Security training for engineers on AI coding tool",
+     "initiative": "ai_engineering",
+     "owner": "Lena Hartwig",
+     "due": "2027-02-05",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "ENG-12",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Jira",
+       "date": "2027-01-13",
+       "quote": "ENG-12 Security training for engineers on the AI coding tool | assignee: Lena Hartwig | due: 2027-02-05 | status: To do | comment by Lena Hartwig: Moved from 22 January, nobody is waiting for it."
+      }
+     ]
+    },
+    "pilot-ai-assistant-ten-customers": {
+     "key": "pilot-ai-assistant-ten-customers",
+     "title": "AI assistant pilot with ten customers",
+     "initiative": "ai_assistant",
+     "owner": "Priya Nair",
+     "due": "2027-02-01",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "write-assistant-autonomy-rules"
+       ],
+       "quote": "The pilot cannot start before we have written rules for what the assistant may do without asking.",
+       "meeting": "Product weekly",
+       "date": "2027-01-14"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Product weekly",
+       "date": "2027-01-14",
+       "quote": "The AI assistant goes to ten pilot customers on 1 February."
+      }
+     ]
+    },
+    "write-assistant-autonomy-rules": {
+     "key": "write-assistant-autonomy-rules",
+     "title": "Write rules for assistant actions without asking",
+     "initiative": "ai_assistant",
+     "owner": null,
+     "due": "2027-01-22",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Product weekly",
+       "date": "2027-01-14",
+       "quote": "The rules are due on 22 January."
+      }
+     ]
+    }
+   },
+   "pushed": [
+    {
+     "kind": "wrong_order",
+     "waits": "move-first-20-customers-cloud",
+     "first": "security-review-cloud",
+     "gap_days": 7,
+     "decide_by": "2027-01-18",
+     "rule_quote": {
+      "key": "security-review-cloud",
+      "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced.",
+      "meeting": "Cloud weekly",
+      "date": "2027-01-11"
+     },
+     "change_quote": {
+      "meeting": "Jira",
+      "date": "2027-01-13",
+      "quote": "SEC-41 External security review of the cloud platform | assignee: Mira Vogt | due: 2027-01-27 | status: In progress | comment by Mira Vogt: The outside testers are not available this week, new date is 27 January."
+     }
+    }
+   ],
+   "watch": [
+    {
+     "key": "write-assistant-autonomy-rules",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "blocked",
+    "ai_assistant": "at risk",
+    "ai_engineering": "on track"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-01-18_jira.json",
+    "date": "2027-01-18",
+    "name": "Jira",
+    "kind": "Jira",
+    "notes": "SEC-44 Replace shared admin passwords in the cloud accounts | assignee: Oskar Lindt | due: 2027-01-15 | status: In progress | comment by Oskar Lindt: Half done, waiting for access to two accounts.\nENG-09 Start AI coding tool with the billing team | assignee: Lena Hartwig | due: 2027-01-18 | status: Done",
+    "tickets": {
+     "SEC-44": {
+      "id": "SEC-44",
+      "summary": "Replace shared admin passwords in the cloud accounts",
+      "assignee": "Oskar Lindt",
+      "due": "2027-01-15",
+      "status": "In progress",
+      "blocked_by": [],
+      "comment": {
+       "by": "Oskar Lindt",
+       "text": "Half done, waiting for access to two accounts."
+      }
+     },
+     "ENG-09": {
+      "id": "ENG-09",
+      "summary": "Start AI coding tool with the billing team",
+      "assignee": "Lena Hartwig",
+      "due": "2027-01-18",
+      "status": "Done",
+      "blocked_by": [],
+      "comment": null
+     }
+    }
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "replace-shared-admin-passwords",
+      "title": "Replace shared admin passwords in cloud accounts",
+      "initiative": "cloud_move",
+      "owner": "Oskar Lindt",
+      "date_text": "2027-01-15",
+      "status": "open",
+      "quote": "SEC-44 Replace shared admin passwords in the cloud accounts | assignee: Oskar Lindt | due: 2027-01-15 | status: In progress | comment by Oskar Lindt: Half done, waiting for access to two accounts."
+     },
+     {
+      "key": "start-ai-coding-tool-billing-team",
+      "title": "Start AI coding tool with billing team",
+      "initiative": "ai_engineering",
+      "owner": "Lena Hartwig",
+      "date_text": "2027-01-18",
+      "status": "done",
+      "quote": "ENG-09 Start AI coding tool with the billing team | assignee: Lena Hartwig | due: 2027-01-18 | status: Done"
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "move-first-20-customers-cloud",
+      "first": [
+       "security-review-cloud",
+       "replace-shared-admin-passwords"
+      ],
+      "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced."
+     },
+     {
+      "waiting": "pilot-ai-assistant-ten-customers",
+      "first": [
+       "write-assistant-autonomy-rules"
+      ],
+      "quote": "The pilot cannot start before we have written rules for what the assistant may do without asking."
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "move-first-20-customers-cloud": {
+     "key": "move-first-20-customers-cloud",
+     "title": "Move first 20 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Daniel Kruse",
+     "due": "2027-01-20",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "security-review-cloud",
+        "replace-shared-admin-passwords"
+       ],
+       "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced.",
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "We move the first 20 customers to the cloud on 20 January."
+      }
+     ]
+    },
+    "security-review-cloud": {
+     "key": "security-review-cloud",
+     "title": "Security review of cloud systems",
+     "initiative": "cloud_move",
+     "owner": "Mira Vogt",
+     "due": "2027-01-27",
+     "moved_from": "2027-01-15",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "SEC-41",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "The security review is planned for 15 January."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-01-13",
+       "quote": "SEC-41 External security review of the cloud platform | assignee: Mira Vogt | due: 2027-01-27 | status: In progress | comment by Mira Vogt: The outside testers are not available this week, new date is 27 January."
+      }
+     ]
+    },
+    "replace-shared-admin-passwords": {
+     "key": "replace-shared-admin-passwords",
+     "title": "Replace shared admin passwords",
+     "initiative": "cloud_move",
+     "owner": "Oskar Lindt",
+     "due": "2027-01-15",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "SEC-44",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-01-13",
+       "quote": "SEC-44 Replace shared admin passwords in the cloud accounts | assignee: Oskar Lindt | due: 2027-01-15 | status: In progress"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-01-18",
+       "quote": "SEC-44 Replace shared admin passwords in the cloud accounts | assignee: Oskar Lindt | due: 2027-01-15 | status: In progress | comment by Oskar Lindt: Half done, waiting for access to two accounts."
+      }
+     ]
+    },
+    "send-move-instructions-customers": {
+     "key": "send-move-instructions-customers",
+     "title": "Send move instructions to first customers",
+     "initiative": "cloud_move",
+     "owner": "Tomas Brandt",
+     "due": "2027-01-14",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "Tomas Brandt sends the move instructions to these customers by Thursday."
+      },
+      {
+       "meeting": "Email from Tomas Brandt",
+       "date": "2027-01-12",
+       "quote": "the move instructions went out to all 20 customers this morning."
+      }
+     ]
+    },
+    "start-ai-coding-tool-billing-team": {
+     "key": "start-ai-coding-tool-billing-team",
+     "title": "Start AI coding tool with billing team",
+     "initiative": "ai_engineering",
+     "owner": "Lena Hartwig",
+     "due": "2027-01-18",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "ENG-09",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Jira",
+       "date": "2027-01-13",
+       "quote": "ENG-09 Start AI coding tool with the billing team | assignee: Lena Hartwig | due: 2027-01-18 | status: To do"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-01-18",
+       "quote": "ENG-09 Start AI coding tool with the billing team | assignee: Lena Hartwig | due: 2027-01-18 | status: Done"
+      }
+     ]
+    },
+    "security-training-engineers-ai-coding-tool": {
+     "key": "security-training-engineers-ai-coding-tool",
+     "title": "Security training for engineers on AI coding tool",
+     "initiative": "ai_engineering",
+     "owner": "Lena Hartwig",
+     "due": "2027-02-05",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "ENG-12",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Jira",
+       "date": "2027-01-13",
+       "quote": "ENG-12 Security training for engineers on the AI coding tool | assignee: Lena Hartwig | due: 2027-02-05 | status: To do | comment by Lena Hartwig: Moved from 22 January, nobody is waiting for it."
+      }
+     ]
+    },
+    "pilot-ai-assistant-ten-customers": {
+     "key": "pilot-ai-assistant-ten-customers",
+     "title": "AI assistant pilot with ten customers",
+     "initiative": "ai_assistant",
+     "owner": "Priya Nair",
+     "due": "2027-02-01",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "write-assistant-autonomy-rules"
+       ],
+       "quote": "The pilot cannot start before we have written rules for what the assistant may do without asking.",
+       "meeting": "Product weekly",
+       "date": "2027-01-14"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Product weekly",
+       "date": "2027-01-14",
+       "quote": "The AI assistant goes to ten pilot customers on 1 February."
+      }
+     ]
+    },
+    "write-assistant-autonomy-rules": {
+     "key": "write-assistant-autonomy-rules",
+     "title": "Write rules for assistant actions without asking",
+     "initiative": "ai_assistant",
+     "owner": null,
+     "due": "2027-01-22",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Product weekly",
+       "date": "2027-01-14",
+       "quote": "The rules are due on 22 January."
+      }
+     ]
+    }
+   },
+   "pushed": [
+    {
+     "kind": "wrong_order",
+     "waits": "move-first-20-customers-cloud",
+     "first": "security-review-cloud",
+     "gap_days": 7,
+     "decide_by": "2027-01-18",
+     "rule_quote": {
+      "key": "security-review-cloud",
+      "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced.",
+      "meeting": "Cloud weekly",
+      "date": "2027-01-11"
+     },
+     "change_quote": {
+      "meeting": "Jira",
+      "date": "2027-01-13",
+      "quote": "SEC-41 External security review of the cloud platform | assignee: Mira Vogt | due: 2027-01-27 | status: In progress | comment by Mira Vogt: The outside testers are not available this week, new date is 27 January."
+     }
+    },
+    {
+     "kind": "first_is_late",
+     "waits": "move-first-20-customers-cloud",
+     "first": "replace-shared-admin-passwords",
+     "gap_days": -5,
+     "decide_by": "2027-01-18",
+     "rule_quote": {
+      "key": "replace-shared-admin-passwords",
+      "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced.",
+      "meeting": "Cloud weekly",
+      "date": "2027-01-11"
+     },
+     "change_quote": {
+      "meeting": "Jira",
+      "date": "2027-01-18",
+      "quote": "SEC-44 Replace shared admin passwords in the cloud accounts | assignee: Oskar Lindt | due: 2027-01-15 | status: In progress | comment by Oskar Lindt: Half done, waiting for access to two accounts."
+     }
+    }
+   ],
+   "watch": [
+    {
+     "key": "replace-shared-admin-passwords",
+     "why": "Late."
+    },
+    {
+     "key": "write-assistant-autonomy-rules",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "blocked",
+    "ai_assistant": "at risk",
+    "ai_engineering": "on track"
+   }
+  }
+ ]
+}

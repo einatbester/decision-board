@@ -1,0 +1,4 @@
+{"tickets": [
+ {"id": "SEC-44", "summary": "Replace shared admin passwords in the cloud accounts", "assignee": "Oskar Lindt", "due": "2027-01-15", "status": "In progress", "blocked_by": [], "comment": {"by": "Oskar Lindt", "text": "Half done, waiting for access to two accounts."}},
+ {"id": "ENG-09", "summary": "Start AI coding tool with the billing team", "assignee": "Lena Hartwig", "due": "2027-01-18", "status": "Done", "blocked_by": [], "comment": null}
+]}

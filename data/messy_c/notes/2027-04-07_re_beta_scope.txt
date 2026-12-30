@@ -1,0 +1,15 @@
+From: Mei Tanaka
+To: Tom Becker; Daniel Okoye
+Date: 7 April 2027
+Subject: RE: beta scope (and a few other things)
+
+Tom, on refunds - talked to legal + support. We are NOT doing it in the beta. Assistant answers from help articles only, no actions on accounts. You ok'd this in the corridor, writing it down so it sticks.
+Maybe revisit refunds in Q3, no promises.
+
+Daniel says the test questions for the assistant (approx 200) will be ready Fri. Beta stays on the 19th IF that's in.
+
+Sofia's usage dashboard for account admins won't make this Friday, she's saying 23rd now. Nobody's waiting on it, it's a nice to have for May.
+
+Also someone in sales promised a customer a Slack bot?? Not on any list of mine. Parking it.
+
+M.

@@ -1,0 +1,219 @@
+{
+ "items": [
+  {
+   "id": "wave1_migration",
+   "phrases": [
+    "first customer batch moves",
+    "batch 1 migration still on"
+   ],
+   "owner": "Priya Raman",
+   "due": "2027-02-26",
+   "status": "open",
+   "initiative": "cloud_move"
+  },
+  {
+   "id": "pen_test",
+   "phrases": [
+    "pen test on new cloud env",
+    "until pen test is closed",
+    "pen test vendor cant start",
+    "vendor kickoff confirmed for monday"
+   ],
+   "owner": "Tom Okafor",
+   "due": "2027-03-05",
+   "status": "open",
+   "initiative": "cloud_move"
+  },
+  {
+   "id": "eval_set",
+   "phrases": [
+    "builds the eval question set",
+    "before eval set signed off",
+    "about the test questions",
+    "Nikhil still writing them"
+   ],
+   "owner": "Nikhil Rao",
+   "due": "2027-02-24",
+   "status": "open",
+   "initiative": "ai_assistant"
+  },
+  {
+   "id": "assistant_beta",
+   "phrases": [
+    "assistant beta for customers",
+    "beta doesnt go out",
+    "needed before beta",
+    "two big accts they get it",
+    "beta goes out Monday",
+    "redo the invite list",
+    "beta invites queued"
+   ],
+   "owner": "Lena Hoffmann",
+   "due": "2027-02-22",
+   "status": "open",
+   "initiative": "ai_assistant"
+  },
+  {
+   "id": "log_redaction",
+   "phrases": [
+    "PII scrubbing on assistant chat",
+    "log redaction is live"
+   ],
+   "owner": "Ravi Menon",
+   "due": "2027-02-17",
+   "status": "done",
+   "initiative": "ai_assistant"
+  },
+  {
+   "id": "usage_policy",
+   "phrases": [
+    "AI usage policy for devs",
+    "policy has to be signed",
+    "AI usage policy - Marco",
+    "usage policy signed by legal"
+   ],
+   "owner": "Marco Silva",
+   "due": "2027-02-17",
+   "status": "done",
+   "initiative": "ai_engineering"
+  },
+  {
+   "id": "dev_training",
+   "phrases": [
+    "1st hands-on session",
+    "before anyone gets trained",
+    "recorded video only",
+    "training on the 23rd stays"
+   ],
+   "owner": "Sofia Lind",
+   "due": "2027-02-23",
+   "status": "open",
+   "initiative": "ai_engineering"
+  },
+  {
+   "id": "assistant_seats",
+   "phrases": [
+    "coding assistant seats to all",
+    "have their assistant seats"
+   ],
+   "owner": "Marco Silva",
+   "due": "2027-02-15",
+   "status": "done",
+   "initiative": "ai_engineering"
+  },
+  {
+   "id": "dev_survey",
+   "phrases": [
+    "send the dev pulse survey",
+    "dev pulse questionnaire",
+    "SL says next fri"
+   ],
+   "owner": "Sofia Lind",
+   "due": "2027-02-26",
+   "status": "open",
+   "initiative": "ai_engineering"
+  },
+  {
+   "id": "cost_dashboard",
+   "phrases": [
+    "spend dashboard for assistant tokens",
+    "token cost view slipping"
+   ],
+   "owner": "Grace Ito",
+   "due": "2027-03-05",
+   "status": "open",
+   "initiative": "ai_assistant"
+  },
+  {
+   "id": "secrets_rotation",
+   "phrases": [
+    "secrets rotation on the prod"
+   ],
+   "owner": "Tom Okafor",
+   "due": null,
+   "status": "done",
+   "initiative": "cloud_move"
+  },
+  {
+   "id": "rollback_playbook",
+   "phrases": [
+    "rollback playbook for the migration",
+    "rollback doc: still no name"
+   ],
+   "owner": null,
+   "due": null,
+   "status": "open",
+   "initiative": "cloud_move"
+  },
+  {
+   "id": "customer_notice",
+   "phrases": [
+    "heads-up mail to the batch 1",
+    "customer heads-up mail sent"
+   ],
+   "owner": "Jonas Weber",
+   "due": "2027-02-19",
+   "status": "done",
+   "initiative": "cloud_move"
+  }
+ ],
+ "links": [
+  [
+   "wave1_migration",
+   "pen_test"
+  ],
+  [
+   "assistant_beta",
+   "eval_set"
+  ],
+  [
+   "assistant_beta",
+   "log_redaction"
+  ],
+  [
+   "dev_training",
+   "usage_policy"
+  ]
+ ],
+ "pushed_after_each_meeting": [
+  [],
+  [],
+  [
+   [
+    "wave1_migration",
+    "pen_test"
+   ]
+  ],
+  [
+   [
+    "wave1_migration",
+    "pen_test"
+   ],
+   [
+    "assistant_beta",
+    "eval_set"
+   ]
+  ],
+  [
+   [
+    "wave1_migration",
+    "pen_test"
+   ],
+   [
+    "assistant_beta",
+    "eval_set"
+   ]
+  ]
+ ],
+ "not_items": [
+  "fine-tuning our own small model",
+  "dark mode for the assistant widget",
+  "hackathon in April",
+  "trying another CI provider",
+  "deploy freeze next week (dropped)",
+  "second cloud region in APAC",
+  "voice input in the assistant widget",
+  "AI code review bot on every pull request",
+  "broken coffee machine, pizza, HDMI cable, birthday cake and other side talk"
+ ]
+}

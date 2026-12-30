@@ -209,6 +209,11 @@
      }
     ]
    },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
+   },
    "problems": [
     "'Roll out coding assistant to all engineers' left out: its quote is not in the source (\"buying seats this week, rollout to all eng Mon 19th.\").",
     "Rule without a task: \"but: data handling training has to happen before anyone gets a seat.\" Which task has to wait?"
@@ -415,6 +420,30 @@
      "date": "2027-04-05"
     }
    ],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "Tom, Oskar, Priya, Mei, Farah (Jonas late)",
+     "look": false
+    },
+    {
+     "line": "voice mode?? Mei saw a demo. Tom: cute. not now",
+     "look": false
+    },
+    {
+     "line": "Farah: going w/ Codelark for the coding assistant. buying seats this week, rollout to all eng Mon 19th",
+     "look": true
+    },
+    {
+     "line": "coffee machine on 3rd floor broken again",
+     "look": false
+    }
+   ],
+   "decisions": [],
    "pushed": [],
    "watch": [
     {
@@ -508,6 +537,11 @@
       "quote": "Beta stays on the 19th IF that's in."
      }
     ]
+   },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
    },
    "problems": [
     "Rule without a task: \"but: data handling training has to happen before anyone gets a seat.\" Which task has to wait?"
@@ -751,6 +785,22 @@
      "date": "2027-04-05"
     }
    ],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "Maybe revisit refunds in Q3, no promises.",
+     "look": false
+    },
+    {
+     "line": "Also someone in sales promised a customer a Slack bot?? Not on any list of mine. Parking it.",
+     "look": false
+    }
+   ],
+   "decisions": [],
    "pushed": [],
    "watch": [
     {
@@ -959,6 +1009,11 @@
       "quote": "but: data handling training has to happen before anyone gets a seat."
      }
     ]
+   },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
    },
    "problems": [
     "Rule without a task: \"but: data handling training has to happen before anyone gets a seat.\" Which task has to wait?"
@@ -1260,6 +1315,13 @@
      "date": "2027-04-05"
     }
    ],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [],
+   "decisions": [],
    "pushed": [],
    "watch": [
     {
@@ -1426,8 +1488,14 @@
      }
     ]
    },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
+   },
    "problems": [
-    "'Pen test on new tenant storage': owner 'PR' is not in the same line of the source."
+    "'Pen test on new tenant storage': owner 'PR' is not in the same line of the source.",
+    "'Send wave 1 customers heads-up mail': this line has a date that is not on the board: \"heads-up mail must say 20th\""
    ],
    "board": {
     "cloud-first-12-customers-move": {
@@ -1819,6 +1887,26 @@
     }
    },
    "loose": [],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "PT report landed this morning (PR: done, on time). 3 findings, one is ugly - one tenant can list another's file names.",
+     "look": false
+    },
+    {
+     "line": "rule stands, holes closed before anyone moves",
+     "look": false
+    },
+    {
+     "line": "idea (KH): fine tune our own model on the monorepo. FH: lol, no. maybe next year",
+     "look": false
+    }
+   ],
+   "decisions": [],
    "pushed": [],
    "watch": [
     {
@@ -1897,6 +1985,11 @@
       "quote": "but: data handling training has to happen before anyone gets a seat."
      }
     ]
+   },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
    },
    "problems": [],
    "board": {
@@ -2294,6 +2387,97 @@
     }
    },
    "loose": [],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "New slot: Thursday 29 April, 10:00, same room. Old invite for the 15th is cancelled, new one follows (when the calendar lets me).",
+     "look": false
+    },
+    {
+     "line": "If your team has holidays that week tell me and I'll record it.",
+     "look": false
+    },
+    {
+     "line": "Unrelated - whoever borrowed the big HDMI adapter, please.",
+     "look": false
+    }
+   ],
+   "decisions": [
+    {
+     "item": "ai-tools-rollout",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "ai-tools-rollout",
+       "first": "ai-tools-data-rules-session",
+       "gap_days": 10,
+       "decide_by": "2027-04-15",
+       "rule_quote": {
+        "key": "ai-tools-data-rules-session",
+        "quote": "but: data handling training has to happen before anyone gets a seat.",
+        "meeting": "# Monday leads - 5 Apr\nTom",
+        "date": "2027-04-05"
+       },
+       "change_quote": {
+        "meeting": "Email from Ben Adeyemi",
+        "date": "2027-04-12",
+        "quote": "heads up, I have to move the AI data rules training."
+       }
+      }
+     ],
+     "decide_by": "2027-04-15",
+     "questions": [
+      {
+       "to": "Ben Adeyemi",
+       "about": "ai-tools-data-rules-session",
+       "text": "Can \"Mandatory session on AI tool data rules\" be finished before 29 April? What is the earliest date, what does it cost, and by when do you need a yes?"
+      },
+      {
+       "to": null,
+       "about": "ai-tools-rollout",
+       "text": "Did we promise anybody a date for \"Roll out AI tools to engineers\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Wait, go ahead on Friday 30 April",
+       "new": "2027-04-30",
+       "people": "New date, 11 days later.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "Everything that waits for this task moves too."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Monday 19 April, without the missing step",
+       "new": "2027-04-19",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"but: data handling training has to happen before anyone gets a seat.\"",
+       "rule_tone": "bad",
+       "catch": "\"Mandatory session on AI tool data rules\" is not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": false,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [],
+     "no_decision": "The task stays planned for 19 April, although the step before it is not finished."
+    }
+   ],
    "pushed": [
     {
      "kind": "wrong_order",
@@ -2526,6 +2710,11 @@
       "quote": "but: data handling training has to happen before anyone gets a seat."
      }
     ]
+   },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
    },
    "problems": [],
    "board": {
@@ -2958,6 +3147,154 @@
     }
    },
    "loose": [],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [],
+   "decisions": [
+    {
+     "item": "cloud-first-12-customers-move",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "cloud-first-12-customers-move",
+       "first": "fix-pen-test-findings",
+       "gap_days": 3,
+       "decide_by": "2027-04-16",
+       "rule_quote": {
+        "key": "fix-pen-test-findings",
+        "quote": "NOBODY gets moved until that's done + anything nasty is fixed.",
+        "meeting": "# Monday leads - 5 Apr\nTom",
+        "date": "2027-04-05"
+       },
+       "change_quote": {
+        "meeting": "Jira",
+        "date": "2027-04-14",
+        "quote": "QM-140 Remediate storage isolation findings (3) | assignee: Jonas Weil | due: 2027-04-23 | status: In progress | comment by Jonas Weil: Cross-tenant listing needs a schema change, pushing the date"
+       }
+      }
+     ],
+     "decide_by": "2027-04-16",
+     "questions": [
+      {
+       "to": "Jonas Weil",
+       "about": "fix-pen-test-findings",
+       "text": "Can \"Fix serious findings from pen test\" be finished before 23 April? What is the earliest date, what does it cost, and by when do you need a yes?"
+      },
+      {
+       "to": "Oskar Lindqvist",
+       "about": "cloud-first-12-customers-move",
+       "text": "Did we promise anybody a date for \"Move first 12 customers to cloud\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Wait, go ahead on Monday 26 April",
+       "new": "2027-04-26",
+       "people": "New date, 6 days later.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "Everything that waits for this task moves too."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Tuesday 20 April, without the missing step",
+       "new": "2027-04-20",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"NOBODY gets moved until that's done + anything nasty is fixed.\"",
+       "rule_tone": "bad",
+       "catch": "\"Fix serious findings from pen test\" is not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": false,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [],
+     "no_decision": "The task stays planned for 20 April, although the step before it is not finished."
+    },
+    {
+     "item": "ai-tools-rollout",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "ai-tools-rollout",
+       "first": "ai-tools-data-rules-session",
+       "gap_days": 10,
+       "decide_by": "2027-04-15",
+       "rule_quote": {
+        "key": "ai-tools-data-rules-session",
+        "quote": "but: data handling training has to happen before anyone gets a seat.",
+        "meeting": "# Monday leads - 5 Apr\nTom",
+        "date": "2027-04-05"
+       },
+       "change_quote": {
+        "meeting": "Email from Ben Adeyemi",
+        "date": "2027-04-12",
+        "quote": "heads up, I have to move the AI data rules training."
+       }
+      }
+     ],
+     "decide_by": "2027-04-15",
+     "questions": [
+      {
+       "to": "Ben Adeyemi",
+       "about": "ai-tools-data-rules-session",
+       "text": "Can \"Mandatory session on AI tool data rules\" be finished before 29 April? What is the earliest date, what does it cost, and by when do you need a yes?"
+      },
+      {
+       "to": null,
+       "about": "ai-tools-rollout",
+       "text": "Did we promise anybody a date for \"Roll out AI tools to engineers\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Wait, go ahead on Friday 30 April",
+       "new": "2027-04-30",
+       "people": "New date, 11 days later.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "Everything that waits for this task moves too."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Monday 19 April, without the missing step",
+       "new": "2027-04-19",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"but: data handling training has to happen before anyone gets a seat.\"",
+       "rule_tone": "bad",
+       "catch": "\"Mandatory session on AI tool data rules\" is not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": false,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [],
+     "no_decision": "The task stays planned for 19 April, although the step before it is not finished."
+    }
+   ],
    "pushed": [
     {
      "kind": "wrong_order",
@@ -3127,6 +3464,11 @@
       "quote": "TB: not before we see how Tuesday goes. no date"
      }
     ]
+   },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
    },
    "problems": [
     "Rule without a task: \"TB: not before we see how Tuesday goes. no date\" Which task has to wait?"
@@ -3598,6 +3940,186 @@
      "quote": "TB: not before we see how Tuesday goes. no date",
      "meeting": "# leads wrap-up 16/4\npresent: TB",
      "date": "2027-04-16"
+    }
+   ],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "7. someone suggested a second EU region - parked until a customer actually pays for it",
+     "look": false
+    },
+    {
+     "line": "9. offsite in June: Lisbon vs Gdansk, vote by email",
+     "look": false
+    }
+   ],
+   "decisions": [
+    {
+     "item": "cloud-first-12-customers-move",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "cloud-first-12-customers-move",
+       "first": "fix-pen-test-findings",
+       "gap_days": 3,
+       "decide_by": "2027-04-16",
+       "rule_quote": {
+        "key": "fix-pen-test-findings",
+        "quote": "NOBODY gets moved until that's done + anything nasty is fixed.",
+        "meeting": "# Monday leads - 5 Apr\nTom",
+        "date": "2027-04-05"
+       },
+       "change_quote": {
+        "meeting": "# leads wrap-up 16/4\npresent: TB",
+        "date": "2027-04-16",
+        "quote": "JW not here, msg in chat: \"isolation fixes moving along\""
+       }
+      }
+     ],
+     "decide_by": "2027-04-16",
+     "questions": [
+      {
+       "to": "Jonas Weil",
+       "about": "fix-pen-test-findings",
+       "text": "Can \"Fix serious findings from pen test\" be finished before 23 April? What is the earliest date, what does it cost, and by when do you need a yes?"
+      },
+      {
+       "to": "Oskar Lindqvist",
+       "about": "cloud-first-12-customers-move",
+       "text": "Did we promise anybody a date for \"Move first 12 customers to cloud\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Wait, go ahead on Monday 26 April",
+       "new": "2027-04-26",
+       "people": "New date, 6 days later.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "Everything that waits for this task moves too."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Tuesday 20 April, without the missing step",
+       "new": "2027-04-20",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"NOBODY gets moved until that's done + anything nasty is fixed.\"",
+       "rule_tone": "bad",
+       "catch": "\"Fix serious findings from pen test\" is not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": true,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [],
+     "no_decision": "The task stays planned for 20 April, although the step before it is not finished."
+    },
+    {
+     "item": "ai-tools-rollout",
+     "risks": [
+      {
+       "kind": "first_is_late",
+       "waits": "ai-tools-rollout",
+       "first": "data-handling-training",
+       "gap_days": -4,
+       "decide_by": "2027-04-16",
+       "rule_quote": {
+        "key": "data-handling-training",
+        "quote": "but: data handling training has to happen before anyone gets a seat.",
+        "meeting": "# Monday leads - 5 Apr\nTom",
+        "date": "2027-04-05"
+       },
+       "change_quote": {
+        "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+        "date": "2027-04-09",
+        "quote": "training still the 15th per Ben"
+       }
+      },
+      {
+       "kind": "wrong_order",
+       "waits": "ai-tools-rollout",
+       "first": "ai-tools-data-rules-session",
+       "gap_days": 10,
+       "decide_by": "2027-04-16",
+       "rule_quote": {
+        "key": "ai-tools-data-rules-session",
+        "quote": "but: data handling training has to happen before anyone gets a seat.",
+        "meeting": "# Monday leads - 5 Apr\nTom",
+        "date": "2027-04-05"
+       },
+       "change_quote": {
+        "meeting": "Email from Ben Adeyemi",
+        "date": "2027-04-12",
+        "quote": "heads up, I have to move the AI data rules training."
+       }
+      }
+     ],
+     "decide_by": "2027-04-16",
+     "questions": [
+      {
+       "to": "Farah Haddad",
+       "about": "data-handling-training",
+       "text": "When will \"Data handling training for engineers\" be finished, and what is blocking it?"
+      },
+      {
+       "to": "Ben Adeyemi",
+       "about": "ai-tools-data-rules-session",
+       "text": "Can \"Mandatory session on AI tool data rules\" be finished before 29 April? What is the earliest date, what does it cost, and by when do you need a yes?"
+      },
+      {
+       "to": "Farah Haddad",
+       "about": "ai-tools-rollout",
+       "text": "Did we promise anybody a date for \"Roll out AI tools to engineers\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Wait, not before Friday 30 April",
+       "new": null,
+       "people": "The new date is still open.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "\"Data handling training for engineers\" has no new date yet, so it can get later."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Monday 19 April, without the missing steps",
+       "new": "2027-04-19",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"but: data handling training has to happen before anyone gets a seat.\"",
+       "rule_tone": "bad",
+       "catch": "\"Data handling training for engineers\" and \"Mandatory session on AI tool data rules\" are not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": true,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [],
+     "no_decision": "The task stays planned for 19 April, although the step before it is not finished."
     }
    ],
    "pushed": [

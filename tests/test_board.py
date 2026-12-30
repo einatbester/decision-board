@@ -167,6 +167,17 @@ class Board(unittest.TestCase):
         self.assertEqual(add_conditions(b, later, rule("move"), loose), [])
         self.assertEqual((loose, len(judge(b, "2027-01-13")["pushed"])), ([], 1))
 
+    def test_rule_understood_later_may_quote_an_earlier_source(self):
+        b, quote = two_items("27 January"), "No move before the review."
+        for r in b.values():
+            r["conditions"] = []
+        old = {"name": "Old", "date": "2027-01-11", "notes": f"- Mira: {quote} Agreed.", "tickets": {}}
+        new = {"name": "New", "date": "2027-01-13", "notes": "- We move on 20 January.", "tickets": {}}
+        rule = lambda q: LinkExtract(conditions=[{"waiting": "move", "first": ["review"], "quote": q}])
+        self.assertIn("could not be checked", " ".join(add_conditions(b, new, rule("No lunch before the audit."), [], [old])))
+        self.assertEqual(add_conditions(b, new, rule(quote), [], [old]), [])
+        self.assertEqual((b["move"]["conditions"][0]["meeting"], len(judge(b, "2027-01-13")["pushed"])), ("Old", 1))
+
     def test_jira_fields_win_over_the_ai(self):
         t = {"id": "SEC-1", "summary": "Review", "assignee": "Mira Vogt", "due": "2027-01-27", "status": "Done",
              "blocked_by": [], "comment": None}
@@ -230,8 +241,8 @@ class Decisions(unittest.TestCase):
         _, d, _ = self.decide()
         o = {x["id"]: x for x in d["options"]}
         self.assertEqual((d["ready"], d["recommended"], d["decide_by"]), (True, "faster", "2027-01-15"))
-        self.assertEqual((o["faster"]["new"], o["faster"]["cost"], o["faster"]["agreement_tone"]), ("2027-01-25", "6,000 euros.", "ok"))
-        self.assertEqual((o["wait"]["new"], o["wait"]["cost"], o["wait"]["agreement_tone"]), ("2027-01-28", "9,000 euros.", "bad"))
+        self.assertEqual((o["faster"]["new"], o["faster"]["cost"], o["faster"]["agreement_tone"]), ("2027-01-25", "6,000 euros to finish earlier.", "ok"))
+        self.assertEqual((o["wait"]["new"], o["wait"]["cost"], o["wait"]["agreement_tone"]), ("2027-01-28", "9,000 euros, because the promise is broken.", "bad"))
         self.assertEqual((o["keep"]["new"], o["keep"]["rule_tone"]), ("2027-01-20", "bad"))
         self.assertIn("No spare day", o["faster"]["catch"])
 
@@ -255,6 +266,17 @@ class Decisions(unittest.TestCase):
         self.assertNotIn("faster", [o["id"] for o in d["options"]])
         self.assertTrue(d["gone"])
         self.assertIsNone(d["recommended"])
+
+    def test_date_that_can_only_get_later_already_breaks_the_promise(self):
+        b = two_items("27 January")
+        add(b, item("keys", "No move before the review.", deps=[]), item("move", "We move on 20 January.", "20 January"))
+        b["keys"]["due"] = "2027-01-15"
+        b["move"]["conditions"][0]["first"].append("keys")  # late and without a new date
+        risks = judge(b, "2027-01-18")["pushed"]
+        src = [{"name": "Answers", "date": "2027-01-14", "notes": ANSWERS, "kind": "email"}]
+        facts, _ = check_facts(FactExtract(finishes=[], promises=[PROMISE], expects=[]), src, risks, b)
+        wait = next(o for o in build_decisions(b, risks, facts, "2027-01-18")[0]["options"] if o["id"] == "wait")
+        self.assertEqual((wait["new"], wait["agreement_tone"]), (None, "bad"))
 
     def test_without_answers_it_reaches_the_cto_on_the_last_day(self):
         _, d, _ = self.decide(None, None, "2027-01-18")

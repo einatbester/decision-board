@@ -218,8 +218,11 @@ def real_quote(quote: str, notes: str) -> str:
 def nearby(quote: str, notes: str) -> str:
     """The quote's line plus one line before and after: in a conversation, "ok, do it" follows the date."""
     lines = [ln for ln in notes.splitlines() if ln.strip()]
-    i = next((n for n, ln in enumerate(lines) if _flat(quote) in _flat(ln)), None)
-    return "" if i is None else "\n".join(lines[max(0, i - 1): i + 2])
+    hit = [n for n, ln in enumerate(lines) if _flat(quote) in _flat(ln)][:1]
+    if not hit and in_notes(quote, notes):  # an email sentence that runs over two lines
+        hit = [n for n in range(len(lines) - 1) if _flat(quote) in _flat("\n".join(lines[n: n + 4]))][-1:]
+        hit += [hit[0] + 2] if hit else []
+    return "\n".join(lines[max(0, hit[0] - 1): hit[-1] + 2]) if hit else ""
 
 
 def team_list(meetings: list[dict]) -> list[str]:
@@ -356,19 +359,24 @@ def merge(board: dict, meeting: dict, answer: MeetingExtract, team: list[str]) -
     return problems
 
 
-def add_conditions(board: dict, meeting: dict, answer: LinkExtract, loose: list[dict] | None = None) -> list[str]:
+def add_conditions(board: dict, meeting: dict, answer: LinkExtract, loose: list[dict] | None = None,
+                   earlier: list[dict] = ()) -> list[str]:
     """Check each condition and store it on the item that waits. Conditions are only added, never silently lost.
 
     loose = conditions whose waiting item is not on the board. They are kept, shown to a person after every source,
     and move to their item as soon as it appears.
+    earlier = the sources before this one: the AI may understand a rule only later and then quote the old source.
     """
     loose = [] if loose is None else loose
     problems, source = [], {"meeting": meeting["name"], "date": meeting["date"]}
     known = {_flat(c["quote"]): (k, c) for k, v in board.items() for c in v["conditions"]}
     for c in answer.conditions:
-        first = [k for k in dict.fromkeys(c.first) if k in board and k != c.waiting]
+        first, origin = [k for k in dict.fromkeys(c.first) if k in board and k != c.waiting], None
         if _flat(c.quote) not in known and _flat(c.quote) not in {_flat(x["quote"]) for x in loose}:
-            c.quote = real_quote(c.quote, meeting["notes"]) or c.quote
+            for m in (meeting, *reversed(earlier)):
+                if found := real_quote(c.quote, m["notes"]):
+                    c.quote, origin = found, {"meeting": m["name"], "date": m["date"]}
+                    break
         old = known.get(_flat(c.quote))
         kept = next((x for x in loose if _flat(x["quote"]) == _flat(c.quote)), None)
         if kept:
@@ -380,12 +388,12 @@ def add_conditions(board: dict, meeting: dict, answer: LinkExtract, loose: list[
                 loose.remove(kept)
         elif old:
             old[1]["first"] += [k for k in first if k not in old[1]["first"] and k != old[0]]
-        elif not in_notes(c.quote, meeting["notes"]):
+        elif not origin:
             problems.append(f"Condition could not be checked: \"{c.quote}\"")
         elif c.waiting not in board:
-            loose.append({"first": first, "quote": c.quote, **source})
+            loose.append({"first": first, "quote": c.quote, **origin})
         else:
-            new = {"first": first, "quote": c.quote, **source}
+            new = {"first": first, "quote": c.quote, **origin}
             board[c.waiting]["conditions"].append(new)
             known[_flat(c.quote)] = (c.waiting, new)
     tickets = {v["ticket"]: k for k, v in board.items() if v["ticket"]}

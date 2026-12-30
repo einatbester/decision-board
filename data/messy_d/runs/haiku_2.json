@@ -184,6 +184,11 @@
      }
     ]
    },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
+   },
    "problems": [
     "'Golden question set and eval for assistant': date 'mid next wk' is not clear."
    ],
@@ -369,6 +374,22 @@
     }
    },
    "loose": [],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "canteen closed wed, bring lunch",
+     "look": false
+    },
+    {
+     "line": "idea (Pavel): dark mode for internal wiki?? -> parked, nobody has time",
+     "look": false
+    }
+   ],
+   "decisions": [],
    "pushed": [],
    "watch": [
     {
@@ -493,6 +514,11 @@
       "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok."
      }
     ]
+   },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
    },
    "problems": [],
    "board": {
@@ -743,6 +769,18 @@
     }
    },
    "loose": [],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "Someone in sales suggested a voice mode. I said no, not this year.",
+     "look": false
+    }
+   ],
+   "decisions": [],
    "pushed": [],
    "watch": [
     {
@@ -886,6 +924,11 @@
       "quote": "hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it."
      }
     ]
+   },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
    },
    "problems": [],
    "board": {
@@ -1207,6 +1250,26 @@
     }
    },
    "loose": [],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "Gregor Lindt, Ines Moreau, Rui Castellano",
+     "look": false
+    },
+    {
+     "line": "GL wants to buy a GPU box to run models locally -> rejected (cost)",
+     "look": false
+    },
+    {
+     "line": "offsite: vote for lake or mountains by friday!!",
+     "look": false
+    }
+   ],
+   "decisions": [],
    "pushed": [],
    "watch": [
     {
@@ -1478,6 +1541,11 @@
       "quote": "hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it."
      }
     ]
+   },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
    },
    "problems": [],
    "board": {
@@ -1853,6 +1921,13 @@
     }
    },
    "loose": [],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [],
+   "decisions": [],
    "pushed": [],
    "watch": [
     {
@@ -2034,7 +2109,13 @@
      }
     ]
    },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
+   },
    "problems": [
+    "'Move customers to new cloud environment': this line has a date that is not on the board: \"Yusuf takes wave 1 - first batch of customers goes over thu 20th\"",
     "'Usage rules for coding assistant' waits for something that is not on the board: \"policy draft needs works council input, wont make tomorrow.\""
    ],
    "board": {
@@ -2471,6 +2552,97 @@
     }
    },
    "loose": [],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "Anika, Yusuf Aydin, Noor, Ines, Gregor, Rui",
+     "look": false
+    },
+    {
+     "line": "coffee machine on 2nd floor is dead again",
+     "look": false
+    },
+    {
+     "line": "someone floated a slack bot for sales quotes. not now",
+     "look": false
+    }
+   ],
+   "decisions": [
+    {
+     "item": "coding-assistant-seats",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "coding-assistant-seats",
+       "first": "coding-assistant-usage-rules",
+       "gap_days": 4,
+       "decide_by": "2027-05-13",
+       "rule_quote": {
+        "key": "coding-assistant-usage-rules",
+        "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)",
+        "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+        "date": "2027-05-03"
+       },
+       "change_quote": {
+        "meeting": "# planning mon 10th\nAnika",
+        "date": "2027-05-10",
+        "quote": "Ines: policy draft needs works council input, wont make tomorrow. new date fri 21st"
+       }
+      }
+     ],
+     "decide_by": "2027-05-13",
+     "questions": [
+      {
+       "to": "Ines Moreau",
+       "about": "coding-assistant-usage-rules",
+       "text": "Can \"Usage rules for coding assistant\" be finished before 21 May? What is the earliest date, what does it cost, and by when do you need a yes?"
+      },
+      {
+       "to": "Gregor Lindt",
+       "about": "coding-assistant-seats",
+       "text": "Did we promise anybody a date for \"Hand out coding assistant seats\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Wait, go ahead on Monday 24 May",
+       "new": "2027-05-24",
+       "people": "New date, 7 days later.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "Everything that waits for this task moves too."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Monday 17 May, without the missing step",
+       "new": "2027-05-17",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)\"",
+       "rule_tone": "bad",
+       "catch": "\"Usage rules for coding assistant\" is not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": false,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [],
+     "no_decision": "The task stays planned for 17 May, although the step before it is not finished."
+    }
+   ],
    "pushed": [
     {
      "kind": "wrong_order",
@@ -2575,6 +2747,11 @@
       "quote": "hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it."
      }
     ]
+   },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
    },
    "problems": [
     "'Usage rules for coding assistant' waits for something that is not on the board: \"policy draft needs works council input, wont make tomorrow.\""
@@ -3018,6 +3195,89 @@
     }
    },
    "loose": [],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "Scope unchanged, no extra cost.",
+     "look": false
+    }
+   ],
+   "decisions": [
+    {
+     "item": "coding-assistant-seats",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "coding-assistant-seats",
+       "first": "coding-assistant-usage-rules",
+       "gap_days": 4,
+       "decide_by": "2027-05-13",
+       "rule_quote": {
+        "key": "coding-assistant-usage-rules",
+        "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)",
+        "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+        "date": "2027-05-03"
+       },
+       "change_quote": {
+        "meeting": "# planning mon 10th\nAnika",
+        "date": "2027-05-10",
+        "quote": "Ines: policy draft needs works council input, wont make tomorrow. new date fri 21st"
+       }
+      }
+     ],
+     "decide_by": "2027-05-13",
+     "questions": [
+      {
+       "to": "Ines Moreau",
+       "about": "coding-assistant-usage-rules",
+       "text": "Can \"Usage rules for coding assistant\" be finished before 21 May? What is the earliest date, what does it cost, and by when do you need a yes?"
+      },
+      {
+       "to": "Gregor Lindt",
+       "about": "coding-assistant-seats",
+       "text": "Did we promise anybody a date for \"Hand out coding assistant seats\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Wait, go ahead on Monday 24 May",
+       "new": "2027-05-24",
+       "people": "New date, 7 days later.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "Everything that waits for this task moves too."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Monday 17 May, without the missing step",
+       "new": "2027-05-17",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)\"",
+       "rule_tone": "bad",
+       "catch": "\"Usage rules for coding assistant\" is not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": false,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [],
+     "no_decision": "The task stays planned for 17 May, although the step before it is not finished."
+    }
+   ],
    "pushed": [
     {
      "kind": "wrong_order",
@@ -3226,6 +3486,11 @@
       "quote": "Rui: admin logging slips to fri 21st (waiting on SIEM access)"
      }
     ]
+   },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
    },
    "problems": [
     "'Usage rules for coding assistant' waits for something that is not on the board: \"policy draft needs works council input, wont make tomorrow.\"",
@@ -3737,6 +4002,163 @@
     }
    },
    "loose": [],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "(Anika taking notes, everyone half gone already)",
+     "look": false
+    },
+    {
+     "line": "noise: offsite = lake. cake in kitchen (Pavel Sorin's bday)",
+     "look": false
+    }
+   ],
+   "decisions": [
+    {
+     "item": "customer-move-to-cloud",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "customer-move-to-cloud",
+       "first": "pen-test-new-tenant",
+       "gap_days": 5,
+       "decide_by": "2027-05-18",
+       "rule_quote": {
+        "key": "pen-test-new-tenant",
+        "quote": "not one customer gets moved over until the pentest is signed off.",
+        "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+        "date": "2027-05-03"
+       },
+       "change_quote": {
+        "meeting": "# friday wrap",
+        "date": "2027-05-14",
+        "quote": "testers back at it since this morning, report date 25th holds"
+       }
+      }
+     ],
+     "decide_by": "2027-05-18",
+     "questions": [
+      {
+       "to": "Hanne Dijkstra",
+       "about": "pen-test-new-tenant",
+       "text": "Can \"External pen test of new tenant environment\" be finished before 25 May? What is the earliest date, what does it cost, and by when do you need a yes?"
+      },
+      {
+       "to": "Yusuf Aydin",
+       "about": "customer-move-to-cloud",
+       "text": "Did we promise anybody a date for \"Move customers to new cloud environment\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Wait, go ahead on Wednesday 26 May",
+       "new": "2027-05-26",
+       "people": "New date, 6 days later.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "Everything that waits for this task moves too."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Thursday 20 May, without the missing step",
+       "new": "2027-05-20",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"not one customer gets moved over until the pentest is signed off.\"",
+       "rule_tone": "bad",
+       "catch": "\"External pen test of new tenant environment\" is not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": false,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [],
+     "no_decision": "The task stays planned for 20 May, although the step before it is not finished."
+    },
+    {
+     "item": "coding-assistant-seats",
+     "risks": [
+      {
+       "kind": "done_early",
+       "waits": "coding-assistant-seats",
+       "first": "coding-assistant-usage-rules",
+       "gap_days": 4,
+       "decide_by": "2027-05-14",
+       "rule_quote": {
+        "key": "coding-assistant-usage-rules",
+        "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)",
+        "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+        "date": "2027-05-03"
+       },
+       "change_quote": {
+        "meeting": "# friday wrap",
+        "date": "2027-05-14",
+        "quote": "usage rules now with works council, still fri 21st"
+       }
+      }
+     ],
+     "decide_by": "2027-05-14",
+     "questions": [
+      {
+       "to": "Ines Moreau",
+       "about": "coding-assistant-usage-rules",
+       "text": "Can \"Usage rules for coding assistant\" be finished before 21 May? What is the earliest date, what does it cost, and by when do you need a yes?"
+      },
+      {
+       "to": "Gregor Lindt",
+       "about": "coding-assistant-seats",
+       "text": "Did we promise anybody a date for \"Hand out coding assistant seats\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Stop it again until \"Usage rules for coding assistant\" is finished",
+       "new": "2027-05-24",
+       "people": "New date, 7 days later.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "People already use it. It stops until 24 May."
+      },
+      {
+       "id": "keep",
+       "title": "Leave it as it is",
+       "new": "2027-05-17",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)\"",
+       "rule_tone": "bad",
+       "catch": "\"Usage rules for coding assistant\" is still open. You accept this risk yourself."
+      }
+     ],
+     "ready": true,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [],
+     "no_decision": "It stays as it is, against our rule."
+    }
+   ],
    "pushed": [
     {
      "kind": "wrong_order",

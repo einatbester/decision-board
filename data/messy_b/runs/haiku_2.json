@@ -1,7 +1,7 @@
 {
  "model": "haiku",
  "run": 2,
- "when": "2026-12-30T15:39",
+ "when": "2026-12-30T18:39",
  "score": {
   "push_missed": [],
   "push_false": [],
@@ -13,7 +13,8 @@
    "ReviewBot trial on payments repo"
   ],
   "split": [
-   "Close pentest critical findings"
+   "Close pentest critical findings",
+   "Finance tags for cost dashboard"
   ],
   "wrong_fields": [
    "pentest_criticals: due is 2027-03-11, should be 2027-03-19",
@@ -78,34 +79,34 @@
    "raw_answer": {
     "items": [
      {
-      "key": "move-wave1-customers",
-      "title": "Move wave 1 customers to cloud",
-      "initiative": "cloud_move",
-      "owner": null,
-      "date_text": "mid march",
-      "status": "open",
-      "quote": "cloud: Priya wants wave 1 customers moved mid march, exact day fri"
-     },
-     {
-      "key": "pentest-cloud-systems",
-      "title": "Pentest of cloud systems",
+      "key": "cloud-security-pentest",
+      "title": "Cloud security pentest by external firm",
       "initiative": "cloud_move",
       "owner": "Tomas B",
       "date_text": null,
       "status": "open",
-      "quote": "Tomas B: pentest firm starts this wk. HARD RULE no customer moves before pentest crits are closed. all agreed"
+      "quote": "Tomas B: pentest firm starts this wk."
      },
      {
-      "key": "close-pentest-criticals",
+      "key": "pentest-criticals-closed",
       "title": "Close pentest critical findings",
       "initiative": "cloud_move",
       "owner": null,
       "date_text": null,
       "status": "open",
-      "quote": "HARD RULE no customer moves before pentest crits are closed. all agreed"
+      "quote": "HARD RULE no customer moves before pentest crits are closed."
      },
      {
-      "key": "switch-off-old-backups",
+      "key": "restore-test-drill",
+      "title": "Restore test drill for backups",
+      "initiative": "cloud_move",
+      "owner": "Nils Aho",
+      "date_text": "this week",
+      "status": "open",
+      "quote": "restore drill = Nils Aho, this week"
+     },
+     {
+      "key": "old-backup-boxes-switch-off",
       "title": "Switch off old backup boxes",
       "initiative": "cloud_move",
       "owner": "Nils",
@@ -114,22 +115,13 @@
       "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works"
      },
      {
-      "key": "restore-test-drill",
-      "title": "Full restore test of backups",
-      "initiative": "cloud_move",
-      "owner": "Nils Aho",
-      "date_text": "this week",
-      "status": "open",
-      "quote": "restore drill = Nils Aho, this week"
-     },
-     {
-      "key": "ai-asst-pilot-beta",
-      "title": "AI assistant beta for pilot customers",
+      "key": "ai-assistant-pilot-beta",
+      "title": "AI assistant beta to pilot customers",
       "initiative": "ai_assistant",
       "owner": null,
       "date_text": "19th",
       "status": "open",
-      "quote": "AI asst: beta to pilot customers the 19th?? Lena says yes, 19th"
+      "quote": "AI asst: beta to pilot customers the 19th??"
      },
      {
       "key": "golden-questions-run",
@@ -163,22 +155,21 @@
    "raw_links": {
     "conditions": [
      {
-      "waiting": "move-wave1-customers",
+      "waiting": null,
       "first": [
-       "pentest-cloud-systems",
-       "close-pentest-criticals"
+       "pentest-criticals-closed"
       ],
       "quote": "HARD RULE no customer moves before pentest crits are closed."
      },
      {
-      "waiting": "switch-off-old-backups",
+      "waiting": "old-backup-boxes-switch-off",
       "first": [
        "restore-test-drill"
       ],
       "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works"
      },
      {
-      "waiting": "ai-asst-pilot-beta",
+      "waiting": "ai-assistant-pilot-beta",
       "first": [
        "golden-questions-run"
       ],
@@ -186,42 +177,18 @@
      }
     ]
    },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
+   },
    "problems": [
-    "'Move wave 1 customers to cloud': date 'mid march' is not clear."
+    "Rule without a task: \"HARD RULE no customer moves before pentest crits are closed.\" Which task has to wait?"
    ],
    "board": {
-    "move-wave1-customers": {
-     "key": "move-wave1-customers",
-     "title": "Move wave 1 customers to cloud",
-     "initiative": "cloud_move",
-     "owner": null,
-     "due": null,
-     "moved_from": null,
-     "date_unclear": true,
-     "status": "open",
-     "ticket": null,
-     "conditions": [
-      {
-       "first": [
-        "pentest-cloud-systems",
-        "close-pentest-criticals"
-       ],
-       "quote": "HARD RULE no customer moves before pentest crits are closed.",
-       "meeting": "# Mon 1/3 leadership sync (my notes",
-       "date": "2027-03-01"
-      }
-     ],
-     "proof": [
-      {
-       "meeting": "# Mon 1/3 leadership sync (my notes",
-       "date": "2027-03-01",
-       "quote": "cloud: Priya wants wave 1 customers moved mid march, exact day fri"
-      }
-     ]
-    },
-    "pentest-cloud-systems": {
-     "key": "pentest-cloud-systems",
-     "title": "Pentest of cloud systems",
+    "cloud-security-pentest": {
+     "key": "cloud-security-pentest",
+     "title": "Cloud security pentest by external firm",
      "initiative": "cloud_move",
      "owner": "Tomas Berg",
      "due": null,
@@ -234,12 +201,12 @@
       {
        "meeting": "# Mon 1/3 leadership sync (my notes",
        "date": "2027-03-01",
-       "quote": "Tomas B: pentest firm starts this wk. HARD RULE no customer moves before pentest crits are closed. all agreed"
+       "quote": "Tomas B: pentest firm starts this wk."
       }
      ]
     },
-    "close-pentest-criticals": {
-     "key": "close-pentest-criticals",
+    "pentest-criticals-closed": {
+     "key": "pentest-criticals-closed",
      "title": "Close pentest critical findings",
      "initiative": "cloud_move",
      "owner": null,
@@ -253,12 +220,31 @@
       {
        "meeting": "# Mon 1/3 leadership sync (my notes",
        "date": "2027-03-01",
-       "quote": "HARD RULE no customer moves before pentest crits are closed. all agreed"
+       "quote": "HARD RULE no customer moves before pentest crits are closed."
       }
      ]
     },
-    "switch-off-old-backups": {
-     "key": "switch-off-old-backups",
+    "restore-test-drill": {
+     "key": "restore-test-drill",
+     "title": "Restore test drill for backups",
+     "initiative": "cloud_move",
+     "owner": "Nils Aho",
+     "due": "2027-03-05",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "restore drill = Nils Aho, this week"
+      }
+     ]
+    },
+    "old-backup-boxes-switch-off": {
+     "key": "old-backup-boxes-switch-off",
      "title": "Switch off old backup boxes",
      "initiative": "cloud_move",
      "owner": "Nils Aho",
@@ -285,28 +271,9 @@
       }
      ]
     },
-    "restore-test-drill": {
-     "key": "restore-test-drill",
-     "title": "Full restore test of backups",
-     "initiative": "cloud_move",
-     "owner": "Nils Aho",
-     "due": "2027-03-05",
-     "moved_from": null,
-     "date_unclear": false,
-     "status": "open",
-     "ticket": null,
-     "conditions": [],
-     "proof": [
-      {
-       "meeting": "# Mon 1/3 leadership sync (my notes",
-       "date": "2027-03-01",
-       "quote": "restore drill = Nils Aho, this week"
-      }
-     ]
-    },
-    "ai-asst-pilot-beta": {
-     "key": "ai-asst-pilot-beta",
-     "title": "AI assistant beta for pilot customers",
+    "ai-assistant-pilot-beta": {
+     "key": "ai-assistant-pilot-beta",
+     "title": "AI assistant beta to pilot customers",
      "initiative": "ai_assistant",
      "owner": null,
      "due": "2027-03-19",
@@ -328,7 +295,7 @@
       {
        "meeting": "# Mon 1/3 leadership sync (my notes",
        "date": "2027-03-01",
-       "quote": "AI asst: beta to pilot customers the 19th?? Lena says yes, 19th"
+       "quote": "AI asst: beta to pilot customers the 19th??"
       }
      ]
     },
@@ -390,34 +357,52 @@
      ]
     }
    },
+   "loose": [
+    {
+     "first": [
+      "pentest-criticals-closed"
+     ],
+     "quote": "HARD RULE no customer moves before pentest crits are closed.",
+     "meeting": "# Mon 1/3 leadership sync (my notes",
+     "date": "2027-03-01"
+    }
+   ],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "coffee machine on 3rd floor dead again. facilites knows",
+     "look": false
+    },
+    {
+     "line": "cloud: Priya wants wave 1 customers moved mid march, exact day fri",
+     "look": true
+    },
+    {
+     "line": "Lena floated voice mode for the asst. nice. not now",
+     "look": false
+    },
+    {
+     "line": "M. asks if we shud host in Asia too. parked til Q3 at least",
+     "look": false
+    }
+   ],
+   "decisions": [],
    "pushed": [],
    "watch": [
     {
-     "key": "move-wave1-customers",
-     "why": "Has to wait for 'Pentest of cloud systems', but a date is missing or unclear, so the order cannot be checked."
-    },
-    {
-     "key": "move-wave1-customers",
-     "why": "Has to wait for 'Close pentest critical findings', but a date is missing or unclear, so the order cannot be checked."
-    },
-    {
-     "key": "move-wave1-customers",
+     "key": "pentest-criticals-closed",
      "why": "No owner yet."
     },
     {
-     "key": "move-wave1-customers",
-     "why": "The latest date is unclear."
-    },
-    {
-     "key": "close-pentest-criticals",
-     "why": "No owner yet."
-    },
-    {
-     "key": "ai-asst-pilot-beta",
+     "key": "ai-assistant-pilot-beta",
      "why": "Has to wait for 'Golden questions run for AI assistant', but a date is missing or unclear, so the order cannot be checked."
     },
     {
-     "key": "ai-asst-pilot-beta",
+     "key": "ai-assistant-pilot-beta",
      "why": "No owner yet."
     }
    ],
@@ -440,7 +425,7 @@
     "items": [
      {
       "key": "agent-mode-code-tool",
-      "title": "Agent mode rollout in code tool",
+      "title": "Agent mode in code tool for engineers",
       "initiative": "ai_engineering",
       "owner": "Marcus",
       "date_text": "22.3",
@@ -449,15 +434,15 @@
      },
      {
       "key": "data-handling-session",
-      "title": "Data handling session before agent mode access",
+      "title": "Data handling session before agent mode",
       "initiative": "ai_engineering",
       "owner": "Sofia",
       "date_text": "Thu 11th",
       "status": "open",
-      "quote": "session = Sofia, proposed Thu 11th, recorded version later maybe"
+      "quote": "Sofia: NOBODY gets agent mode before they did the data handling session."
      },
      {
-      "key": "reviewbot-payments-trial",
+      "key": "reviewbot-trial-payments",
       "title": "ReviewBot trial on payments repo",
       "initiative": "ai_engineering",
       "owner": null,
@@ -491,83 +476,78 @@
       "date_text": "8th",
       "status": "open",
       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+     },
+     {
+      "key": "finance-cost-tags",
+      "title": "Finance tags for cost dashboard",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": null,
+      "status": "open",
+      "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
      }
     ]
    },
    "raw_links": {
     "conditions": [
      {
-      "waiting": "move-wave1-customers",
+      "waiting": "agent-mode-code-tool",
       "first": [
-       "pentest-cloud-systems",
-       "close-pentest-criticals"
+       "data-handling-session"
       ],
-      "quote": "HARD RULE no customer moves before pentest crits are closed."
+      "quote": "NOBODY gets agent mode before they did the data handling session."
      },
      {
-      "waiting": "switch-off-old-backups",
+      "waiting": "cloud-cost-dashboard",
+      "first": [
+       "finance-cost-tags"
+      ],
+      "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+     },
+     {
+      "waiting": null,
+      "first": [
+       "count-tool-licences"
+      ],
+      "quote": "someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)"
+     },
+     {
+      "waiting": "old-backup-boxes-switch-off",
       "first": [
        "restore-test-drill"
       ],
       "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works"
      },
      {
-      "waiting": "ai-asst-pilot-beta",
+      "waiting": "ai-assistant-pilot-beta",
       "first": [
        "golden-questions-run"
       ],
       "quote": "beta waits for the golden questions run (Lena + Dev), no run no beta"
      },
      {
-      "waiting": "agent-mode-code-tool",
+      "waiting": null,
       "first": [
-       "data-handling-session"
+       "pentest-criticals-closed"
       ],
-      "quote": "Sofia: NOBODY gets agent mode before they did the data handling session."
-     },
-     {
-      "waiting": "cloud-cost-dashboard",
-      "first": [],
-      "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+      "quote": "HARD RULE no customer moves before pentest crits are closed."
      }
     ]
    },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
+   },
    "problems": [
-    "'Cloud bill cost dashboard' waits for something that is not on the board: \"Dev also: cost dash waiting on tags from finance, still says 8th\""
+    "'Finance tags for cost dashboard': this line has a date that is not on the board: \"Dev also: cost dash waiting on tags from finance, still says 8th\"",
+    "Rule without a task: \"HARD RULE no customer moves before pentest crits are closed.\" Which task has to wait?",
+    "Rule without a task: \"someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)\" Which task has to wait?"
    ],
    "board": {
-    "move-wave1-customers": {
-     "key": "move-wave1-customers",
-     "title": "Move wave 1 customers to cloud",
-     "initiative": "cloud_move",
-     "owner": null,
-     "due": null,
-     "moved_from": null,
-     "date_unclear": true,
-     "status": "open",
-     "ticket": null,
-     "conditions": [
-      {
-       "first": [
-        "pentest-cloud-systems",
-        "close-pentest-criticals"
-       ],
-       "quote": "HARD RULE no customer moves before pentest crits are closed.",
-       "meeting": "# Mon 1/3 leadership sync (my notes",
-       "date": "2027-03-01"
-      }
-     ],
-     "proof": [
-      {
-       "meeting": "# Mon 1/3 leadership sync (my notes",
-       "date": "2027-03-01",
-       "quote": "cloud: Priya wants wave 1 customers moved mid march, exact day fri"
-      }
-     ]
-    },
-    "pentest-cloud-systems": {
-     "key": "pentest-cloud-systems",
-     "title": "Pentest of cloud systems",
+    "cloud-security-pentest": {
+     "key": "cloud-security-pentest",
+     "title": "Cloud security pentest by external firm",
      "initiative": "cloud_move",
      "owner": "Tomas Berg",
      "due": null,
@@ -580,12 +560,12 @@
       {
        "meeting": "# Mon 1/3 leadership sync (my notes",
        "date": "2027-03-01",
-       "quote": "Tomas B: pentest firm starts this wk. HARD RULE no customer moves before pentest crits are closed. all agreed"
+       "quote": "Tomas B: pentest firm starts this wk."
       }
      ]
     },
-    "close-pentest-criticals": {
-     "key": "close-pentest-criticals",
+    "pentest-criticals-closed": {
+     "key": "pentest-criticals-closed",
      "title": "Close pentest critical findings",
      "initiative": "cloud_move",
      "owner": null,
@@ -599,12 +579,31 @@
       {
        "meeting": "# Mon 1/3 leadership sync (my notes",
        "date": "2027-03-01",
-       "quote": "HARD RULE no customer moves before pentest crits are closed. all agreed"
+       "quote": "HARD RULE no customer moves before pentest crits are closed."
       }
      ]
     },
-    "switch-off-old-backups": {
-     "key": "switch-off-old-backups",
+    "restore-test-drill": {
+     "key": "restore-test-drill",
+     "title": "Restore test drill for backups",
+     "initiative": "cloud_move",
+     "owner": "Nils Aho",
+     "due": "2027-03-05",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "restore drill = Nils Aho, this week"
+      }
+     ]
+    },
+    "old-backup-boxes-switch-off": {
+     "key": "old-backup-boxes-switch-off",
      "title": "Switch off old backup boxes",
      "initiative": "cloud_move",
      "owner": "Nils Aho",
@@ -631,28 +630,9 @@
       }
      ]
     },
-    "restore-test-drill": {
-     "key": "restore-test-drill",
-     "title": "Full restore test of backups",
-     "initiative": "cloud_move",
-     "owner": "Nils Aho",
-     "due": "2027-03-05",
-     "moved_from": null,
-     "date_unclear": false,
-     "status": "open",
-     "ticket": null,
-     "conditions": [],
-     "proof": [
-      {
-       "meeting": "# Mon 1/3 leadership sync (my notes",
-       "date": "2027-03-01",
-       "quote": "restore drill = Nils Aho, this week"
-      }
-     ]
-    },
-    "ai-asst-pilot-beta": {
-     "key": "ai-asst-pilot-beta",
-     "title": "AI assistant beta for pilot customers",
+    "ai-assistant-pilot-beta": {
+     "key": "ai-assistant-pilot-beta",
+     "title": "AI assistant beta to pilot customers",
      "initiative": "ai_assistant",
      "owner": null,
      "due": "2027-03-19",
@@ -674,7 +654,7 @@
       {
        "meeting": "# Mon 1/3 leadership sync (my notes",
        "date": "2027-03-01",
-       "quote": "AI asst: beta to pilot customers the 19th?? Lena says yes, 19th"
+       "quote": "AI asst: beta to pilot customers the 19th??"
       }
      ]
     },
@@ -717,7 +697,7 @@
        "first": [
         "data-handling-session"
        ],
-       "quote": "Sofia: NOBODY gets agent mode before they did the data handling session.",
+       "quote": "NOBODY gets agent mode before they did the data handling session.",
        "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
        "date": "2027-03-03"
       }
@@ -747,7 +727,9 @@
      "ticket": null,
      "conditions": [
       {
-       "first": [],
+       "first": [
+        "finance-cost-tags"
+       ],
        "quote": "Dev also: cost dash waiting on tags from finance, still says 8th",
        "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
        "date": "2027-03-03"
@@ -768,7 +750,7 @@
     },
     "data-handling-session": {
      "key": "data-handling-session",
-     "title": "Data handling session before agent mode access",
+     "title": "Data handling session before agent mode",
      "initiative": "ai_engineering",
      "owner": "Sofia Ruiz",
      "due": "2027-03-11",
@@ -781,12 +763,12 @@
       {
        "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
        "date": "2027-03-03",
-       "quote": "session = Sofia, proposed Thu 11th, recorded version later maybe"
+       "quote": "Sofia: NOBODY gets agent mode before they did the data handling session."
       }
      ]
     },
-    "reviewbot-payments-trial": {
-     "key": "reviewbot-payments-trial",
+    "reviewbot-trial-payments": {
+     "key": "reviewbot-trial-payments",
      "title": "ReviewBot trial on payments repo",
      "initiative": "ai_engineering",
      "owner": null,
@@ -822,36 +804,93 @@
        "quote": "someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)"
       }
      ]
+    },
+    "finance-cost-tags": {
+     "key": "finance-cost-tags",
+     "title": "Finance tags for cost dashboard",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+      }
+     ]
     }
    },
+   "loose": [
+    {
+     "first": [
+      "pentest-criticals-closed"
+     ],
+     "quote": "HARD RULE no customer moves before pentest crits are closed.",
+     "meeting": "# Mon 1/3 leadership sync (my notes",
+     "date": "2027-03-01"
+    },
+    {
+     "first": [
+      "count-tool-licences"
+     ],
+     "quote": "someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)",
+     "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+     "date": "2027-03-03"
+    }
+   ],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "Eng tooling / AI in dev - Wed 3 Mar",
+     "look": false
+    },
+    {
+     "line": "session = Sofia, proposed Thu 11th, recorded version later maybe",
+     "look": true
+    },
+    {
+     "line": "trial ReviewBot on payments repo from next week -> yes do it",
+     "look": false
+    },
+    {
+     "line": "idea: internal hackathon in may?? Sofia likes, no decision",
+     "look": true
+    },
+    {
+     "line": "side: payments team dog visits friday, allergic ppl pls note",
+     "look": false
+    }
+   ],
+   "decisions": [],
    "pushed": [],
    "watch": [
     {
-     "key": "move-wave1-customers",
-     "why": "Has to wait for 'Pentest of cloud systems', but a date is missing or unclear, so the order cannot be checked."
-    },
-    {
-     "key": "move-wave1-customers",
-     "why": "Has to wait for 'Close pentest critical findings', but a date is missing or unclear, so the order cannot be checked."
-    },
-    {
-     "key": "move-wave1-customers",
+     "key": "pentest-criticals-closed",
      "why": "No owner yet."
     },
     {
-     "key": "move-wave1-customers",
-     "why": "The latest date is unclear."
-    },
-    {
-     "key": "close-pentest-criticals",
+     "key": "ai-assistant-pilot-beta",
      "why": "No owner yet."
     },
     {
-     "key": "ai-asst-pilot-beta",
-     "why": "No owner yet."
+     "key": "cloud-cost-dashboard",
+     "why": "Has to wait for 'Finance tags for cost dashboard', but a date is missing or unclear, so the order cannot be checked."
     },
     {
      "key": "count-tool-licences",
+     "why": "No owner yet."
+    },
+    {
+     "key": "finance-cost-tags",
      "why": "No owner yet."
     }
    ],
@@ -873,8 +912,8 @@
    "raw_answer": {
     "items": [
      {
-      "key": "move-wave1-customers",
-      "title": "Move wave 1 customers to cloud",
+      "key": "wave-1-customer-move",
+      "title": "Move first 12 customers to cloud",
       "initiative": "cloud_move",
       "owner": "PN",
       "date_text": "Mon the 15th",
@@ -882,7 +921,7 @@
       "quote": "date fixed: Mon the 15th. first 12 customers move. PN owns"
      },
      {
-      "key": "heads-up-mail-wave1-customers",
+      "key": "wave-1-heads-up-mail",
       "title": "Send heads-up mail to wave 1 customers",
       "initiative": "cloud_move",
       "owner": "Hannah",
@@ -891,26 +930,26 @@
       "quote": "Hannah to send the heads-up mail to wave 1 custs by Wed 10th (she's not here, Priya will tell her)"
      },
      {
-      "key": "pentest-cloud-systems",
-      "title": "Pentest of cloud systems",
+      "key": "cloud-security-pentest",
+      "title": "Cloud security pentest by external firm",
       "initiative": "cloud_move",
       "owner": null,
       "date_text": "9th",
       "status": "open",
-      "quote": "pentesters began Wed, report ~9th. Tomas: crit fixes done by 12th, tight but ok"
+      "quote": "pentesters began Wed, report ~9th."
      },
      {
-      "key": "close-pentest-criticals",
+      "key": "pentest-criticals-closed",
       "title": "Close pentest critical findings",
       "initiative": "cloud_move",
       "owner": "Tomas",
       "date_text": "12th",
       "status": "open",
-      "quote": "pentesters began Wed, report ~9th. Tomas: crit fixes done by 12th, tight but ok"
+      "quote": "Tomas: crit fixes done by 12th, tight but ok"
      },
      {
       "key": "restore-test-drill",
-      "title": "Full restore test of backups",
+      "title": "Restore test drill for backups",
       "initiative": "cloud_move",
       "owner": null,
       "date_text": "yesterday",
@@ -918,7 +957,7 @@
       "quote": "Nils: restore drill PASSED yesterday, 3h40."
      },
      {
-      "key": "switch-off-old-backups",
+      "key": "old-backup-boxes-switch-off",
       "title": "Switch off old backup boxes",
       "initiative": "cloud_move",
       "owner": null,
@@ -931,13 +970,13 @@
       "title": "Cloud bill cost dashboard",
       "initiative": "cloud_move",
       "owner": null,
-      "date_text": "the 12th",
+      "date_text": "12th",
       "status": "open",
-      "quote": "cost dashbord slips, now the 12th (finance tags). nobody blocked"
+      "quote": "cost dashbord slips, now the 12th (finance tags)."
      },
      {
-      "key": "ai-asst-pilot-beta",
-      "title": "AI assistant beta for pilot customers",
+      "key": "ai-assistant-pilot-beta",
+      "title": "AI assistant beta to pilot customers",
       "initiative": "ai_assistant",
       "owner": null,
       "date_text": "Mon 22nd",
@@ -946,7 +985,7 @@
      },
      {
       "key": "data-handling-session",
-      "title": "Data handling session before agent mode access",
+      "title": "Data handling session before agent mode",
       "initiative": "ai_engineering",
       "owner": null,
       "date_text": "Thu the 18th",
@@ -958,22 +997,14 @@
    "raw_links": {
     "conditions": [
      {
-      "waiting": "move-wave1-customers",
-      "first": [
-       "pentest-cloud-systems",
-       "close-pentest-criticals"
-      ],
-      "quote": "HARD RULE no customer moves before pentest crits are closed."
-     },
-     {
-      "waiting": "switch-off-old-backups",
+      "waiting": "old-backup-boxes-switch-off",
       "first": [
        "restore-test-drill"
       ],
       "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works"
      },
      {
-      "waiting": "ai-asst-pilot-beta",
+      "waiting": "ai-assistant-pilot-beta",
       "first": [
        "golden-questions-run"
       ],
@@ -984,56 +1015,44 @@
       "first": [
        "data-handling-session"
       ],
-      "quote": "Sofia: NOBODY gets agent mode before they did the data handling session."
+      "quote": "NOBODY gets agent mode before they did the data handling session."
      },
      {
       "waiting": "cloud-cost-dashboard",
-      "first": [],
+      "first": [
+       "finance-cost-tags"
+      ],
       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+     },
+     {
+      "waiting": "wave-1-customer-move",
+      "first": [
+       "cloud-security-pentest",
+       "pentest-criticals-closed"
+      ],
+      "quote": "HARD RULE no customer moves before pentest crits are closed."
+     },
+     {
+      "waiting": null,
+      "first": [
+       "count-tool-licences"
+      ],
+      "quote": "someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)"
      }
     ]
    },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
+   },
    "problems": [
-    "'Cloud bill cost dashboard' waits for something that is not on the board: \"Dev also: cost dash waiting on tags from finance, still says 8th\""
+    "Rule without a task: \"someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)\" Which task has to wait?"
    ],
    "board": {
-    "move-wave1-customers": {
-     "key": "move-wave1-customers",
-     "title": "Move wave 1 customers to cloud",
-     "initiative": "cloud_move",
-     "owner": "Priya Natarajan",
-     "due": "2027-03-15",
-     "moved_from": null,
-     "date_unclear": false,
-     "status": "open",
-     "ticket": null,
-     "conditions": [
-      {
-       "first": [
-        "pentest-cloud-systems",
-        "close-pentest-criticals"
-       ],
-       "quote": "HARD RULE no customer moves before pentest crits are closed.",
-       "meeting": "# Mon 1/3 leadership sync (my notes",
-       "date": "2027-03-01"
-      }
-     ],
-     "proof": [
-      {
-       "meeting": "# Mon 1/3 leadership sync (my notes",
-       "date": "2027-03-01",
-       "quote": "cloud: Priya wants wave 1 customers moved mid march, exact day fri"
-      },
-      {
-       "meeting": "## Cloud move check-in",
-       "date": "2027-03-05",
-       "quote": "date fixed: Mon the 15th. first 12 customers move. PN owns"
-      }
-     ]
-    },
-    "pentest-cloud-systems": {
-     "key": "pentest-cloud-systems",
-     "title": "Pentest of cloud systems",
+    "cloud-security-pentest": {
+     "key": "cloud-security-pentest",
+     "title": "Cloud security pentest by external firm",
      "initiative": "cloud_move",
      "owner": "Tomas Berg",
      "due": "2027-03-09",
@@ -1046,17 +1065,17 @@
       {
        "meeting": "# Mon 1/3 leadership sync (my notes",
        "date": "2027-03-01",
-       "quote": "Tomas B: pentest firm starts this wk. HARD RULE no customer moves before pentest crits are closed. all agreed"
+       "quote": "Tomas B: pentest firm starts this wk."
       },
       {
        "meeting": "## Cloud move check-in",
        "date": "2027-03-05",
-       "quote": "pentesters began Wed, report ~9th. Tomas: crit fixes done by 12th, tight but ok"
+       "quote": "pentesters began Wed, report ~9th."
       }
      ]
     },
-    "close-pentest-criticals": {
-     "key": "close-pentest-criticals",
+    "pentest-criticals-closed": {
+     "key": "pentest-criticals-closed",
      "title": "Close pentest critical findings",
      "initiative": "cloud_move",
      "owner": "Tomas Berg",
@@ -1070,17 +1089,41 @@
       {
        "meeting": "# Mon 1/3 leadership sync (my notes",
        "date": "2027-03-01",
-       "quote": "HARD RULE no customer moves before pentest crits are closed. all agreed"
+       "quote": "HARD RULE no customer moves before pentest crits are closed."
       },
       {
        "meeting": "## Cloud move check-in",
        "date": "2027-03-05",
-       "quote": "pentesters began Wed, report ~9th. Tomas: crit fixes done by 12th, tight but ok"
+       "quote": "Tomas: crit fixes done by 12th, tight but ok"
       }
      ]
     },
-    "switch-off-old-backups": {
-     "key": "switch-off-old-backups",
+    "restore-test-drill": {
+     "key": "restore-test-drill",
+     "title": "Restore test drill for backups",
+     "initiative": "cloud_move",
+     "owner": "Nils Aho",
+     "due": "2027-03-05",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "restore drill = Nils Aho, this week"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Nils: restore drill PASSED yesterday, 3h40."
+      }
+     ]
+    },
+    "old-backup-boxes-switch-off": {
+     "key": "old-backup-boxes-switch-off",
      "title": "Switch off old backup boxes",
      "initiative": "cloud_move",
      "owner": "Nils Aho",
@@ -1112,33 +1155,9 @@
       }
      ]
     },
-    "restore-test-drill": {
-     "key": "restore-test-drill",
-     "title": "Full restore test of backups",
-     "initiative": "cloud_move",
-     "owner": "Nils Aho",
-     "due": "2027-03-05",
-     "moved_from": null,
-     "date_unclear": false,
-     "status": "done",
-     "ticket": null,
-     "conditions": [],
-     "proof": [
-      {
-       "meeting": "# Mon 1/3 leadership sync (my notes",
-       "date": "2027-03-01",
-       "quote": "restore drill = Nils Aho, this week"
-      },
-      {
-       "meeting": "## Cloud move check-in",
-       "date": "2027-03-05",
-       "quote": "Nils: restore drill PASSED yesterday, 3h40."
-      }
-     ]
-    },
-    "ai-asst-pilot-beta": {
-     "key": "ai-asst-pilot-beta",
-     "title": "AI assistant beta for pilot customers",
+    "ai-assistant-pilot-beta": {
+     "key": "ai-assistant-pilot-beta",
+     "title": "AI assistant beta to pilot customers",
      "initiative": "ai_assistant",
      "owner": null,
      "due": "2027-03-22",
@@ -1160,7 +1179,7 @@
       {
        "meeting": "# Mon 1/3 leadership sync (my notes",
        "date": "2027-03-01",
-       "quote": "AI asst: beta to pilot customers the 19th?? Lena says yes, 19th"
+       "quote": "AI asst: beta to pilot customers the 19th??"
       },
       {
        "meeting": "## Cloud move check-in",
@@ -1208,7 +1227,7 @@
        "first": [
         "data-handling-session"
        ],
-       "quote": "Sofia: NOBODY gets agent mode before they did the data handling session.",
+       "quote": "NOBODY gets agent mode before they did the data handling session.",
        "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
        "date": "2027-03-03"
       }
@@ -1238,7 +1257,9 @@
      "ticket": null,
      "conditions": [
       {
-       "first": [],
+       "first": [
+        "finance-cost-tags"
+       ],
        "quote": "Dev also: cost dash waiting on tags from finance, still says 8th",
        "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
        "date": "2027-03-03"
@@ -1258,13 +1279,13 @@
       {
        "meeting": "## Cloud move check-in",
        "date": "2027-03-05",
-       "quote": "cost dashbord slips, now the 12th (finance tags). nobody blocked"
+       "quote": "cost dashbord slips, now the 12th (finance tags)."
       }
      ]
     },
     "data-handling-session": {
      "key": "data-handling-session",
-     "title": "Data handling session before agent mode access",
+     "title": "Data handling session before agent mode",
      "initiative": "ai_engineering",
      "owner": "Sofia Ruiz",
      "due": "2027-03-18",
@@ -1277,7 +1298,7 @@
       {
        "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
        "date": "2027-03-03",
-       "quote": "session = Sofia, proposed Thu 11th, recorded version later maybe"
+       "quote": "Sofia: NOBODY gets agent mode before they did the data handling session."
       },
       {
        "meeting": "## Cloud move check-in",
@@ -1286,8 +1307,8 @@
       }
      ]
     },
-    "reviewbot-payments-trial": {
-     "key": "reviewbot-payments-trial",
+    "reviewbot-trial-payments": {
+     "key": "reviewbot-trial-payments",
      "title": "ReviewBot trial on payments repo",
      "initiative": "ai_engineering",
      "owner": null,
@@ -1324,8 +1345,56 @@
       }
      ]
     },
-    "heads-up-mail-wave1-customers": {
-     "key": "heads-up-mail-wave1-customers",
+    "finance-cost-tags": {
+     "key": "finance-cost-tags",
+     "title": "Finance tags for cost dashboard",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+      }
+     ]
+    },
+    "wave-1-customer-move": {
+     "key": "wave-1-customer-move",
+     "title": "Move first 12 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Priya Natarajan",
+     "due": "2027-03-15",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "pentest-criticals-closed",
+        "cloud-security-pentest"
+       ],
+       "quote": "HARD RULE no customer moves before pentest crits are closed.",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "date fixed: Mon the 15th. first 12 customers move. PN owns"
+      }
+     ]
+    },
+    "wave-1-heads-up-mail": {
+     "key": "wave-1-heads-up-mail",
      "title": "Send heads-up mail to wave 1 customers",
      "initiative": "cloud_move",
      "owner": "Hannah Weiss",
@@ -1344,19 +1413,57 @@
      ]
     }
    },
+   "loose": [
+    {
+     "first": [
+      "count-tool-licences"
+     ],
+     "quote": "someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)",
+     "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+     "date": "2027-03-03"
+    }
+   ],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "Priya / Tomas / Nils / Dev (Lena joined last 5 min)",
+     "look": false
+    },
+    {
+     "line": "(Hannah Weiss out sick-ish, Sofia not here)",
+     "look": false
+    },
+    {
+     "line": "Nils wants to try a new ticketing tool. later, not now",
+     "look": false
+    }
+   ],
+   "decisions": [],
    "pushed": [],
    "watch": [
     {
-     "key": "ai-asst-pilot-beta",
+     "key": "ai-assistant-pilot-beta",
      "why": "No owner yet."
+    },
+    {
+     "key": "cloud-cost-dashboard",
+     "why": "Has to wait for 'Finance tags for cost dashboard', but a date is missing or unclear, so the order cannot be checked."
     },
     {
      "key": "count-tool-licences",
      "why": "No owner yet."
+    },
+    {
+     "key": "finance-cost-tags",
+     "why": "No owner yet."
     }
    ],
    "initiatives": {
-    "cloud_move": "on track",
+    "cloud_move": "at risk",
     "ai_assistant": "at risk",
     "ai_engineering": "at risk"
    }
@@ -1374,7 +1481,7 @@
     "items": [
      {
       "key": "talk-to-human-button",
-      "title": "Talk-to-human button in AI assistant",
+      "title": "Talk-to-a-human button in assistant",
       "initiative": "ai_assistant",
       "owner": "JP",
       "date_text": "wed 17th",
@@ -1382,26 +1489,26 @@
       "quote": "\"talk to a human\" button in asst: DECIDED, JP builds, live by wed 17th"
      },
      {
-      "key": "welcome-text-avatar",
+      "key": "assistant-welcome-text-avatar",
       "title": "New welcome text and avatar for assistant",
       "initiative": "ai_assistant",
       "owner": "jonas",
       "date_text": "end of next week",
       "status": "open",
-      "quote": "new welcome text + avatar slipping, was this fri, now end of next week."
+      "quote": "jonas: new welcome text + avatar slipping, was this fri, now end of next week."
      },
      {
       "key": "golden-questions-run",
       "title": "Golden questions run for AI assistant",
       "initiative": "ai_assistant",
-      "owner": "Dev",
+      "owner": null,
       "date_text": "tmrw",
       "status": "open",
       "quote": "test sheet w/ the 200 qs: Dev says done tmrw"
      },
      {
-      "key": "ai-asst-pilot-beta",
-      "title": "AI assistant beta for pilot customers",
+      "key": "ai-assistant-pilot-beta",
+      "title": "AI assistant beta to pilot customers",
       "initiative": "ai_assistant",
       "owner": null,
       "date_text": "22nd",
@@ -1415,47 +1522,39 @@
       "owner": null,
       "date_text": "thu the 11th",
       "status": "open",
-      "quote": "eng are begging, pulling agent mode fwd to thu the 11th."
+      "quote": "MO: eng are begging, pulling agent mode fwd to thu the 11th."
      },
      {
-      "key": "heads-up-mail-wave1-customers",
+      "key": "wave-1-heads-up-mail",
       "title": "Send heads-up mail to wave 1 customers",
       "initiative": "cloud_move",
       "owner": "hannah",
       "date_text": "this morn",
       "status": "done",
-      "quote": "hannah's customer mail went out this morn :)"
+      "quote": "P: hannah's customer mail went out this morn :)"
      },
      {
-      "key": "pentest-cloud-systems",
-      "title": "Pentest of cloud systems",
+      "key": "cloud-security-pentest",
+      "title": "Cloud security pentest by external firm",
       "initiative": "cloud_move",
       "owner": null,
       "date_text": "thu",
       "status": "open",
-      "quote": "pentest report late, lands thu."
+      "quote": "P: pentest report late, lands thu."
      }
     ]
    },
    "raw_links": {
     "conditions": [
      {
-      "waiting": "move-wave1-customers",
-      "first": [
-       "pentest-cloud-systems",
-       "close-pentest-criticals"
-      ],
-      "quote": "HARD RULE no customer moves before pentest crits are closed."
-     },
-     {
-      "waiting": "switch-off-old-backups",
+      "waiting": "old-backup-boxes-switch-off",
       "first": [
        "restore-test-drill"
       ],
       "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works"
      },
      {
-      "waiting": "ai-asst-pilot-beta",
+      "waiting": "ai-assistant-pilot-beta",
       "first": [
        "golden-questions-run"
       ],
@@ -1466,56 +1565,49 @@
       "first": [
        "data-handling-session"
       ],
-      "quote": "Sofia: NOBODY gets agent mode before they did the data handling session."
+      "quote": "NOBODY gets agent mode before they did the data handling session."
      },
      {
       "waiting": "cloud-cost-dashboard",
-      "first": [],
+      "first": [
+       "finance-cost-tags"
+      ],
       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+     },
+     {
+      "waiting": "wave-1-customer-move",
+      "first": [
+       "pentest-criticals-closed",
+       "cloud-security-pentest"
+      ],
+      "quote": "HARD RULE no customer moves before pentest crits are closed."
+     },
+     {
+      "waiting": null,
+      "first": [
+       "count-tool-licences"
+      ],
+      "quote": "someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)"
+     }
+    ]
+   },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": [
+     {
+      "task": "agent-mode-code-tool",
+      "quote": "MO: eng are begging, pulling agent mode fwd to thu the 11th. whole eng org. ok'd in room"
      }
     ]
    },
    "problems": [
-    "'Cloud bill cost dashboard' waits for something that is not on the board: \"Dev also: cost dash waiting on tags from finance, still says 8th\""
+    "Rule without a task: \"someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)\" Which task has to wait?"
    ],
    "board": {
-    "move-wave1-customers": {
-     "key": "move-wave1-customers",
-     "title": "Move wave 1 customers to cloud",
-     "initiative": "cloud_move",
-     "owner": "Priya Natarajan",
-     "due": "2027-03-15",
-     "moved_from": null,
-     "date_unclear": false,
-     "status": "open",
-     "ticket": null,
-     "conditions": [
-      {
-       "first": [
-        "pentest-cloud-systems",
-        "close-pentest-criticals"
-       ],
-       "quote": "HARD RULE no customer moves before pentest crits are closed.",
-       "meeting": "# Mon 1/3 leadership sync (my notes",
-       "date": "2027-03-01"
-      }
-     ],
-     "proof": [
-      {
-       "meeting": "# Mon 1/3 leadership sync (my notes",
-       "date": "2027-03-01",
-       "quote": "cloud: Priya wants wave 1 customers moved mid march, exact day fri"
-      },
-      {
-       "meeting": "## Cloud move check-in",
-       "date": "2027-03-05",
-       "quote": "date fixed: Mon the 15th. first 12 customers move. PN owns"
-      }
-     ]
-    },
-    "pentest-cloud-systems": {
-     "key": "pentest-cloud-systems",
-     "title": "Pentest of cloud systems",
+    "cloud-security-pentest": {
+     "key": "cloud-security-pentest",
+     "title": "Cloud security pentest by external firm",
      "initiative": "cloud_move",
      "owner": "Tomas Berg",
      "due": "2027-03-11",
@@ -1528,22 +1620,22 @@
       {
        "meeting": "# Mon 1/3 leadership sync (my notes",
        "date": "2027-03-01",
-       "quote": "Tomas B: pentest firm starts this wk. HARD RULE no customer moves before pentest crits are closed. all agreed"
+       "quote": "Tomas B: pentest firm starts this wk."
       },
       {
        "meeting": "## Cloud move check-in",
        "date": "2027-03-05",
-       "quote": "pentesters began Wed, report ~9th. Tomas: crit fixes done by 12th, tight but ok"
+       "quote": "pentesters began Wed, report ~9th."
       },
       {
        "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
        "date": "2027-03-09",
-       "quote": "pentest report late, lands thu."
+       "quote": "P: pentest report late, lands thu."
       }
      ]
     },
-    "close-pentest-criticals": {
-     "key": "close-pentest-criticals",
+    "pentest-criticals-closed": {
+     "key": "pentest-criticals-closed",
      "title": "Close pentest critical findings",
      "initiative": "cloud_move",
      "owner": "Tomas Berg",
@@ -1557,17 +1649,41 @@
       {
        "meeting": "# Mon 1/3 leadership sync (my notes",
        "date": "2027-03-01",
-       "quote": "HARD RULE no customer moves before pentest crits are closed. all agreed"
+       "quote": "HARD RULE no customer moves before pentest crits are closed."
       },
       {
        "meeting": "## Cloud move check-in",
        "date": "2027-03-05",
-       "quote": "pentesters began Wed, report ~9th. Tomas: crit fixes done by 12th, tight but ok"
+       "quote": "Tomas: crit fixes done by 12th, tight but ok"
       }
      ]
     },
-    "switch-off-old-backups": {
-     "key": "switch-off-old-backups",
+    "restore-test-drill": {
+     "key": "restore-test-drill",
+     "title": "Restore test drill for backups",
+     "initiative": "cloud_move",
+     "owner": "Nils Aho",
+     "due": "2027-03-05",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "restore drill = Nils Aho, this week"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Nils: restore drill PASSED yesterday, 3h40."
+      }
+     ]
+    },
+    "old-backup-boxes-switch-off": {
+     "key": "old-backup-boxes-switch-off",
      "title": "Switch off old backup boxes",
      "initiative": "cloud_move",
      "owner": "Nils Aho",
@@ -1599,33 +1715,9 @@
       }
      ]
     },
-    "restore-test-drill": {
-     "key": "restore-test-drill",
-     "title": "Full restore test of backups",
-     "initiative": "cloud_move",
-     "owner": "Nils Aho",
-     "due": "2027-03-05",
-     "moved_from": null,
-     "date_unclear": false,
-     "status": "done",
-     "ticket": null,
-     "conditions": [],
-     "proof": [
-      {
-       "meeting": "# Mon 1/3 leadership sync (my notes",
-       "date": "2027-03-01",
-       "quote": "restore drill = Nils Aho, this week"
-      },
-      {
-       "meeting": "## Cloud move check-in",
-       "date": "2027-03-05",
-       "quote": "Nils: restore drill PASSED yesterday, 3h40."
-      }
-     ]
-    },
-    "ai-asst-pilot-beta": {
-     "key": "ai-asst-pilot-beta",
-     "title": "AI assistant beta for pilot customers",
+    "ai-assistant-pilot-beta": {
+     "key": "ai-assistant-pilot-beta",
+     "title": "AI assistant beta to pilot customers",
      "initiative": "ai_assistant",
      "owner": null,
      "due": "2027-03-22",
@@ -1647,7 +1739,7 @@
       {
        "meeting": "# Mon 1/3 leadership sync (my notes",
        "date": "2027-03-01",
-       "quote": "AI asst: beta to pilot customers the 19th?? Lena says yes, 19th"
+       "quote": "AI asst: beta to pilot customers the 19th??"
       },
       {
        "meeting": "## Cloud move check-in",
@@ -1705,7 +1797,7 @@
        "first": [
         "data-handling-session"
        ],
-       "quote": "Sofia: NOBODY gets agent mode before they did the data handling session.",
+       "quote": "NOBODY gets agent mode before they did the data handling session.",
        "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
        "date": "2027-03-03"
       }
@@ -1724,7 +1816,7 @@
       {
        "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
        "date": "2027-03-09",
-       "quote": "eng are begging, pulling agent mode fwd to thu the 11th."
+       "quote": "MO: eng are begging, pulling agent mode fwd to thu the 11th."
       }
      ]
     },
@@ -1740,7 +1832,9 @@
      "ticket": null,
      "conditions": [
       {
-       "first": [],
+       "first": [
+        "finance-cost-tags"
+       ],
        "quote": "Dev also: cost dash waiting on tags from finance, still says 8th",
        "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
        "date": "2027-03-03"
@@ -1760,13 +1854,13 @@
       {
        "meeting": "## Cloud move check-in",
        "date": "2027-03-05",
-       "quote": "cost dashbord slips, now the 12th (finance tags). nobody blocked"
+       "quote": "cost dashbord slips, now the 12th (finance tags)."
       }
      ]
     },
     "data-handling-session": {
      "key": "data-handling-session",
-     "title": "Data handling session before agent mode access",
+     "title": "Data handling session before agent mode",
      "initiative": "ai_engineering",
      "owner": "Sofia Ruiz",
      "due": "2027-03-18",
@@ -1779,7 +1873,7 @@
       {
        "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
        "date": "2027-03-03",
-       "quote": "session = Sofia, proposed Thu 11th, recorded version later maybe"
+       "quote": "Sofia: NOBODY gets agent mode before they did the data handling session."
       },
       {
        "meeting": "## Cloud move check-in",
@@ -1788,8 +1882,8 @@
       }
      ]
     },
-    "reviewbot-payments-trial": {
-     "key": "reviewbot-payments-trial",
+    "reviewbot-trial-payments": {
+     "key": "reviewbot-trial-payments",
      "title": "ReviewBot trial on payments repo",
      "initiative": "ai_engineering",
      "owner": null,
@@ -1826,8 +1920,56 @@
       }
      ]
     },
-    "heads-up-mail-wave1-customers": {
-     "key": "heads-up-mail-wave1-customers",
+    "finance-cost-tags": {
+     "key": "finance-cost-tags",
+     "title": "Finance tags for cost dashboard",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+      }
+     ]
+    },
+    "wave-1-customer-move": {
+     "key": "wave-1-customer-move",
+     "title": "Move first 12 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Priya Natarajan",
+     "due": "2027-03-15",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "pentest-criticals-closed",
+        "cloud-security-pentest"
+       ],
+       "quote": "HARD RULE no customer moves before pentest crits are closed.",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "date fixed: Mon the 15th. first 12 customers move. PN owns"
+      }
+     ]
+    },
+    "wave-1-heads-up-mail": {
+     "key": "wave-1-heads-up-mail",
      "title": "Send heads-up mail to wave 1 customers",
      "initiative": "cloud_move",
      "owner": "Hannah Weiss",
@@ -1846,13 +1988,13 @@
       {
        "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
        "date": "2027-03-09",
-       "quote": "hannah's customer mail went out this morn :)"
+       "quote": "P: hannah's customer mail went out this morn :)"
       }
      ]
     },
     "talk-to-human-button": {
      "key": "talk-to-human-button",
-     "title": "Talk-to-human button in AI assistant",
+     "title": "Talk-to-a-human button in assistant",
      "initiative": "ai_assistant",
      "owner": "JP",
      "due": "2027-03-17",
@@ -1869,8 +2011,8 @@
       }
      ]
     },
-    "welcome-text-avatar": {
-     "key": "welcome-text-avatar",
+    "assistant-welcome-text-avatar": {
+     "key": "assistant-welcome-text-avatar",
      "title": "New welcome text and avatar for assistant",
      "initiative": "ai_assistant",
      "owner": "jonas",
@@ -1884,11 +2026,128 @@
       {
        "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
        "date": "2027-03-09",
-       "quote": "new welcome text + avatar slipping, was this fri, now end of next week."
+       "quote": "jonas: new welcome text + avatar slipping, was this fri, now end of next week."
       }
      ]
     }
    },
+   "loose": [
+    {
+     "first": [
+      "count-tool-licences"
+     ],
+     "quote": "someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)",
+     "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+     "date": "2027-03-03"
+    }
+   ],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {
+     "agent-mode-code-tool": {
+      "quote": "MO: eng are begging, pulling agent mode fwd to thu the 11th. whole eng org. ok'd in room",
+      "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+      "date": "2027-03-09"
+     }
+    }
+   },
+   "unused": [
+    {
+     "line": "tue 9.3 product standup (LH typing on phone)",
+     "look": true
+    },
+    {
+     "line": "lena, jonas pfeiffer, marcus, priya (half)",
+     "look": false
+    },
+    {
+     "line": "voice mode again (jonas). still parked!!",
+     "look": false
+    },
+    {
+     "line": "lunch order for thursday, reply in thread",
+     "look": false
+    }
+   ],
+   "decisions": [
+    {
+     "item": "agent-mode-code-tool",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "agent-mode-code-tool",
+       "first": "data-handling-session",
+       "gap_days": 7,
+       "decide_by": "2027-03-09",
+       "rule_quote": {
+        "key": "data-handling-session",
+        "quote": "NOBODY gets agent mode before they did the data handling session.",
+        "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+        "date": "2027-03-03"
+       },
+       "change_quote": {
+        "meeting": "## Cloud move check-in",
+        "date": "2027-03-05",
+        "quote": "Sofia msg'd: cant do the 11th, data session now Thu the 18th"
+       }
+      }
+     ],
+     "decide_by": "2027-03-09",
+     "questions": [
+      {
+       "to": "Sofia Ruiz",
+       "about": "data-handling-session",
+       "text": "Can \"Data handling session before agent mode\" be finished before 18 March? What is the earliest date, what does it cost, and by when do you need a yes?"
+      },
+      {
+       "to": "Marcus Oyelaran",
+       "about": "agent-mode-code-tool",
+       "text": "Did we promise anybody a date for \"Agent mode in code tool for engineers\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Wait, go ahead on Friday 19 March",
+       "new": "2027-03-19",
+       "people": "New date, 8 days later. They already planned with 11 March.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "Everything that waits for this task moves too."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Thursday 11 March, without the missing step",
+       "new": "2027-03-11",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"NOBODY gets agent mode before they did the data handling session.\"",
+       "rule_tone": "bad",
+       "catch": "\"Data handling session before agent mode\" is not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": true,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [
+      {
+       "quote": "MO: eng are begging, pulling agent mode fwd to thu the 11th. whole eng org. ok'd in room",
+       "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+       "date": "2027-03-09"
+      }
+     ],
+     "no_decision": "The task stays planned for 11 March, although the step before it is not finished."
+    }
+   ],
    "pushed": [
     {
      "kind": "wrong_order",
@@ -1898,7 +2157,7 @@
      "decide_by": "2027-03-09",
      "rule_quote": {
       "key": "data-handling-session",
-      "quote": "Sofia: NOBODY gets agent mode before they did the data handling session.",
+      "quote": "NOBODY gets agent mode before they did the data handling session.",
       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
       "date": "2027-03-03"
      },
@@ -1911,16 +2170,24 @@
    ],
    "watch": [
     {
-     "key": "ai-asst-pilot-beta",
+     "key": "ai-assistant-pilot-beta",
      "why": "No owner yet."
+    },
+    {
+     "key": "cloud-cost-dashboard",
+     "why": "Has to wait for 'Finance tags for cost dashboard', but a date is missing or unclear, so the order cannot be checked."
     },
     {
      "key": "count-tool-licences",
      "why": "No owner yet."
+    },
+    {
+     "key": "finance-cost-tags",
+     "why": "No owner yet."
     }
    ],
    "initiatives": {
-    "cloud_move": "on track",
+    "cloud_move": "at risk",
     "ai_assistant": "at risk",
     "ai_engineering": "blocked"
    }
@@ -1946,16 +2213,16 @@
       "quote": "Agent mode went live for all of engineering yesterday, thanks Marcus."
      },
      {
-      "key": "pentest-cloud-systems",
-      "title": "Pentest of cloud systems",
+      "key": "cloud-security-pentest",
+      "title": "Cloud security pentest by external firm",
       "initiative": "cloud_move",
       "owner": null,
-      "date_text": null,
+      "date_text": "late Thu",
       "status": "done",
       "quote": "Pentest report came in late Thu."
      },
      {
-      "key": "close-pentest-criticals",
+      "key": "pentest-criticals-closed",
       "title": "Close pentest critical findings",
       "initiative": "cloud_move",
       "owner": null,
@@ -1964,8 +2231,8 @@
       "quote": "Tomas says realistic close is now Fri 19th, not today."
      },
      {
-      "key": "move-wave1-customers",
-      "title": "Move wave 1 customers to cloud",
+      "key": "wave-1-customer-move",
+      "title": "Move first 12 customers to cloud",
       "initiative": "cloud_move",
       "owner": null,
       "date_text": "Monday 15th",
@@ -1992,16 +2259,16 @@
      },
      {
       "key": "talk-to-human-button",
-      "title": "Talk-to-human button in AI assistant",
+      "title": "Talk-to-a-human button in assistant",
       "initiative": "ai_assistant",
       "owner": null,
-      "date_text": "the 17th",
+      "date_text": "17th",
       "status": "open",
-      "quote": "Talk-to-human button on track for the 17th."
+      "quote": "Talk-to-a-human button on track for the 17th."
      },
      {
       "key": "data-handling-session",
-      "title": "Data handling session before agent mode access",
+      "title": "Data handling session before agent mode",
       "initiative": "ai_engineering",
       "owner": "Sofia",
       "date_text": "18th",
@@ -2018,7 +2285,7 @@
       "quote": "Licence count for the renewal: still nobody on it??"
      },
      {
-      "key": "welcome-text-avatar",
+      "key": "assistant-welcome-text-avatar",
       "title": "New welcome text and avatar for assistant",
       "initiative": "ai_assistant",
       "owner": "Jonas",
@@ -2031,22 +2298,14 @@
    "raw_links": {
     "conditions": [
      {
-      "waiting": "move-wave1-customers",
-      "first": [
-       "pentest-cloud-systems",
-       "close-pentest-criticals"
-      ],
-      "quote": "HARD RULE no customer moves before pentest crits are closed."
-     },
-     {
-      "waiting": "switch-off-old-backups",
+      "waiting": "old-backup-boxes-switch-off",
       "first": [
        "restore-test-drill"
       ],
       "quote": "old backup boxes: Nils to switch them off end of month, but only after a full restore test works"
      },
      {
-      "waiting": "ai-asst-pilot-beta",
+      "waiting": "ai-assistant-pilot-beta",
       "first": [
        "golden-questions-run"
       ],
@@ -2057,61 +2316,53 @@
       "first": [
        "data-handling-session"
       ],
-      "quote": "Sofia: NOBODY gets agent mode before they did the data handling session."
+      "quote": "NOBODY gets agent mode before they did the data handling session."
      },
      {
       "waiting": "cloud-cost-dashboard",
-      "first": [],
+      "first": [
+       "finance-cost-tags"
+      ],
       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+     },
+     {
+      "waiting": "wave-1-customer-move",
+      "first": [
+       "pentest-criticals-closed",
+       "cloud-security-pentest"
+      ],
+      "quote": "HARD RULE no customer moves before pentest crits are closed."
+     },
+     {
+      "waiting": null,
+      "first": [
+       "count-tool-licences"
+      ],
+      "quote": "someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)"
+     }
+    ]
+   },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": [
+     {
+      "task": "agent-mode-code-tool",
+      "quote": "MO: eng are begging, pulling agent mode fwd to thu the 11th. whole eng org. ok'd in room"
+     },
+     {
+      "task": "wave-1-customer-move",
+      "quote": "P: Hannah's customer mail went out this morn :)"
      }
     ]
    },
    "problems": [
-    "'Cloud bill cost dashboard' waits for something that is not on the board: \"Dev also: cost dash waiting on tags from finance, still says 8th\""
+    "Rule without a task: \"someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)\" Which task has to wait?"
    ],
    "board": {
-    "move-wave1-customers": {
-     "key": "move-wave1-customers",
-     "title": "Move wave 1 customers to cloud",
-     "initiative": "cloud_move",
-     "owner": "Priya Natarajan",
-     "due": "2027-03-15",
-     "moved_from": null,
-     "date_unclear": false,
-     "status": "open",
-     "ticket": null,
-     "conditions": [
-      {
-       "first": [
-        "pentest-cloud-systems",
-        "close-pentest-criticals"
-       ],
-       "quote": "HARD RULE no customer moves before pentest crits are closed.",
-       "meeting": "# Mon 1/3 leadership sync (my notes",
-       "date": "2027-03-01"
-      }
-     ],
-     "proof": [
-      {
-       "meeting": "# Mon 1/3 leadership sync (my notes",
-       "date": "2027-03-01",
-       "quote": "cloud: Priya wants wave 1 customers moved mid march, exact day fri"
-      },
-      {
-       "meeting": "## Cloud move check-in",
-       "date": "2027-03-05",
-       "quote": "date fixed: Mon the 15th. first 12 customers move. PN owns"
-      },
-      {
-       "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
-       "date": "2027-03-12",
-       "quote": "Wave 1: we're still on for Monday 15th, runbook looks good."
-      }
-     ]
-    },
-    "pentest-cloud-systems": {
-     "key": "pentest-cloud-systems",
-     "title": "Pentest of cloud systems",
+    "cloud-security-pentest": {
+     "key": "cloud-security-pentest",
+     "title": "Cloud security pentest by external firm",
      "initiative": "cloud_move",
      "owner": "Tomas Berg",
      "due": "2027-03-11",
@@ -2124,17 +2375,17 @@
       {
        "meeting": "# Mon 1/3 leadership sync (my notes",
        "date": "2027-03-01",
-       "quote": "Tomas B: pentest firm starts this wk. HARD RULE no customer moves before pentest crits are closed. all agreed"
+       "quote": "Tomas B: pentest firm starts this wk."
       },
       {
        "meeting": "## Cloud move check-in",
        "date": "2027-03-05",
-       "quote": "pentesters began Wed, report ~9th. Tomas: crit fixes done by 12th, tight but ok"
+       "quote": "pentesters began Wed, report ~9th."
       },
       {
        "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
        "date": "2027-03-09",
-       "quote": "pentest report late, lands thu."
+       "quote": "P: pentest report late, lands thu."
       },
       {
        "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
@@ -2143,8 +2394,8 @@
       }
      ]
     },
-    "close-pentest-criticals": {
-     "key": "close-pentest-criticals",
+    "pentest-criticals-closed": {
+     "key": "pentest-criticals-closed",
      "title": "Close pentest critical findings",
      "initiative": "cloud_move",
      "owner": "Tomas Berg",
@@ -2158,12 +2409,12 @@
       {
        "meeting": "# Mon 1/3 leadership sync (my notes",
        "date": "2027-03-01",
-       "quote": "HARD RULE no customer moves before pentest crits are closed. all agreed"
+       "quote": "HARD RULE no customer moves before pentest crits are closed."
       },
       {
        "meeting": "## Cloud move check-in",
        "date": "2027-03-05",
-       "quote": "pentesters began Wed, report ~9th. Tomas: crit fixes done by 12th, tight but ok"
+       "quote": "Tomas: crit fixes done by 12th, tight but ok"
       },
       {
        "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
@@ -2172,8 +2423,32 @@
       }
      ]
     },
-    "switch-off-old-backups": {
-     "key": "switch-off-old-backups",
+    "restore-test-drill": {
+     "key": "restore-test-drill",
+     "title": "Restore test drill for backups",
+     "initiative": "cloud_move",
+     "owner": "Nils Aho",
+     "due": "2027-03-05",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01",
+       "quote": "restore drill = Nils Aho, this week"
+      },
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "Nils: restore drill PASSED yesterday, 3h40."
+      }
+     ]
+    },
+    "old-backup-boxes-switch-off": {
+     "key": "old-backup-boxes-switch-off",
      "title": "Switch off old backup boxes",
      "initiative": "cloud_move",
      "owner": "Nils Aho",
@@ -2205,33 +2480,9 @@
       }
      ]
     },
-    "restore-test-drill": {
-     "key": "restore-test-drill",
-     "title": "Full restore test of backups",
-     "initiative": "cloud_move",
-     "owner": "Nils Aho",
-     "due": "2027-03-05",
-     "moved_from": null,
-     "date_unclear": false,
-     "status": "done",
-     "ticket": null,
-     "conditions": [],
-     "proof": [
-      {
-       "meeting": "# Mon 1/3 leadership sync (my notes",
-       "date": "2027-03-01",
-       "quote": "restore drill = Nils Aho, this week"
-      },
-      {
-       "meeting": "## Cloud move check-in",
-       "date": "2027-03-05",
-       "quote": "Nils: restore drill PASSED yesterday, 3h40."
-      }
-     ]
-    },
-    "ai-asst-pilot-beta": {
-     "key": "ai-asst-pilot-beta",
-     "title": "AI assistant beta for pilot customers",
+    "ai-assistant-pilot-beta": {
+     "key": "ai-assistant-pilot-beta",
+     "title": "AI assistant beta to pilot customers",
      "initiative": "ai_assistant",
      "owner": null,
      "due": "2027-03-22",
@@ -2253,7 +2504,7 @@
       {
        "meeting": "# Mon 1/3 leadership sync (my notes",
        "date": "2027-03-01",
-       "quote": "AI asst: beta to pilot customers the 19th?? Lena says yes, 19th"
+       "quote": "AI asst: beta to pilot customers the 19th??"
       },
       {
        "meeting": "## Cloud move check-in",
@@ -2316,7 +2567,7 @@
        "first": [
         "data-handling-session"
        ],
-       "quote": "Sofia: NOBODY gets agent mode before they did the data handling session.",
+       "quote": "NOBODY gets agent mode before they did the data handling session.",
        "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
        "date": "2027-03-03"
       }
@@ -2335,7 +2586,7 @@
       {
        "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
        "date": "2027-03-09",
-       "quote": "eng are begging, pulling agent mode fwd to thu the 11th."
+       "quote": "MO: eng are begging, pulling agent mode fwd to thu the 11th."
       },
       {
        "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
@@ -2356,7 +2607,9 @@
      "ticket": null,
      "conditions": [
       {
-       "first": [],
+       "first": [
+        "finance-cost-tags"
+       ],
        "quote": "Dev also: cost dash waiting on tags from finance, still says 8th",
        "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
        "date": "2027-03-03"
@@ -2376,7 +2629,7 @@
       {
        "meeting": "## Cloud move check-in",
        "date": "2027-03-05",
-       "quote": "cost dashbord slips, now the 12th (finance tags). nobody blocked"
+       "quote": "cost dashbord slips, now the 12th (finance tags)."
       },
       {
        "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
@@ -2387,7 +2640,7 @@
     },
     "data-handling-session": {
      "key": "data-handling-session",
-     "title": "Data handling session before agent mode access",
+     "title": "Data handling session before agent mode",
      "initiative": "ai_engineering",
      "owner": "Sofia Ruiz",
      "due": "2027-03-18",
@@ -2400,7 +2653,7 @@
       {
        "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
        "date": "2027-03-03",
-       "quote": "session = Sofia, proposed Thu 11th, recorded version later maybe"
+       "quote": "Sofia: NOBODY gets agent mode before they did the data handling session."
       },
       {
        "meeting": "## Cloud move check-in",
@@ -2414,8 +2667,8 @@
       }
      ]
     },
-    "reviewbot-payments-trial": {
-     "key": "reviewbot-payments-trial",
+    "reviewbot-trial-payments": {
+     "key": "reviewbot-trial-payments",
      "title": "ReviewBot trial on payments repo",
      "initiative": "ai_engineering",
      "owner": null,
@@ -2457,8 +2710,61 @@
       }
      ]
     },
-    "heads-up-mail-wave1-customers": {
-     "key": "heads-up-mail-wave1-customers",
+    "finance-cost-tags": {
+     "key": "finance-cost-tags",
+     "title": "Finance tags for cost dashboard",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+       "date": "2027-03-03",
+       "quote": "Dev also: cost dash waiting on tags from finance, still says 8th"
+      }
+     ]
+    },
+    "wave-1-customer-move": {
+     "key": "wave-1-customer-move",
+     "title": "Move first 12 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Priya Natarajan",
+     "due": "2027-03-15",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "pentest-criticals-closed",
+        "cloud-security-pentest"
+       ],
+       "quote": "HARD RULE no customer moves before pentest crits are closed.",
+       "meeting": "# Mon 1/3 leadership sync (my notes",
+       "date": "2027-03-01"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "## Cloud move check-in",
+       "date": "2027-03-05",
+       "quote": "date fixed: Mon the 15th. first 12 customers move. PN owns"
+      },
+      {
+       "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
+       "date": "2027-03-12",
+       "quote": "Wave 1: we're still on for Monday 15th, runbook looks good."
+      }
+     ]
+    },
+    "wave-1-heads-up-mail": {
+     "key": "wave-1-heads-up-mail",
      "title": "Send heads-up mail to wave 1 customers",
      "initiative": "cloud_move",
      "owner": "Hannah Weiss",
@@ -2477,13 +2783,13 @@
       {
        "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
        "date": "2027-03-09",
-       "quote": "hannah's customer mail went out this morn :)"
+       "quote": "P: hannah's customer mail went out this morn :)"
       }
      ]
     },
     "talk-to-human-button": {
      "key": "talk-to-human-button",
-     "title": "Talk-to-human button in AI assistant",
+     "title": "Talk-to-a-human button in assistant",
      "initiative": "ai_assistant",
      "owner": "JP",
      "due": "2027-03-17",
@@ -2505,8 +2811,8 @@
       }
      ]
     },
-    "welcome-text-avatar": {
-     "key": "welcome-text-avatar",
+    "assistant-welcome-text-avatar": {
+     "key": "assistant-welcome-text-avatar",
      "title": "New welcome text and avatar for assistant",
      "initiative": "ai_assistant",
      "owner": "jonas",
@@ -2520,7 +2826,7 @@
       {
        "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
        "date": "2027-03-09",
-       "quote": "new welcome text + avatar slipping, was this fri, now end of next week."
+       "quote": "jonas: new welcome text + avatar slipping, was this fri, now end of next week."
       },
       {
        "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
@@ -2530,15 +2836,223 @@
      ]
     }
    },
+   "loose": [
+    {
+     "first": [
+      "count-tool-licences"
+     ],
+     "quote": "someone needs to count the tool licences before renewal on 31/3 (no volunteer lol)",
+     "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+     "date": "2027-03-03"
+    }
+   ],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {
+     "agent-mode-code-tool": {
+      "quote": "MO: eng are begging, pulling agent mode fwd to thu the 11th. whole eng org. ok'd in room",
+      "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+      "date": "2027-03-09"
+     },
+     "wave-1-customer-move": {
+      "quote": "P: hannah's customer mail went out this morn :)",
+      "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+      "date": "2027-03-09"
+     }
+    }
+   },
+   "unused": [
+    {
+     "line": "Fine-tuning our own model came up at lunch. Not on the roadmap, pls don't start.",
+     "look": false
+    },
+    {
+     "line": "Have a good weekend",
+     "look": false
+    }
+   ],
+   "decisions": [
+    {
+     "item": "agent-mode-code-tool",
+     "risks": [
+      {
+       "kind": "done_early",
+       "waits": "agent-mode-code-tool",
+       "first": "data-handling-session",
+       "gap_days": 7,
+       "decide_by": "2027-03-12",
+       "rule_quote": {
+        "key": "data-handling-session",
+        "quote": "NOBODY gets agent mode before they did the data handling session.",
+        "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+        "date": "2027-03-03"
+       },
+       "change_quote": {
+        "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
+        "date": "2027-03-12",
+        "quote": "Sofia confirms the data handling training for the 18th, invites out."
+       }
+      }
+     ],
+     "decide_by": "2027-03-12",
+     "questions": [
+      {
+       "to": "Sofia Ruiz",
+       "about": "data-handling-session",
+       "text": "Can \"Data handling session before agent mode\" be finished before 18 March? What is the earliest date, what does it cost, and by when do you need a yes?"
+      },
+      {
+       "to": "Marcus Oyelaran",
+       "about": "agent-mode-code-tool",
+       "text": "Did we promise anybody a date for \"Agent mode in code tool for engineers\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Stop it again until \"Data handling session before agent mode\" is finished",
+       "new": "2027-03-19",
+       "people": "New date, 8 days later. They already planned with 11 March.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "People already use it. It stops until 19 March."
+      },
+      {
+       "id": "keep",
+       "title": "Leave it as it is",
+       "new": "2027-03-11",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"NOBODY gets agent mode before they did the data handling session.\"",
+       "rule_tone": "bad",
+       "catch": "\"Data handling session before agent mode\" is still open. You accept this risk yourself."
+      }
+     ],
+     "ready": true,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [
+      {
+       "quote": "MO: eng are begging, pulling agent mode fwd to thu the 11th. whole eng org. ok'd in room",
+       "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+       "date": "2027-03-09"
+      }
+     ],
+     "no_decision": "It stays as it is, against our rule."
+    },
+    {
+     "item": "wave-1-customer-move",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "wave-1-customer-move",
+       "first": "pentest-criticals-closed",
+       "gap_days": 4,
+       "decide_by": "2027-03-12",
+       "rule_quote": {
+        "key": "pentest-criticals-closed",
+        "quote": "HARD RULE no customer moves before pentest crits are closed.",
+        "meeting": "# Mon 1/3 leadership sync (my notes",
+        "date": "2027-03-01"
+       },
+       "change_quote": {
+        "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
+        "date": "2027-03-12",
+        "quote": "Tomas says realistic close is now Fri 19th, not today."
+       }
+      }
+     ],
+     "decide_by": "2027-03-12",
+     "questions": [
+      {
+       "to": "Tomas Berg",
+       "about": "pentest-criticals-closed",
+       "text": "Can \"Close pentest critical findings\" be finished before 19 March? What is the earliest date, what does it cost, and by when do you need a yes?"
+      },
+      {
+       "to": "Priya Natarajan",
+       "about": "wave-1-customer-move",
+       "text": "Did we promise anybody a date for \"Move first 12 customers to cloud\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Wait, go ahead on Monday 22 March",
+       "new": "2027-03-22",
+       "people": "New date, 7 days later. They already planned with 15 March.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "Everything that waits for this task moves too."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Monday 15 March, without the missing step",
+       "new": "2027-03-15",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"HARD RULE no customer moves before pentest crits are closed.\"",
+       "rule_tone": "bad",
+       "catch": "\"Close pentest critical findings\" is not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": true,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [
+      {
+       "quote": "P: hannah's customer mail went out this morn :)",
+       "meeting": "tue 9.3 product standup (LH typing on phone)\n\nlena",
+       "date": "2027-03-09"
+      }
+     ],
+     "no_decision": "The task stays planned for 15 March, although the step before it is not finished."
+    }
+   ],
    "pushed": [
     {
+     "kind": "done_early",
+     "waits": "agent-mode-code-tool",
+     "first": "data-handling-session",
+     "gap_days": 7,
+     "decide_by": "2027-03-12",
+     "rule_quote": {
+      "key": "data-handling-session",
+      "quote": "NOBODY gets agent mode before they did the data handling session.",
+      "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
+      "date": "2027-03-03"
+     },
+     "change_quote": {
+      "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
+      "date": "2027-03-12",
+      "quote": "Sofia confirms the data handling training for the 18th, invites out."
+     }
+    },
+    {
      "kind": "wrong_order",
-     "waits": "move-wave1-customers",
-     "first": "close-pentest-criticals",
+     "waits": "wave-1-customer-move",
+     "first": "pentest-criticals-closed",
      "gap_days": 4,
      "decide_by": "2027-03-12",
      "rule_quote": {
-      "key": "close-pentest-criticals",
+      "key": "pentest-criticals-closed",
       "quote": "HARD RULE no customer moves before pentest crits are closed.",
       "meeting": "# Mon 1/3 leadership sync (my notes",
       "date": "2027-03-01"
@@ -2548,33 +3062,23 @@
       "date": "2027-03-12",
       "quote": "Tomas says realistic close is now Fri 19th, not today."
      }
-    },
-    {
-     "kind": "done_early",
-     "waits": "agent-mode-code-tool",
-     "first": "data-handling-session",
-     "gap_days": 7,
-     "decide_by": "2027-03-12",
-     "rule_quote": {
-      "key": "data-handling-session",
-      "quote": "Sofia: NOBODY gets agent mode before they did the data handling session.",
-      "meeting": "Eng tooling / AI in dev - Wed 3 Mar\nattendees: MO",
-      "date": "2027-03-03"
-     },
-     "change_quote": {
-      "meeting": "From: Priya Natarajan\nTo: leads\nDate: Fri 12 March 2027\nSubject: week recap (quick",
-      "date": "2027-03-12",
-      "quote": "Sofia confirms the data handling training for the 18th, invites out."
-     }
     }
    ],
    "watch": [
     {
-     "key": "ai-asst-pilot-beta",
+     "key": "ai-assistant-pilot-beta",
      "why": "No owner yet."
     },
     {
+     "key": "cloud-cost-dashboard",
+     "why": "Has to wait for 'Finance tags for cost dashboard', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
      "key": "count-tool-licences",
+     "why": "No owner yet."
+    },
+    {
+     "key": "finance-cost-tags",
      "why": "No owner yet."
     }
    ],

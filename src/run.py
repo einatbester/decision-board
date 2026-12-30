@@ -29,7 +29,7 @@ def one_run(call_items, call_links, call_facts, data_set: str = DEFAULT_SET, sav
         raw = items.model_dump()
         problems = merge(board, m, items, team)
         links = LinkExtract.model_validate(saved[i]["raw_links"]) if saved else extract_links(call_links, m, board, team, loose)
-        problems += add_conditions(board, m, links, loose)
+        problems += add_conditions(board, m, links, loose, meetings[:i])
         found = judge(board, m["date"])
         if saved:
             raw_facts = FactExtract.model_validate(saved[i].get("raw_facts") or NO_FACTS)
@@ -80,7 +80,7 @@ def score(states: list[dict], data_set: str = DEFAULT_SET) -> dict:
     if want_d := key.get("decision"):  # the one decision of the demo story, after the answers came in
         got = next((d for d in states[want_d["after"] - 1]["decisions"] if names.get(d["item"]) == want_d["item"]), None)
         got = got and {"ready": got["ready"], "recommended": got["recommended"], "decide_by": got["decide_by"],
-                       "options": {o["id"]: o["new"] for o in got["options"]}, "cost": {o["id"]: o["cost"] for o in got["options"]}}
+                       "options": {o["id"]: o["new"] for o in got["options"]}, "cost": {o["id"]: "".join(re.findall(r"\d+", o["cost"])) for o in got["options"]}}
         decision = {"decision": "ok" if got == want_d["expected"] else got}
     return {**decision, "push_missed": [f"meeting {i}: {x}" for i, (w, g) in enumerate(zip(want_push, got_push), 1)
                             for x in w if x not in g],

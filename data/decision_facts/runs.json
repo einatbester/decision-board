@@ -30,29 +30,8 @@
     }
    ]
   },
-  "wrong": {
-   "finish sso-setup": {
-    "got": null,
-    "expected": [
-     true,
-     "2027-09-17",
-     4000,
-     "2027-09-09"
-    ]
-   },
-   "promise": {
-    "got": null,
-    "expected": [
-     true,
-     "2027-09-20",
-     2500
-    ]
-   }
-  },
-  "for_a_person": [
-   "The new finish date is not clear: \"I can pull it in to fri 17th if we bring the contractor back, that's 4k on top and I need your yes by Thu 9/9 or he takes another gig.\"",
-   "The promised date is not clear: \"I checked the order form: we committed in writing that the portal is live on 20 Sept, and there's a 2.500 euros credit to them if we miss it.\""
-  ]
+  "wrong": {},
+  "for_a_person": []
  },
  {
   "run": 1,
@@ -743,29 +722,8 @@
     }
    ]
   },
-  "wrong": {
-   "finish sso-setup": {
-    "got": null,
-    "expected": [
-     true,
-     "2027-09-17",
-     4000,
-     "2027-09-09"
-    ]
-   },
-   "promise": {
-    "got": null,
-    "expected": [
-     true,
-     "2027-09-20",
-     2500
-    ]
-   }
-  },
-  "for_a_person": [
-   "The new finish date is not clear: \"I can pull it in to fri 17th if we bring the contractor back, that's 4k on top and I need your yes by Thu 9/9 or he takes another gig.\"",
-   "The promised date is not clear: \"we committed in writing that the portal is live on 20 Sept, and there's a 2.500 euros credit to them if we miss it.\""
-  ]
+  "wrong": {},
+  "for_a_person": []
  },
  {
   "run": 3,

@@ -1,8 +1,9 @@
 {
  "model": "haiku",
  "run": 3,
- "when": "2026-12-30T15:38",
+ "when": "2026-12-30T17:44",
  "score": {
+  "decision": "ok",
   "push_missed": [],
   "push_false": [],
   "fields_checked": 32,
@@ -31,6 +32,12 @@
   "pushed": [
    [],
    [],
+   [
+    [
+     "customer move",
+     "security review"
+    ]
+   ],
    [
     [
      "customer move",
@@ -117,6 +124,11 @@
      }
     ]
    },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
+   },
    "problems": [],
    "board": {
     "move-first-20-customers": {
@@ -206,6 +218,23 @@
      ]
     }
    },
+   "loose": [],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "Cloud weekly, Monday 11 January 2027",
+     "look": false
+    },
+    {
+     "line": "We talked about switching off the old servers in spring. No decision today.",
+     "look": false
+    }
+   ],
+   "decisions": [],
    "pushed": [],
    "watch": [
     {
@@ -256,6 +285,11 @@
       "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced."
      }
     ]
+   },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
    },
    "problems": [],
    "board": {
@@ -351,6 +385,19 @@
      ]
     }
    },
+   "loose": [],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "They now expect the move on 20 January and have planned their own staff for that day.",
+     "look": false
+    }
+   ],
+   "decisions": [],
    "pushed": [],
    "watch": [
     {
@@ -433,7 +480,7 @@
      },
      {
       "key": "replace-shared-admin-passwords",
-      "title": "Replace shared admin passwords",
+      "title": "Replace shared admin passwords in cloud accounts",
       "initiative": "cloud_move",
       "owner": "Oskar Lindt",
       "date_text": "2027-01-15",
@@ -441,7 +488,7 @@
       "quote": "SEC-44 Replace shared admin passwords in the cloud accounts | assignee: Oskar Lindt | due: 2027-01-15 | status: In progress"
      },
      {
-      "key": "start-ai-coding-tool-billing",
+      "key": "start-ai-coding-tool-billing-team",
       "title": "Start AI coding tool with billing team",
       "initiative": "ai_engineering",
       "owner": "Lena Hartwig",
@@ -450,13 +497,13 @@
       "quote": "ENG-09 Start AI coding tool with the billing team | assignee: Lena Hartwig | due: 2027-01-18 | status: To do"
      },
      {
-      "key": "ai-coding-tool-security-training",
+      "key": "security-training-ai-coding-tool",
       "title": "Security training for engineers on AI coding tool",
       "initiative": "ai_engineering",
       "owner": "Lena Hartwig",
       "date_text": "2027-02-05",
       "status": "open",
-      "quote": "Moved from 22 January, nobody is waiting for it."
+      "quote": "ENG-12 Security training for engineers on the AI coding tool | assignee: Lena Hartwig | due: 2027-02-05 | status: To do | comment by Lena Hartwig: Moved from 22 January, nobody is waiting for it."
      }
     ]
    },
@@ -469,6 +516,25 @@
        "replace-shared-admin-passwords"
       ],
       "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced."
+     }
+    ]
+   },
+   "raw_facts": {
+    "finishes": [
+     {
+      "step": "security-review",
+      "possible": true,
+      "date_text": "27 January",
+      "cost_text": null,
+      "answer_by_text": null,
+      "quote": "The outside testers are not available this week, new date is 27 January."
+     }
+    ],
+    "promises": [],
+    "expects": [
+     {
+      "task": "move-first-20-customers",
+      "quote": "They now expect the move on 20 January and have planned their own staff for that day."
      }
     ]
    },
@@ -575,8 +641,8 @@
       }
      ]
     },
-    "start-ai-coding-tool-billing": {
-     "key": "start-ai-coding-tool-billing",
+    "start-ai-coding-tool-billing-team": {
+     "key": "start-ai-coding-tool-billing-team",
      "title": "Start AI coding tool with billing team",
      "initiative": "ai_engineering",
      "owner": "Lena Hartwig",
@@ -594,8 +660,8 @@
       }
      ]
     },
-    "ai-coding-tool-security-training": {
-     "key": "ai-coding-tool-security-training",
+    "security-training-ai-coding-tool": {
+     "key": "security-training-ai-coding-tool",
      "title": "Security training for engineers on AI coding tool",
      "initiative": "ai_engineering",
      "owner": "Lena Hartwig",
@@ -614,6 +680,97 @@
      ]
     }
    },
+   "loose": [],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {
+     "move-first-20-customers": {
+      "quote": "They now expect the move on 20 January and have planned their own staff for that day.",
+      "meeting": "Email from Tomas Brandt",
+      "date": "2027-01-12"
+     }
+    }
+   },
+   "unused": [],
+   "decisions": [
+    {
+     "item": "move-first-20-customers",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "move-first-20-customers",
+       "first": "security-review",
+       "gap_days": 7,
+       "decide_by": "2027-01-18",
+       "rule_quote": {
+        "key": "security-review",
+        "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced.",
+        "meeting": "Cloud weekly",
+        "date": "2027-01-11"
+       },
+       "change_quote": {
+        "meeting": "Jira",
+        "date": "2027-01-13",
+        "quote": "SEC-41 External security review of the cloud platform | assignee: Mira Vogt | due: 2027-01-27 | status: In progress | comment by Mira Vogt: The outside testers are not available this week, new date is 27 January."
+       }
+      }
+     ],
+     "decide_by": "2027-01-18",
+     "questions": [
+      {
+       "to": "Mira Vogt",
+       "about": "security-review",
+       "text": "Can \"Cloud security review sign-off\" be finished before 27 January? What is the earliest date, what does it cost, and by when do you need a yes?"
+      },
+      {
+       "to": "Daniel Kruse",
+       "about": "move-first-20-customers",
+       "text": "Did we promise anybody a date for \"Move first 20 customers to cloud\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Wait, go ahead on Thursday 28 January",
+       "new": "2027-01-28",
+       "people": "New date, 8 days later. They already planned with 20 January.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "Everything that waits for this task moves too."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Wednesday 20 January, without the missing step",
+       "new": "2027-01-20",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"No customer moves before the security review is signed off and the shared admin passwords are replaced.\"",
+       "rule_tone": "bad",
+       "catch": "\"Cloud security review sign-off\" is not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": false,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [
+      {
+       "quote": "They now expect the move on 20 January and have planned their own staff for that day.",
+       "meeting": "Email from Tomas Brandt",
+       "date": "2027-01-12"
+      }
+     ],
+     "no_decision": "The task stays planned for 20 January, although the step before it is not finished."
+    }
+   ],
    "pushed": [
     {
      "kind": "wrong_order",
@@ -643,34 +800,15 @@
   },
   {
    "meeting": {
-    "file": "2027-01-14_product.md",
+    "file": "2027-01-14_email.txt",
     "date": "2027-01-14",
-    "name": "Product weekly",
-    "kind": "meeting notes",
-    "notes": "Product weekly, Thursday 14 January 2027\nAttendees: Priya Nair, Lena Hartwig, Tomas Brandt\n\n- The AI assistant goes to ten pilot customers on 1 February. Priya Nair owns the pilot.\n- The pilot cannot start before we have written rules for what the assistant may do without asking.\n- The rules are due on 22 January. Nobody took this yet.\n- Priya Nair would like a mobile version of the assistant one day. Parked, not decided.\n",
+    "name": "Email from Daniel Kruse",
+    "kind": "email",
+    "notes": "From: Daniel Kruse\nTo: Program team\nDate: Thursday 14 January 2027\nSubject: Your questions about the customer move\n\nHi all,\nI asked Mira Vogt about the security review. With two extra testers from Monday it can be finished on Friday 22 January, for 6,000 euros. She needs a yes by Friday 15 January.\nAbout our agreements: for three of the 20 customers, 25 January is the latest date. If we miss it, they get one month for free, 9,000 euros together.\nNothing is decided yet, so all dates stay as they are.\nBest, Daniel\n",
     "tickets": {}
    },
    "raw_answer": {
-    "items": [
-     {
-      "key": "ai-assistant-pilot-ten-customers",
-      "title": "Run AI assistant pilot with ten customers",
-      "initiative": "ai_assistant",
-      "owner": "Priya Nair",
-      "date_text": "1 February",
-      "status": "open",
-      "quote": "The AI assistant goes to ten pilot customers on 1 February."
-     },
-     {
-      "key": "ai-assistant-autonomy-rules",
-      "title": "Write rules for AI assistant autonomy",
-      "initiative": "ai_assistant",
-      "owner": null,
-      "date_text": "22 January",
-      "status": "open",
-      "quote": "The rules are due on 22 January."
-     }
-    ]
+    "items": []
    },
    "raw_links": {
     "conditions": [
@@ -681,13 +819,34 @@
        "replace-shared-admin-passwords"
       ],
       "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced."
-     },
+     }
+    ]
+   },
+   "raw_facts": {
+    "finishes": [
      {
-      "waiting": "ai-assistant-pilot-ten-customers",
-      "first": [
-       "ai-assistant-autonomy-rules"
-      ],
-      "quote": "The pilot cannot start before we have written rules for what the assistant may do without asking."
+      "step": "security-review",
+      "possible": true,
+      "date_text": "Friday 22 January",
+      "cost_text": "6,000 euros",
+      "answer_by_text": "Friday 15 January",
+      "quote": "With two extra testers from Monday it can be finished on Friday 22 January, for 6,000 euros. She needs a yes by Friday 15 January."
+     }
+    ],
+    "promises": [
+     {
+      "task": "move-first-20-customers",
+      "exists": true,
+      "date_text": "25 January",
+      "who_text": "three of the 20 customers",
+      "cost_text": "9,000 euros together",
+      "quote": "About our agreements: for three of the 20 customers, 25 January is the latest date. If we miss it, they get one month for free, 9,000 euros together."
+     }
+    ],
+    "expects": [
+     {
+      "task": "move-first-20-customers",
+      "quote": "They now expect the move on 20 January and have planned their own staff for that day."
      }
     ]
    },
@@ -794,8 +953,8 @@
       }
      ]
     },
-    "start-ai-coding-tool-billing": {
-     "key": "start-ai-coding-tool-billing",
+    "start-ai-coding-tool-billing-team": {
+     "key": "start-ai-coding-tool-billing-team",
      "title": "Start AI coding tool with billing team",
      "initiative": "ai_engineering",
      "owner": "Lena Hartwig",
@@ -813,8 +972,390 @@
       }
      ]
     },
-    "ai-coding-tool-security-training": {
-     "key": "ai-coding-tool-security-training",
+    "security-training-ai-coding-tool": {
+     "key": "security-training-ai-coding-tool",
+     "title": "Security training for engineers on AI coding tool",
+     "initiative": "ai_engineering",
+     "owner": "Lena Hartwig",
+     "due": "2027-02-05",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "ENG-12",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Jira",
+       "date": "2027-01-13",
+       "quote": "ENG-12 Security training for engineers on the AI coding tool | assignee: Lena Hartwig | due: 2027-02-05 | status: To do | comment by Lena Hartwig: Moved from 22 January, nobody is waiting for it."
+      }
+     ]
+    }
+   },
+   "loose": [],
+   "facts": {
+    "finish": {
+     "security-review": {
+      "quote": "With two extra testers from Monday it can be finished on Friday 22 January, for 6,000 euros. She needs a yes by Friday 15 January.",
+      "meeting": "Email from Daniel Kruse",
+      "date": "2027-01-14",
+      "until": "2027-01-22",
+      "cost": "6,000 euros",
+      "answer_by": "2027-01-15"
+     }
+    },
+    "promise": {
+     "move-first-20-customers": {
+      "quote": "About our agreements: for three of the 20 customers, 25 January is the latest date. If we miss it, they get one month for free, 9,000 euros together.",
+      "meeting": "Email from Daniel Kruse",
+      "date": "2027-01-14",
+      "exists": true,
+      "until": "2027-01-25",
+      "cost": "9,000 euros",
+      "who": "three of the 20 customers"
+     }
+    },
+    "expect": {
+     "move-first-20-customers": {
+      "quote": "They now expect the move on 20 January and have planned their own staff for that day.",
+      "meeting": "Email from Tomas Brandt",
+      "date": "2027-01-12"
+     }
+    }
+   },
+   "unused": [
+    {
+     "line": "Nothing is decided yet, so all dates stay as they are.",
+     "look": false
+    }
+   ],
+   "decisions": [
+    {
+     "item": "move-first-20-customers",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "move-first-20-customers",
+       "first": "security-review",
+       "gap_days": 7,
+       "decide_by": "2027-01-18",
+       "rule_quote": {
+        "key": "security-review",
+        "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced.",
+        "meeting": "Cloud weekly",
+        "date": "2027-01-11"
+       },
+       "change_quote": {
+        "meeting": "Jira",
+        "date": "2027-01-13",
+        "quote": "SEC-41 External security review of the cloud platform | assignee: Mira Vogt | due: 2027-01-27 | status: In progress | comment by Mira Vogt: The outside testers are not available this week, new date is 27 January."
+       }
+      }
+     ],
+     "decide_by": "2027-01-15",
+     "questions": [],
+     "options": [
+      {
+       "id": "faster",
+       "title": "Pay to finish \"Cloud security review sign-off\" earlier, go ahead on Monday 25 January",
+       "new": "2027-01-25",
+       "people": "New date, 5 days later. They already planned with 20 January.",
+       "agreement": "Kept, but on the last possible day.",
+       "agreement_tone": "ok",
+       "cost": "6,000 euros to finish earlier.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "No spare day. If \"Cloud security review sign-off\" takes longer, we break the promise anyway, and have paid."
+      },
+      {
+       "id": "wait",
+       "title": "Wait, go ahead on Thursday 28 January",
+       "new": "2027-01-28",
+       "people": "New date, 8 days later. They already planned with 20 January.",
+       "agreement": "Broken for three of the 20 customers: the promised date is 25 January.",
+       "agreement_tone": "bad",
+       "cost": "9,000 euros, because the promise is broken.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "It costs trust, not only money: we break a promise."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Wednesday 20 January, without the missing step",
+       "new": "2027-01-20",
+       "people": "Nothing changes for them.",
+       "agreement": "Kept: the promised date is 25 January.",
+       "agreement_tone": "ok",
+       "cost": "None known.",
+       "rule": "Broken: \"No customer moves before the security review is signed off and the shared admin passwords are replaced.\"",
+       "rule_tone": "bad",
+       "catch": "\"Cloud security review sign-off\" is not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": true,
+     "recommended": "faster",
+     "reason": "It is the only option that keeps our rule and the agreement.",
+     "gone": [],
+     "answer_by": "2027-01-15",
+     "faster_dates": {
+      "security-review": "2027-01-22"
+     },
+     "facts": [
+      {
+       "quote": "With two extra testers from Monday it can be finished on Friday 22 January, for 6,000 euros. She needs a yes by Friday 15 January.",
+       "meeting": "Email from Daniel Kruse",
+       "date": "2027-01-14",
+       "until": "2027-01-22",
+       "cost": "6,000 euros",
+       "answer_by": "2027-01-15"
+      },
+      {
+       "quote": "About our agreements: for three of the 20 customers, 25 January is the latest date. If we miss it, they get one month for free, 9,000 euros together.",
+       "meeting": "Email from Daniel Kruse",
+       "date": "2027-01-14",
+       "exists": true,
+       "until": "2027-01-25",
+       "cost": "9,000 euros",
+       "who": "three of the 20 customers"
+      },
+      {
+       "quote": "They now expect the move on 20 January and have planned their own staff for that day.",
+       "meeting": "Email from Tomas Brandt",
+       "date": "2027-01-12"
+      }
+     ],
+     "no_decision": "The earlier finish is no longer possible after Friday 15 January."
+    }
+   ],
+   "pushed": [
+    {
+     "kind": "wrong_order",
+     "waits": "move-first-20-customers",
+     "first": "security-review",
+     "gap_days": 7,
+     "decide_by": "2027-01-18",
+     "rule_quote": {
+      "key": "security-review",
+      "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced.",
+      "meeting": "Cloud weekly",
+      "date": "2027-01-11"
+     },
+     "change_quote": {
+      "meeting": "Jira",
+      "date": "2027-01-13",
+      "quote": "SEC-41 External security review of the cloud platform | assignee: Mira Vogt | due: 2027-01-27 | status: In progress | comment by Mira Vogt: The outside testers are not available this week, new date is 27 January."
+     }
+    }
+   ],
+   "watch": [],
+   "initiatives": {
+    "cloud_move": "blocked",
+    "ai_assistant": "no news yet",
+    "ai_engineering": "on track"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-01-15_product.md",
+    "date": "2027-01-15",
+    "name": "Product weekly",
+    "kind": "meeting notes",
+    "notes": "Product weekly, Friday 15 January 2027\nAttendees: Priya Nair, Lena Hartwig, Tomas Brandt\n\n- The AI assistant goes to ten pilot customers on 1 February. Priya Nair owns the pilot.\n- The pilot cannot start before we have written rules for what the assistant may do without asking.\n- The rules are due on 22 January. Nobody took this yet.\n- Priya Nair would like a mobile version of the assistant one day. Parked, not decided.\n",
+    "tickets": {}
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "ai-assistant-pilot",
+      "title": "Pilot AI assistant with ten customers",
+      "initiative": "ai_assistant",
+      "owner": "Priya Nair",
+      "date_text": "1 February",
+      "status": "open",
+      "quote": "The AI assistant goes to ten pilot customers on 1 February."
+     },
+     {
+      "key": "assistant-action-rules",
+      "title": "Write rules for assistant actions without asking",
+      "initiative": "ai_assistant",
+      "owner": null,
+      "date_text": "22 January",
+      "status": "open",
+      "quote": "The rules are due on 22 January."
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "move-first-20-customers",
+      "first": [
+       "security-review",
+       "replace-shared-admin-passwords"
+      ],
+      "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced."
+     },
+     {
+      "waiting": "ai-assistant-pilot",
+      "first": [
+       "assistant-action-rules"
+      ],
+      "quote": "The pilot cannot start before we have written rules for what the assistant may do without asking."
+     }
+    ]
+   },
+   "raw_facts": {
+    "finishes": [
+     {
+      "step": "security-review",
+      "possible": true,
+      "date_text": "Friday 22 January",
+      "cost_text": "6,000 euros",
+      "answer_by_text": "Friday 15 January",
+      "quote": "With two extra testers from Monday it can be finished on Friday 22 January, for 6,000 euros. She needs a yes by Friday 15 January."
+     }
+    ],
+    "promises": [
+     {
+      "task": "move-first-20-customers",
+      "exists": true,
+      "date_text": "25 January",
+      "who_text": "three of the 20 customers",
+      "cost_text": "9,000 euros",
+      "quote": "About our agreements: for three of the 20 customers, 25 January is the latest date. If we miss it, they get one month for free, 9,000 euros together."
+     }
+    ],
+    "expects": [
+     {
+      "task": "move-first-20-customers",
+      "quote": "They now expect the move on 20 January and have planned their own staff for that day."
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "move-first-20-customers": {
+     "key": "move-first-20-customers",
+     "title": "Move first 20 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Daniel Kruse",
+     "due": "2027-01-20",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "security-review",
+        "replace-shared-admin-passwords"
+       ],
+       "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced.",
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "We move the first 20 customers to the cloud on 20 January."
+      }
+     ]
+    },
+    "security-review": {
+     "key": "security-review",
+     "title": "Cloud security review sign-off",
+     "initiative": "cloud_move",
+     "owner": "Mira Vogt",
+     "due": "2027-01-27",
+     "moved_from": "2027-01-15",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "SEC-41",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "The security review is planned for 15 January."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-01-13",
+       "quote": "SEC-41 External security review of the cloud platform | assignee: Mira Vogt | due: 2027-01-27 | status: In progress | comment by Mira Vogt: The outside testers are not available this week, new date is 27 January."
+      }
+     ]
+    },
+    "replace-shared-admin-passwords": {
+     "key": "replace-shared-admin-passwords",
+     "title": "Replace shared admin passwords",
+     "initiative": "cloud_move",
+     "owner": "Oskar Lindt",
+     "due": "2027-01-15",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "SEC-44",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-01-13",
+       "quote": "SEC-44 Replace shared admin passwords in the cloud accounts | assignee: Oskar Lindt | due: 2027-01-15 | status: In progress"
+      }
+     ]
+    },
+    "send-move-instructions": {
+     "key": "send-move-instructions",
+     "title": "Send move instructions to customers",
+     "initiative": "cloud_move",
+     "owner": "Tomas Brandt",
+     "due": "2027-01-14",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Cloud weekly",
+       "date": "2027-01-11",
+       "quote": "Tomas Brandt sends the move instructions to these customers by Thursday."
+      },
+      {
+       "meeting": "Email from Tomas Brandt",
+       "date": "2027-01-12",
+       "quote": "the move instructions went out to all 20 customers this morning."
+      }
+     ]
+    },
+    "start-ai-coding-tool-billing-team": {
+     "key": "start-ai-coding-tool-billing-team",
+     "title": "Start AI coding tool with billing team",
+     "initiative": "ai_engineering",
+     "owner": "Lena Hartwig",
+     "due": "2027-01-18",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "ENG-09",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Jira",
+       "date": "2027-01-13",
+       "quote": "ENG-09 Start AI coding tool with the billing team | assignee: Lena Hartwig | due: 2027-01-18 | status: To do"
+      }
+     ]
+    },
+    "security-training-ai-coding-tool": {
+     "key": "security-training-ai-coding-tool",
      "title": "Security training for engineers on AI coding tool",
      "initiative": "ai_engineering",
      "owner": "Lena Hartwig",
@@ -832,9 +1373,9 @@
       }
      ]
     },
-    "ai-assistant-pilot-ten-customers": {
-     "key": "ai-assistant-pilot-ten-customers",
-     "title": "Run AI assistant pilot with ten customers",
+    "ai-assistant-pilot": {
+     "key": "ai-assistant-pilot",
+     "title": "Pilot AI assistant with ten customers",
      "initiative": "ai_assistant",
      "owner": "Priya Nair",
      "due": "2027-02-01",
@@ -845,24 +1386,24 @@
      "conditions": [
       {
        "first": [
-        "ai-assistant-autonomy-rules"
+        "assistant-action-rules"
        ],
        "quote": "The pilot cannot start before we have written rules for what the assistant may do without asking.",
        "meeting": "Product weekly",
-       "date": "2027-01-14"
+       "date": "2027-01-15"
       }
      ],
      "proof": [
       {
        "meeting": "Product weekly",
-       "date": "2027-01-14",
+       "date": "2027-01-15",
        "quote": "The AI assistant goes to ten pilot customers on 1 February."
       }
      ]
     },
-    "ai-assistant-autonomy-rules": {
-     "key": "ai-assistant-autonomy-rules",
-     "title": "Write rules for AI assistant autonomy",
+    "assistant-action-rules": {
+     "key": "assistant-action-rules",
+     "title": "Write rules for assistant actions without asking",
      "initiative": "ai_assistant",
      "owner": null,
      "due": "2027-01-22",
@@ -874,12 +1415,151 @@
      "proof": [
       {
        "meeting": "Product weekly",
-       "date": "2027-01-14",
+       "date": "2027-01-15",
        "quote": "The rules are due on 22 January."
       }
      ]
     }
    },
+   "loose": [],
+   "facts": {
+    "finish": {
+     "security-review": {
+      "quote": "With two extra testers from Monday it can be finished on Friday 22 January, for 6,000 euros. She needs a yes by Friday 15 January.",
+      "meeting": "Email from Daniel Kruse",
+      "date": "2027-01-14",
+      "until": "2027-01-22",
+      "cost": "6,000 euros",
+      "answer_by": "2027-01-15"
+     }
+    },
+    "promise": {
+     "move-first-20-customers": {
+      "quote": "About our agreements: for three of the 20 customers, 25 January is the latest date. If we miss it, they get one month for free, 9,000 euros together.",
+      "meeting": "Email from Daniel Kruse",
+      "date": "2027-01-14",
+      "exists": true,
+      "until": "2027-01-25",
+      "cost": "9,000 euros",
+      "who": "three of the 20 customers"
+     }
+    },
+    "expect": {
+     "move-first-20-customers": {
+      "quote": "They now expect the move on 20 January and have planned their own staff for that day.",
+      "meeting": "Email from Tomas Brandt",
+      "date": "2027-01-12"
+     }
+    }
+   },
+   "unused": [
+    {
+     "line": "Product weekly, Friday 15 January 2027",
+     "look": false
+    },
+    {
+     "line": "Priya Nair would like a mobile version of the assistant one day. Parked, not decided.",
+     "look": false
+    }
+   ],
+   "decisions": [
+    {
+     "item": "move-first-20-customers",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "move-first-20-customers",
+       "first": "security-review",
+       "gap_days": 7,
+       "decide_by": "2027-01-18",
+       "rule_quote": {
+        "key": "security-review",
+        "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced.",
+        "meeting": "Cloud weekly",
+        "date": "2027-01-11"
+       },
+       "change_quote": {
+        "meeting": "Jira",
+        "date": "2027-01-13",
+        "quote": "SEC-41 External security review of the cloud platform | assignee: Mira Vogt | due: 2027-01-27 | status: In progress | comment by Mira Vogt: The outside testers are not available this week, new date is 27 January."
+       }
+      }
+     ],
+     "decide_by": "2027-01-15",
+     "questions": [],
+     "options": [
+      {
+       "id": "faster",
+       "title": "Pay to finish \"Cloud security review sign-off\" earlier, go ahead on Monday 25 January",
+       "new": "2027-01-25",
+       "people": "New date, 5 days later. They already planned with 20 January.",
+       "agreement": "Kept, but on the last possible day.",
+       "agreement_tone": "ok",
+       "cost": "6,000 euros to finish earlier.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "No spare day. If \"Cloud security review sign-off\" takes longer, we break the promise anyway, and have paid."
+      },
+      {
+       "id": "wait",
+       "title": "Wait, go ahead on Thursday 28 January",
+       "new": "2027-01-28",
+       "people": "New date, 8 days later. They already planned with 20 January.",
+       "agreement": "Broken for three of the 20 customers: the promised date is 25 January.",
+       "agreement_tone": "bad",
+       "cost": "9,000 euros, because the promise is broken.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "It costs trust, not only money: we break a promise."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Wednesday 20 January, without the missing step",
+       "new": "2027-01-20",
+       "people": "Nothing changes for them.",
+       "agreement": "Kept: the promised date is 25 January.",
+       "agreement_tone": "ok",
+       "cost": "None known.",
+       "rule": "Broken: \"No customer moves before the security review is signed off and the shared admin passwords are replaced.\"",
+       "rule_tone": "bad",
+       "catch": "\"Cloud security review sign-off\" is not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": true,
+     "recommended": "faster",
+     "reason": "It is the only option that keeps our rule and the agreement.",
+     "gone": [],
+     "answer_by": "2027-01-15",
+     "faster_dates": {
+      "security-review": "2027-01-22"
+     },
+     "facts": [
+      {
+       "quote": "With two extra testers from Monday it can be finished on Friday 22 January, for 6,000 euros. She needs a yes by Friday 15 January.",
+       "meeting": "Email from Daniel Kruse",
+       "date": "2027-01-14",
+       "until": "2027-01-22",
+       "cost": "6,000 euros",
+       "answer_by": "2027-01-15"
+      },
+      {
+       "quote": "About our agreements: for three of the 20 customers, 25 January is the latest date. If we miss it, they get one month for free, 9,000 euros together.",
+       "meeting": "Email from Daniel Kruse",
+       "date": "2027-01-14",
+       "exists": true,
+       "until": "2027-01-25",
+       "cost": "9,000 euros",
+       "who": "three of the 20 customers"
+      },
+      {
+       "quote": "They now expect the move on 20 January and have planned their own staff for that day.",
+       "meeting": "Email from Tomas Brandt",
+       "date": "2027-01-12"
+      }
+     ],
+     "no_decision": "The earlier finish is no longer possible after Friday 15 January."
+    }
+   ],
    "pushed": [
     {
      "kind": "wrong_order",
@@ -902,7 +1582,7 @@
    ],
    "watch": [
     {
-     "key": "ai-assistant-autonomy-rules",
+     "key": "assistant-action-rules",
      "why": "No owner yet."
     }
    ],
@@ -947,7 +1627,7 @@
     "items": [
      {
       "key": "replace-shared-admin-passwords",
-      "title": "Replace shared admin passwords",
+      "title": "Replace shared admin passwords in cloud accounts",
       "initiative": "cloud_move",
       "owner": "Oskar Lindt",
       "date_text": "2027-01-15",
@@ -955,7 +1635,7 @@
       "quote": "SEC-44 Replace shared admin passwords in the cloud accounts | assignee: Oskar Lindt | due: 2027-01-15 | status: In progress | comment by Oskar Lindt: Half done, waiting for access to two accounts."
      },
      {
-      "key": "start-ai-coding-tool-billing",
+      "key": "start-ai-coding-tool-billing-team",
       "title": "Start AI coding tool with billing team",
       "initiative": "ai_engineering",
       "owner": "Lena Hartwig",
@@ -976,11 +1656,39 @@
       "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced."
      },
      {
-      "waiting": "ai-assistant-pilot-ten-customers",
+      "waiting": "ai-assistant-pilot",
       "first": [
-       "ai-assistant-autonomy-rules"
+       "assistant-action-rules"
       ],
       "quote": "The pilot cannot start before we have written rules for what the assistant may do without asking."
+     }
+    ]
+   },
+   "raw_facts": {
+    "finishes": [
+     {
+      "step": "security-review",
+      "possible": true,
+      "date_text": "Friday 22 January",
+      "cost_text": "6,000 euros",
+      "answer_by_text": "Friday 15 January",
+      "quote": "With two extra testers from Monday it can be finished on Friday 22 January, for 6,000 euros. She needs a yes by Friday 15 January."
+     }
+    ],
+    "promises": [
+     {
+      "task": "move-first-20-customers",
+      "exists": true,
+      "date_text": "25 January",
+      "who_text": "three of the 20 customers",
+      "cost_text": "9,000 euros",
+      "quote": "About our agreements: for three of the 20 customers, 25 January is the latest date. If we miss it, they get one month for free, 9,000 euros together."
+     }
+    ],
+    "expects": [
+     {
+      "task": "move-first-20-customers",
+      "quote": "They now expect the move on 20 January and have planned their own staff for that day."
      }
     ]
    },
@@ -1092,8 +1800,8 @@
       }
      ]
     },
-    "start-ai-coding-tool-billing": {
-     "key": "start-ai-coding-tool-billing",
+    "start-ai-coding-tool-billing-team": {
+     "key": "start-ai-coding-tool-billing-team",
      "title": "Start AI coding tool with billing team",
      "initiative": "ai_engineering",
      "owner": "Lena Hartwig",
@@ -1116,8 +1824,8 @@
       }
      ]
     },
-    "ai-coding-tool-security-training": {
-     "key": "ai-coding-tool-security-training",
+    "security-training-ai-coding-tool": {
+     "key": "security-training-ai-coding-tool",
      "title": "Security training for engineers on AI coding tool",
      "initiative": "ai_engineering",
      "owner": "Lena Hartwig",
@@ -1135,9 +1843,9 @@
       }
      ]
     },
-    "ai-assistant-pilot-ten-customers": {
-     "key": "ai-assistant-pilot-ten-customers",
-     "title": "Run AI assistant pilot with ten customers",
+    "ai-assistant-pilot": {
+     "key": "ai-assistant-pilot",
+     "title": "Pilot AI assistant with ten customers",
      "initiative": "ai_assistant",
      "owner": "Priya Nair",
      "due": "2027-02-01",
@@ -1148,24 +1856,24 @@
      "conditions": [
       {
        "first": [
-        "ai-assistant-autonomy-rules"
+        "assistant-action-rules"
        ],
        "quote": "The pilot cannot start before we have written rules for what the assistant may do without asking.",
        "meeting": "Product weekly",
-       "date": "2027-01-14"
+       "date": "2027-01-15"
       }
      ],
      "proof": [
       {
        "meeting": "Product weekly",
-       "date": "2027-01-14",
+       "date": "2027-01-15",
        "quote": "The AI assistant goes to ten pilot customers on 1 February."
       }
      ]
     },
-    "ai-assistant-autonomy-rules": {
-     "key": "ai-assistant-autonomy-rules",
-     "title": "Write rules for AI assistant autonomy",
+    "assistant-action-rules": {
+     "key": "assistant-action-rules",
+     "title": "Write rules for assistant actions without asking",
      "initiative": "ai_assistant",
      "owner": null,
      "due": "2027-01-22",
@@ -1177,12 +1885,154 @@
      "proof": [
       {
        "meeting": "Product weekly",
-       "date": "2027-01-14",
+       "date": "2027-01-15",
        "quote": "The rules are due on 22 January."
       }
      ]
     }
    },
+   "loose": [],
+   "facts": {
+    "finish": {
+     "security-review": {
+      "quote": "With two extra testers from Monday it can be finished on Friday 22 January, for 6,000 euros. She needs a yes by Friday 15 January.",
+      "meeting": "Email from Daniel Kruse",
+      "date": "2027-01-14",
+      "until": "2027-01-22",
+      "cost": "6,000 euros",
+      "answer_by": "2027-01-15"
+     }
+    },
+    "promise": {
+     "move-first-20-customers": {
+      "quote": "About our agreements: for three of the 20 customers, 25 January is the latest date. If we miss it, they get one month for free, 9,000 euros together.",
+      "meeting": "Email from Daniel Kruse",
+      "date": "2027-01-14",
+      "exists": true,
+      "until": "2027-01-25",
+      "cost": "9,000 euros",
+      "who": "three of the 20 customers"
+     }
+    },
+    "expect": {
+     "move-first-20-customers": {
+      "quote": "They now expect the move on 20 January and have planned their own staff for that day.",
+      "meeting": "Email from Tomas Brandt",
+      "date": "2027-01-12"
+     }
+    }
+   },
+   "unused": [],
+   "decisions": [
+    {
+     "item": "move-first-20-customers",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "move-first-20-customers",
+       "first": "security-review",
+       "gap_days": 7,
+       "decide_by": "2027-01-18",
+       "rule_quote": {
+        "key": "security-review",
+        "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced.",
+        "meeting": "Cloud weekly",
+        "date": "2027-01-11"
+       },
+       "change_quote": {
+        "meeting": "Jira",
+        "date": "2027-01-13",
+        "quote": "SEC-41 External security review of the cloud platform | assignee: Mira Vogt | due: 2027-01-27 | status: In progress | comment by Mira Vogt: The outside testers are not available this week, new date is 27 January."
+       }
+      },
+      {
+       "kind": "first_is_late",
+       "waits": "move-first-20-customers",
+       "first": "replace-shared-admin-passwords",
+       "gap_days": -5,
+       "decide_by": "2027-01-18",
+       "rule_quote": {
+        "key": "replace-shared-admin-passwords",
+        "quote": "No customer moves before the security review is signed off and the shared admin passwords are replaced.",
+        "meeting": "Cloud weekly",
+        "date": "2027-01-11"
+       },
+       "change_quote": {
+        "meeting": "Jira",
+        "date": "2027-01-18",
+        "quote": "SEC-44 Replace shared admin passwords in the cloud accounts | assignee: Oskar Lindt | due: 2027-01-15 | status: In progress | comment by Oskar Lindt: Half done, waiting for access to two accounts."
+       }
+      }
+     ],
+     "decide_by": "2027-01-18",
+     "questions": [
+      {
+       "to": "Oskar Lindt",
+       "about": "replace-shared-admin-passwords",
+       "text": "When will \"Replace shared admin passwords\" be finished, and what is blocking it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Wait, not before Thursday 28 January",
+       "new": null,
+       "people": "The new date is still open.",
+       "agreement": "Broken for three of the 20 customers: the promised date is 25 January.",
+       "agreement_tone": "bad",
+       "cost": "9,000 euros, because the promise is broken.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "\"Replace shared admin passwords\" has no new date yet, so it can get later."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Wednesday 20 January, without the missing steps",
+       "new": "2027-01-20",
+       "people": "Nothing changes for them.",
+       "agreement": "Kept: the promised date is 25 January.",
+       "agreement_tone": "ok",
+       "cost": "None known.",
+       "rule": "Broken: \"No customer moves before the security review is signed off and the shared admin passwords are replaced.\"",
+       "rule_tone": "bad",
+       "catch": "\"Cloud security review sign-off\" and \"Replace shared admin passwords\" are not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": true,
+     "recommended": null,
+     "reason": "No option keeps both our rule and the agreement, so this is a real choice.",
+     "gone": [
+      "Finishing \"Cloud security review sign-off\" by 22 January is no longer possible: it needed a yes by 15 January."
+     ],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [
+      {
+       "quote": "With two extra testers from Monday it can be finished on Friday 22 January, for 6,000 euros. She needs a yes by Friday 15 January.",
+       "meeting": "Email from Daniel Kruse",
+       "date": "2027-01-14",
+       "until": "2027-01-22",
+       "cost": "6,000 euros",
+       "answer_by": "2027-01-15"
+      },
+      {
+       "quote": "About our agreements: for three of the 20 customers, 25 January is the latest date. If we miss it, they get one month for free, 9,000 euros together.",
+       "meeting": "Email from Daniel Kruse",
+       "date": "2027-01-14",
+       "exists": true,
+       "until": "2027-01-25",
+       "cost": "9,000 euros",
+       "who": "three of the 20 customers"
+      },
+      {
+       "quote": "They now expect the move on 20 January and have planned their own staff for that day.",
+       "meeting": "Email from Tomas Brandt",
+       "date": "2027-01-12"
+      }
+     ],
+     "no_decision": "The task stays planned for 20 January, although the step before it is not finished."
+    }
+   ],
    "pushed": [
     {
      "kind": "wrong_order",
@@ -1227,7 +2077,7 @@
      "why": "Late."
     },
     {
-     "key": "ai-assistant-autonomy-rules",
+     "key": "assistant-action-rules",
      "why": "No owner yet."
     }
    ],

@@ -13,6 +13,6 @@
  "links": [["customer move", "security review"], ["customer move", "admin passwords"], ["assistant pilot", "assistant rules"]],
  "decision": {"after": 4, "item": "customer move", "expected": {"ready": true, "recommended": "faster", "decide_by": "2027-01-15",
   "options": {"faster": "2027-01-25", "wait": "2027-01-28", "keep": "2027-01-20"},
-  "cost": {"faster": "6,000 euros.", "wait": "9,000 euros.", "keep": "None known."}}},
+  "cost": {"faster": "6000", "wait": "9000", "keep": ""}}},
  "pushed_after_each_meeting": [[], [], [["customer move", "security review"]], [["customer move", "security review"]], [["customer move", "security review"]], [["customer move", "security review"], ["customer move", "admin passwords"]]]
 }

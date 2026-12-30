@@ -1,0 +1,3511 @@
+{
+ "model": "haiku",
+ "run": 2,
+ "when": "2026-12-30T15:42",
+ "score": {
+  "push_missed": [],
+  "push_false": [],
+  "fields_checked": 48,
+  "expected": 13,
+  "found": 12,
+  "missed": [
+   "codelark_seats"
+  ],
+  "extra": [
+   "Scope refunds for assistant beta"
+  ],
+  "split": [],
+  "wrong_fields": [],
+  "links_ok": false,
+  "links": [
+   [
+    "codelark_rollout",
+    "data_training"
+   ],
+   [
+    "help_beta",
+    "eval_set"
+   ],
+   [
+    "wave1_move",
+    "log_bucket"
+   ],
+   [
+    "wave1_move",
+    "pen_test"
+   ],
+   [
+    "wave1_move",
+    "pen_test_fixes"
+   ]
+  ],
+  "push_ok": true,
+  "pushed": [
+   [],
+   [],
+   [],
+   [],
+   [
+    [
+     "codelark_rollout",
+     "data_training"
+    ]
+   ],
+   [
+    [
+     "codelark_rollout",
+     "data_training"
+    ],
+    [
+     "wave1_move",
+     "pen_test_fixes"
+    ]
+   ],
+   [
+    [
+     "codelark_rollout",
+     "data_training"
+    ],
+    [
+     "wave1_move",
+     "pen_test_fixes"
+    ]
+   ]
+  ]
+ },
+ "states": [
+  {
+   "meeting": {
+    "file": "2027-04-05_monday_leads.md",
+    "date": "2027-04-05",
+    "name": "# Monday leads - 5 Apr\nTom",
+    "kind": "meeting notes",
+    "notes": "# Monday leads - 5 Apr\nTom, Oskar, Priya, Mei, Farah (Jonas late)\n\n- Oskar: first 12 customers go to cloud on Tue 27/4. names locked, no more swapping pls\n- Priya: pen test on the new tenant storage runs this wk, report by Fri 9th. NOBODY gets moved until that's done + anything nasty is fixed. Tom agreed, hard rule\n- Mei - help-centre answers beta for assistant, target 19th. needs the eval question set first (Daniel on it, \"by friday probably\")\n- voice mode?? Mei saw a demo. Tom: cute. not now\n- Farah: going w/ Codelark for the coding assistant. buying seats this week, rollout to all eng Mon 19th\n- but: data handling training has to happen before anyone gets a seat. Ben to run it, thu 15th\n- restore drill - we havent done one on the cloud db since forever. needs doing before end of April. who?? (silence)\n- coffee machine on 3rd floor broken again\n- Tom wants assistant to be able to issue refunds in the beta -> Mei ok will scope\n- Lucia to send wave 1 customers the heads-up mail by the 12th\n",
+    "tickets": {}
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "move-first-12-customers-to-cloud",
+      "title": "Move first 12 customers to cloud",
+      "initiative": "cloud_move",
+      "owner": "Oskar",
+      "date_text": "Tue 27/4",
+      "status": "open",
+      "quote": "Oskar: first 12 customers go to cloud on Tue 27/4."
+     },
+     {
+      "key": "pen-test-tenant-storage",
+      "title": "Pen test on new tenant storage",
+      "initiative": "cloud_move",
+      "owner": "Priya",
+      "date_text": "Fri 9th",
+      "status": "open",
+      "quote": "Priya: pen test on the new tenant storage runs this wk, report by Fri 9th."
+     },
+     {
+      "key": "fix-pen-test-findings",
+      "title": "Fix pen-test findings before any move",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": null,
+      "status": "open",
+      "quote": "NOBODY gets moved until that's done + anything nasty is fixed."
+     },
+     {
+      "key": "help-centre-answers-beta",
+      "title": "Help-centre answers beta for assistant",
+      "initiative": "ai_assistant",
+      "owner": "Mei",
+      "date_text": "19th",
+      "status": "open",
+      "quote": "Mei - help-centre answers beta for assistant, target 19th."
+     },
+     {
+      "key": "eval-question-set",
+      "title": "Eval question set for assistant",
+      "initiative": "ai_assistant",
+      "owner": "Daniel",
+      "date_text": "by friday probably",
+      "status": "open",
+      "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")"
+     },
+     {
+      "key": "coding-assistant-rollout",
+      "title": "Roll out coding assistant to all engineers",
+      "initiative": "ai_engineering",
+      "owner": "Farah",
+      "date_text": "Mon 19th",
+      "status": "open",
+      "quote": "Farah: going w/ Codelark for the coding assistant. buying seats this week, rollout to all eng Mon 19th"
+     },
+     {
+      "key": "data-handling-training",
+      "title": "Data handling training before engineer seats",
+      "initiative": "ai_engineering",
+      "owner": "Ben",
+      "date_text": "thu 15th",
+      "status": "open",
+      "quote": "but: data handling training has to happen before anyone gets a seat. Ben to run it, thu 15th"
+     },
+     {
+      "key": "cloud-db-restore-drill",
+      "title": "Cloud database restore drill",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": "before end of April",
+      "status": "open",
+      "quote": "restore drill - we havent done one on the cloud db since forever. needs doing before end of April. who?? (silence)"
+     },
+     {
+      "key": "scope-assistant-refunds",
+      "title": "Scope refunds for assistant beta",
+      "initiative": "ai_assistant",
+      "owner": "Mei",
+      "date_text": null,
+      "status": "open",
+      "quote": "Tom wants assistant to be able to issue refunds in the beta -> Mei ok will scope"
+     },
+     {
+      "key": "wave-1-heads-up-mail",
+      "title": "Heads-up mail to wave 1 customers",
+      "initiative": "cloud_move",
+      "owner": "Lucia",
+      "date_text": "by the 12th",
+      "status": "open",
+      "quote": "Lucia to send wave 1 customers the heads-up mail by the 12th"
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "move-first-12-customers-to-cloud",
+      "first": [
+       "pen-test-tenant-storage",
+       "fix-pen-test-findings"
+      ],
+      "quote": "NOBODY gets moved until that's done + anything nasty is fixed."
+     },
+     {
+      "waiting": "help-centre-answers-beta",
+      "first": [
+       "eval-question-set"
+      ],
+      "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")"
+     },
+     {
+      "waiting": "coding-assistant-rollout",
+      "first": [
+       "data-handling-training"
+      ],
+      "quote": "but: data handling training has to happen before anyone gets a seat."
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "move-first-12-customers-to-cloud": {
+     "key": "move-first-12-customers-to-cloud",
+     "title": "Move first 12 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Oskar Lindqvist",
+     "due": "2027-04-27",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "pen-test-tenant-storage",
+        "fix-pen-test-findings"
+       ],
+       "quote": "NOBODY gets moved until that's done + anything nasty is fixed.",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Oskar: first 12 customers go to cloud on Tue 27/4."
+      }
+     ]
+    },
+    "pen-test-tenant-storage": {
+     "key": "pen-test-tenant-storage",
+     "title": "Pen test on new tenant storage",
+     "initiative": "cloud_move",
+     "owner": "Priya Raman",
+     "due": "2027-04-09",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Priya: pen test on the new tenant storage runs this wk, report by Fri 9th."
+      }
+     ]
+    },
+    "fix-pen-test-findings": {
+     "key": "fix-pen-test-findings",
+     "title": "Fix pen-test findings before any move",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "NOBODY gets moved until that's done + anything nasty is fixed."
+      }
+     ]
+    },
+    "help-centre-answers-beta": {
+     "key": "help-centre-answers-beta",
+     "title": "Help-centre answers beta for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Mei Tanaka",
+     "due": "2027-04-19",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "eval-question-set"
+       ],
+       "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Mei - help-centre answers beta for assistant, target 19th."
+      }
+     ]
+    },
+    "eval-question-set": {
+     "key": "eval-question-set",
+     "title": "Eval question set for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Daniel Okoye",
+     "due": "2027-04-09",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")"
+      }
+     ]
+    },
+    "coding-assistant-rollout": {
+     "key": "coding-assistant-rollout",
+     "title": "Roll out coding assistant to all engineers",
+     "initiative": "ai_engineering",
+     "owner": "Farah Haddad",
+     "due": "2027-04-19",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "data-handling-training"
+       ],
+       "quote": "but: data handling training has to happen before anyone gets a seat.",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Farah: going w/ Codelark for the coding assistant. buying seats this week, rollout to all eng Mon 19th"
+      }
+     ]
+    },
+    "data-handling-training": {
+     "key": "data-handling-training",
+     "title": "Data handling training before engineer seats",
+     "initiative": "ai_engineering",
+     "owner": "Ben Adeyemi",
+     "due": "2027-04-15",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "but: data handling training has to happen before anyone gets a seat. Ben to run it, thu 15th"
+      }
+     ]
+    },
+    "cloud-db-restore-drill": {
+     "key": "cloud-db-restore-drill",
+     "title": "Cloud database restore drill",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": "2027-04-30",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "restore drill - we havent done one on the cloud db since forever. needs doing before end of April. who?? (silence)"
+      }
+     ]
+    },
+    "scope-assistant-refunds": {
+     "key": "scope-assistant-refunds",
+     "title": "Scope refunds for assistant beta",
+     "initiative": "ai_assistant",
+     "owner": "Mei Tanaka",
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Tom wants assistant to be able to issue refunds in the beta -> Mei ok will scope"
+      }
+     ]
+    },
+    "wave-1-heads-up-mail": {
+     "key": "wave-1-heads-up-mail",
+     "title": "Heads-up mail to wave 1 customers",
+     "initiative": "cloud_move",
+     "owner": "Lucia Ferrante",
+     "due": "2027-04-12",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Lucia to send wave 1 customers the heads-up mail by the 12th"
+      }
+     ]
+    }
+   },
+   "pushed": [],
+   "watch": [
+    {
+     "key": "move-first-12-customers-to-cloud",
+     "why": "Has to wait for 'Fix pen-test findings before any move', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "fix-pen-test-findings",
+     "why": "No owner yet."
+    },
+    {
+     "key": "cloud-db-restore-drill",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "at risk",
+    "ai_assistant": "on track",
+    "ai_engineering": "on track"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-04-07_re_beta_scope.txt",
+    "date": "2027-04-07",
+    "name": "Email from Mei Tanaka",
+    "kind": "email",
+    "notes": "From: Mei Tanaka\nTo: Tom Becker; Daniel Okoye\nDate: 7 April 2027\nSubject: RE: beta scope (and a few other things)\n\nTom, on refunds - talked to legal + support. We are NOT doing it in the beta. Assistant answers from help articles only, no actions on accounts. You ok'd this in the corridor, writing it down so it sticks.\nMaybe revisit refunds in Q3, no promises.\n\nDaniel says the test questions for the assistant (approx 200) will be ready Fri. Beta stays on the 19th IF that's in.\n\nSofia's usage dashboard for account admins won't make this Friday, she's saying 23rd now. Nobody's waiting on it, it's a nice to have for May.\n\nAlso someone in sales promised a customer a Slack bot?? Not on any list of mine. Parking it.\n\nM.\n",
+    "tickets": {}
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "scope-assistant-refunds",
+      "title": "Scope refunds for assistant beta",
+      "initiative": "ai_assistant",
+      "owner": null,
+      "date_text": null,
+      "status": "dropped",
+      "quote": "We are NOT doing it in the beta."
+     },
+     {
+      "key": "eval-question-set",
+      "title": "Eval question set for assistant",
+      "initiative": "ai_assistant",
+      "owner": "Daniel",
+      "date_text": "Fri",
+      "status": "open",
+      "quote": "Daniel says the test questions for the assistant (approx 200) will be ready Fri."
+     },
+     {
+      "key": "usage-dashboard-account-admins",
+      "title": "Usage dashboard for account admins",
+      "initiative": "ai_assistant",
+      "owner": "Sofia",
+      "date_text": "23rd",
+      "status": "open",
+      "quote": "Sofia's usage dashboard for account admins won't make this Friday, she's saying 23rd now."
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "move-first-12-customers-to-cloud",
+      "first": [
+       "pen-test-tenant-storage",
+       "fix-pen-test-findings"
+      ],
+      "quote": "NOBODY gets moved until that's done + anything nasty is fixed."
+     },
+     {
+      "waiting": "help-centre-answers-beta",
+      "first": [
+       "eval-question-set"
+      ],
+      "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")"
+     },
+     {
+      "waiting": "coding-assistant-rollout",
+      "first": [
+       "data-handling-training"
+      ],
+      "quote": "but: data handling training has to happen before anyone gets a seat."
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "move-first-12-customers-to-cloud": {
+     "key": "move-first-12-customers-to-cloud",
+     "title": "Move first 12 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Oskar Lindqvist",
+     "due": "2027-04-27",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "pen-test-tenant-storage",
+        "fix-pen-test-findings"
+       ],
+       "quote": "NOBODY gets moved until that's done + anything nasty is fixed.",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Oskar: first 12 customers go to cloud on Tue 27/4."
+      }
+     ]
+    },
+    "pen-test-tenant-storage": {
+     "key": "pen-test-tenant-storage",
+     "title": "Pen test on new tenant storage",
+     "initiative": "cloud_move",
+     "owner": "Priya Raman",
+     "due": "2027-04-09",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Priya: pen test on the new tenant storage runs this wk, report by Fri 9th."
+      }
+     ]
+    },
+    "fix-pen-test-findings": {
+     "key": "fix-pen-test-findings",
+     "title": "Fix pen-test findings before any move",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "NOBODY gets moved until that's done + anything nasty is fixed."
+      }
+     ]
+    },
+    "help-centre-answers-beta": {
+     "key": "help-centre-answers-beta",
+     "title": "Help-centre answers beta for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Mei Tanaka",
+     "due": "2027-04-19",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "eval-question-set"
+       ],
+       "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Mei - help-centre answers beta for assistant, target 19th."
+      }
+     ]
+    },
+    "eval-question-set": {
+     "key": "eval-question-set",
+     "title": "Eval question set for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Daniel Okoye",
+     "due": "2027-04-09",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")"
+      },
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "Daniel says the test questions for the assistant (approx 200) will be ready Fri."
+      }
+     ]
+    },
+    "coding-assistant-rollout": {
+     "key": "coding-assistant-rollout",
+     "title": "Roll out coding assistant to all engineers",
+     "initiative": "ai_engineering",
+     "owner": "Farah Haddad",
+     "due": "2027-04-19",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "data-handling-training"
+       ],
+       "quote": "but: data handling training has to happen before anyone gets a seat.",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Farah: going w/ Codelark for the coding assistant. buying seats this week, rollout to all eng Mon 19th"
+      }
+     ]
+    },
+    "data-handling-training": {
+     "key": "data-handling-training",
+     "title": "Data handling training before engineer seats",
+     "initiative": "ai_engineering",
+     "owner": "Ben Adeyemi",
+     "due": "2027-04-15",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "but: data handling training has to happen before anyone gets a seat. Ben to run it, thu 15th"
+      }
+     ]
+    },
+    "cloud-db-restore-drill": {
+     "key": "cloud-db-restore-drill",
+     "title": "Cloud database restore drill",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": "2027-04-30",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "restore drill - we havent done one on the cloud db since forever. needs doing before end of April. who?? (silence)"
+      }
+     ]
+    },
+    "scope-assistant-refunds": {
+     "key": "scope-assistant-refunds",
+     "title": "Scope refunds for assistant beta",
+     "initiative": "ai_assistant",
+     "owner": "Mei Tanaka",
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "dropped",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Tom wants assistant to be able to issue refunds in the beta -> Mei ok will scope"
+      },
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "We are NOT doing it in the beta."
+      }
+     ]
+    },
+    "wave-1-heads-up-mail": {
+     "key": "wave-1-heads-up-mail",
+     "title": "Heads-up mail to wave 1 customers",
+     "initiative": "cloud_move",
+     "owner": "Lucia Ferrante",
+     "due": "2027-04-12",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Lucia to send wave 1 customers the heads-up mail by the 12th"
+      }
+     ]
+    },
+    "usage-dashboard-account-admins": {
+     "key": "usage-dashboard-account-admins",
+     "title": "Usage dashboard for account admins",
+     "initiative": "ai_assistant",
+     "owner": "Sofia Marek",
+     "due": "2027-04-23",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "Sofia's usage dashboard for account admins won't make this Friday, she's saying 23rd now."
+      }
+     ]
+    }
+   },
+   "pushed": [],
+   "watch": [
+    {
+     "key": "move-first-12-customers-to-cloud",
+     "why": "Has to wait for 'Fix pen-test findings before any move', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "fix-pen-test-findings",
+     "why": "No owner yet."
+    },
+    {
+     "key": "cloud-db-restore-drill",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "at risk",
+    "ai_assistant": "on track",
+    "ai_engineering": "on track"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-04-08_jira_export.json",
+    "date": "2027-04-08",
+    "name": "Jira",
+    "kind": "Jira",
+    "notes": "QM-101 External penetration test - tenant storage layer | assignee: Priya Raman | due: 2027-04-09 | status: In progress | comment by Priya Raman: Testers have access since Tuesday, early notes look busy\nQM-102 Cutover: first 12 tenants to hosted platform | assignee: Oskar Lindqvist | due: 2027-04-27 | status: To do\nQM-110 Build offline evaluation set for answer quality | assignee: Daniel Okoye | due: 2027-04-09 | status: In progress | comment by Daniel Okoye: 160 of 200 questions labelled\nQM-111 Release help-article answering to beta customers | assignee: Mei Tanaka | due: 2027-04-19 | status: To do\nQM-120 Enable Codelark for all developers | assignee: Farah Haddad | due: 2027-04-19 | status: To do\nQM-121 Mandatory session: what code and data may go into AI tools | assignee: Ben Adeyemi | due: 2027-04-15 | status: To do | comment by Ben Adeyemi: Slides half done, room booked\nQM-130 Admin-facing assistant usage stats page | assignee: Sofia Marek | due: 2027-04-23 | status: In progress | comment by Sofia Marek: Moved from 9 April, chart library fight",
+    "tickets": {
+     "QM-101": {
+      "id": "QM-101",
+      "summary": "External penetration test - tenant storage layer",
+      "assignee": "Priya Raman",
+      "due": "2027-04-09",
+      "status": "In progress",
+      "blocked_by": [],
+      "comment": {
+       "by": "Priya Raman",
+       "text": "Testers have access since Tuesday, early notes look busy"
+      }
+     },
+     "QM-102": {
+      "id": "QM-102",
+      "summary": "Cutover: first 12 tenants to hosted platform",
+      "assignee": "Oskar Lindqvist",
+      "due": "2027-04-27",
+      "status": "To do",
+      "blocked_by": [],
+      "comment": null
+     },
+     "QM-110": {
+      "id": "QM-110",
+      "summary": "Build offline evaluation set for answer quality",
+      "assignee": "Daniel Okoye",
+      "due": "2027-04-09",
+      "status": "In progress",
+      "blocked_by": [],
+      "comment": {
+       "by": "Daniel Okoye",
+       "text": "160 of 200 questions labelled"
+      }
+     },
+     "QM-111": {
+      "id": "QM-111",
+      "summary": "Release help-article answering to beta customers",
+      "assignee": "Mei Tanaka",
+      "due": "2027-04-19",
+      "status": "To do",
+      "blocked_by": [
+       "QM-110"
+      ],
+      "comment": null
+     },
+     "QM-120": {
+      "id": "QM-120",
+      "summary": "Enable Codelark for all developers",
+      "assignee": "Farah Haddad",
+      "due": "2027-04-19",
+      "status": "To do",
+      "blocked_by": [],
+      "comment": null
+     },
+     "QM-121": {
+      "id": "QM-121",
+      "summary": "Mandatory session: what code and data may go into AI tools",
+      "assignee": "Ben Adeyemi",
+      "due": "2027-04-15",
+      "status": "To do",
+      "blocked_by": [],
+      "comment": {
+       "by": "Ben Adeyemi",
+       "text": "Slides half done, room booked"
+      }
+     },
+     "QM-130": {
+      "id": "QM-130",
+      "summary": "Admin-facing assistant usage stats page",
+      "assignee": "Sofia Marek",
+      "due": "2027-04-23",
+      "status": "In progress",
+      "blocked_by": [],
+      "comment": {
+       "by": "Sofia Marek",
+       "text": "Moved from 9 April, chart library fight"
+      }
+     }
+    }
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "pen-test-tenant-storage",
+      "title": "Pen test on new tenant storage",
+      "initiative": "cloud_move",
+      "owner": "Priya Raman",
+      "date_text": "2027-04-09",
+      "status": "open",
+      "quote": "QM-101 External penetration test - tenant storage layer | assignee: Priya Raman | due: 2027-04-09 | status: In progress | comment by Priya Raman: Testers have access since Tuesday, early notes look busy"
+     },
+     {
+      "key": "move-first-12-customers-to-cloud",
+      "title": "Move first 12 customers to cloud",
+      "initiative": "cloud_move",
+      "owner": "Oskar Lindqvist",
+      "date_text": "2027-04-27",
+      "status": "open",
+      "quote": "QM-102 Cutover: first 12 tenants to hosted platform | assignee: Oskar Lindqvist | due: 2027-04-27 | status: To do"
+     },
+     {
+      "key": "eval-question-set",
+      "title": "Eval question set for assistant",
+      "initiative": "ai_assistant",
+      "owner": "Daniel Okoye",
+      "date_text": "2027-04-09",
+      "status": "open",
+      "quote": "QM-110 Build offline evaluation set for answer quality | assignee: Daniel Okoye | due: 2027-04-09 | status: In progress | comment by Daniel Okoye: 160 of 200 questions labelled"
+     },
+     {
+      "key": "help-centre-answers-beta",
+      "title": "Help-centre answers beta for assistant",
+      "initiative": "ai_assistant",
+      "owner": "Mei Tanaka",
+      "date_text": "2027-04-19",
+      "status": "open",
+      "quote": "QM-111 Release help-article answering to beta customers | assignee: Mei Tanaka | due: 2027-04-19 | status: To do"
+     },
+     {
+      "key": "coding-assistant-rollout",
+      "title": "Roll out coding assistant to all engineers",
+      "initiative": "ai_engineering",
+      "owner": "Farah Haddad",
+      "date_text": "2027-04-19",
+      "status": "open",
+      "quote": "QM-120 Enable Codelark for all developers | assignee: Farah Haddad | due: 2027-04-19 | status: To do"
+     },
+     {
+      "key": "data-handling-training",
+      "title": "Data handling training before engineer seats",
+      "initiative": "ai_engineering",
+      "owner": "Ben Adeyemi",
+      "date_text": "2027-04-15",
+      "status": "open",
+      "quote": "QM-121 Mandatory session: what code and data may go into AI tools | assignee: Ben Adeyemi | due: 2027-04-15 | status: To do | comment by Ben Adeyemi: Slides half done, room booked"
+     },
+     {
+      "key": "usage-dashboard-account-admins",
+      "title": "Usage dashboard for account admins",
+      "initiative": "ai_assistant",
+      "owner": "Sofia Marek",
+      "date_text": "2027-04-23",
+      "status": "open",
+      "quote": "QM-130 Admin-facing assistant usage stats page | assignee: Sofia Marek | due: 2027-04-23 | status: In progress | comment by Sofia Marek: Moved from 9 April, chart library fight"
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "move-first-12-customers-to-cloud",
+      "first": [
+       "pen-test-tenant-storage",
+       "fix-pen-test-findings"
+      ],
+      "quote": "NOBODY gets moved until that's done + anything nasty is fixed."
+     },
+     {
+      "waiting": "help-centre-answers-beta",
+      "first": [
+       "eval-question-set"
+      ],
+      "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")"
+     },
+     {
+      "waiting": "coding-assistant-rollout",
+      "first": [
+       "data-handling-training"
+      ],
+      "quote": "but: data handling training has to happen before anyone gets a seat."
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "move-first-12-customers-to-cloud": {
+     "key": "move-first-12-customers-to-cloud",
+     "title": "Move first 12 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Oskar Lindqvist",
+     "due": "2027-04-27",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-102",
+     "conditions": [
+      {
+       "first": [
+        "pen-test-tenant-storage",
+        "fix-pen-test-findings"
+       ],
+       "quote": "NOBODY gets moved until that's done + anything nasty is fixed.",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Oskar: first 12 customers go to cloud on Tue 27/4."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-102 Cutover: first 12 tenants to hosted platform | assignee: Oskar Lindqvist | due: 2027-04-27 | status: To do"
+      }
+     ]
+    },
+    "pen-test-tenant-storage": {
+     "key": "pen-test-tenant-storage",
+     "title": "Pen test on new tenant storage",
+     "initiative": "cloud_move",
+     "owner": "Priya Raman",
+     "due": "2027-04-09",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-101",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Priya: pen test on the new tenant storage runs this wk, report by Fri 9th."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-101 External penetration test - tenant storage layer | assignee: Priya Raman | due: 2027-04-09 | status: In progress | comment by Priya Raman: Testers have access since Tuesday, early notes look busy"
+      }
+     ]
+    },
+    "fix-pen-test-findings": {
+     "key": "fix-pen-test-findings",
+     "title": "Fix pen-test findings before any move",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "NOBODY gets moved until that's done + anything nasty is fixed."
+      }
+     ]
+    },
+    "help-centre-answers-beta": {
+     "key": "help-centre-answers-beta",
+     "title": "Help-centre answers beta for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Mei Tanaka",
+     "due": "2027-04-19",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-111",
+     "conditions": [
+      {
+       "first": [
+        "eval-question-set"
+       ],
+       "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      },
+      {
+       "first": [
+        "eval-question-set"
+       ],
+       "quote": "QM-111 is blocked by QM-110",
+       "meeting": "Jira",
+       "date": "2027-04-08"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Mei - help-centre answers beta for assistant, target 19th."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-111 Release help-article answering to beta customers | assignee: Mei Tanaka | due: 2027-04-19 | status: To do"
+      }
+     ]
+    },
+    "eval-question-set": {
+     "key": "eval-question-set",
+     "title": "Eval question set for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Daniel Okoye",
+     "due": "2027-04-09",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-110",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")"
+      },
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "Daniel says the test questions for the assistant (approx 200) will be ready Fri."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-110 Build offline evaluation set for answer quality | assignee: Daniel Okoye | due: 2027-04-09 | status: In progress | comment by Daniel Okoye: 160 of 200 questions labelled"
+      }
+     ]
+    },
+    "coding-assistant-rollout": {
+     "key": "coding-assistant-rollout",
+     "title": "Roll out coding assistant to all engineers",
+     "initiative": "ai_engineering",
+     "owner": "Farah Haddad",
+     "due": "2027-04-19",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-120",
+     "conditions": [
+      {
+       "first": [
+        "data-handling-training"
+       ],
+       "quote": "but: data handling training has to happen before anyone gets a seat.",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Farah: going w/ Codelark for the coding assistant. buying seats this week, rollout to all eng Mon 19th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-120 Enable Codelark for all developers | assignee: Farah Haddad | due: 2027-04-19 | status: To do"
+      }
+     ]
+    },
+    "data-handling-training": {
+     "key": "data-handling-training",
+     "title": "Data handling training before engineer seats",
+     "initiative": "ai_engineering",
+     "owner": "Ben Adeyemi",
+     "due": "2027-04-15",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-121",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "but: data handling training has to happen before anyone gets a seat. Ben to run it, thu 15th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-121 Mandatory session: what code and data may go into AI tools | assignee: Ben Adeyemi | due: 2027-04-15 | status: To do | comment by Ben Adeyemi: Slides half done, room booked"
+      }
+     ]
+    },
+    "cloud-db-restore-drill": {
+     "key": "cloud-db-restore-drill",
+     "title": "Cloud database restore drill",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": "2027-04-30",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "restore drill - we havent done one on the cloud db since forever. needs doing before end of April. who?? (silence)"
+      }
+     ]
+    },
+    "scope-assistant-refunds": {
+     "key": "scope-assistant-refunds",
+     "title": "Scope refunds for assistant beta",
+     "initiative": "ai_assistant",
+     "owner": "Mei Tanaka",
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "dropped",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Tom wants assistant to be able to issue refunds in the beta -> Mei ok will scope"
+      },
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "We are NOT doing it in the beta."
+      }
+     ]
+    },
+    "wave-1-heads-up-mail": {
+     "key": "wave-1-heads-up-mail",
+     "title": "Heads-up mail to wave 1 customers",
+     "initiative": "cloud_move",
+     "owner": "Lucia Ferrante",
+     "due": "2027-04-12",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Lucia to send wave 1 customers the heads-up mail by the 12th"
+      }
+     ]
+    },
+    "usage-dashboard-account-admins": {
+     "key": "usage-dashboard-account-admins",
+     "title": "Usage dashboard for account admins",
+     "initiative": "ai_assistant",
+     "owner": "Sofia Marek",
+     "due": "2027-04-23",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-130",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "Sofia's usage dashboard for account admins won't make this Friday, she's saying 23rd now."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-130 Admin-facing assistant usage stats page | assignee: Sofia Marek | due: 2027-04-23 | status: In progress | comment by Sofia Marek: Moved from 9 April, chart library fight"
+      }
+     ]
+    }
+   },
+   "pushed": [],
+   "watch": [
+    {
+     "key": "move-first-12-customers-to-cloud",
+     "why": "Has to wait for 'Fix pen-test findings before any move', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "fix-pen-test-findings",
+     "why": "No owner yet."
+    },
+    {
+     "key": "cloud-db-restore-drill",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "at risk",
+    "ai_assistant": "on track",
+    "ai_engineering": "on track"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-04-09_friday_checkin.md",
+    "date": "2027-04-09",
+    "name": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+    "kind": "meeting notes",
+    "notes": "## Fri 9.4 checkin - cloud + AI\n(my notes, rough)\n\nPT report landed this morning (PR: done, on time). 3 findings, one is ugly - one tenant can list another's file names.\nso now 2 things: test = finished. fixing the findings = Jonas, says Fri 16th.\nOskar: big one - Halvorsen contract renewal means wave 1 moves UP to Tue 20th, not 27. TB approved. heads-up mail must say 20th\nrule stands, holes closed before anyone moves\nJW also found a log bucket that's open to the public (!!). separate from PT. close it by the 16th, his\nFH: Codelark seats are bought. rollout still 19th. training still the 15th per Ben\neval set - DO got it in last night. beta on track\nPL: Kasper's shared prompt library slips, was meant for the 12th, now \"22nd-ish\" -> ok 22nd. no one blocked\nidea (KH): fine tune our own model on the monorepo. FH: lol, no. maybe next year\nrestore drill: still no name\nFriday cake: lemon\n",
+    "tickets": {}
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "pen-test-tenant-storage",
+      "title": "Pen test on new tenant storage",
+      "initiative": "cloud_move",
+      "owner": "PR",
+      "date_text": null,
+      "status": "done",
+      "quote": "PT report landed this morning (PR: done, on time)."
+     },
+     {
+      "key": "fix-pen-test-findings",
+      "title": "Fix pen-test findings",
+      "initiative": "cloud_move",
+      "owner": "Jonas",
+      "date_text": "Fri 16th",
+      "status": "open",
+      "quote": "so now 2 things: test = finished. fixing the findings = Jonas, says Fri 16th."
+     },
+     {
+      "key": "move-first-12-customers-to-cloud",
+      "title": "Move first 12 customers to cloud",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": "Tue 20th",
+      "status": "open",
+      "quote": "Oskar: big one - Halvorsen contract renewal means wave 1 moves UP to Tue 20th, not 27."
+     },
+     {
+      "key": "wave-1-heads-up-mail",
+      "title": "Heads-up mail to wave 1 customers",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": null,
+      "status": "open",
+      "quote": "heads-up mail must say 20th"
+     },
+     {
+      "key": "close-public-log-bucket",
+      "title": "Close publicly open log bucket",
+      "initiative": "cloud_move",
+      "owner": "JW",
+      "date_text": "16th",
+      "status": "open",
+      "quote": "JW also found a log bucket that's open to the public (!!). separate from PT. close it by the 16th, his"
+     },
+     {
+      "key": "coding-assistant-rollout",
+      "title": "Roll out coding assistant to all engineers",
+      "initiative": "ai_engineering",
+      "owner": null,
+      "date_text": "19th",
+      "status": "open",
+      "quote": "FH: Codelark seats are bought. rollout still 19th. training still the 15th per Ben"
+     },
+     {
+      "key": "data-handling-training",
+      "title": "Data handling training before engineer seats",
+      "initiative": "ai_engineering",
+      "owner": null,
+      "date_text": "15th",
+      "status": "open",
+      "quote": "FH: Codelark seats are bought. rollout still 19th. training still the 15th per Ben"
+     },
+     {
+      "key": "eval-question-set",
+      "title": "Eval question set for assistant",
+      "initiative": "ai_assistant",
+      "owner": "DO",
+      "date_text": null,
+      "status": "done",
+      "quote": "eval set - DO got it in last night."
+     },
+     {
+      "key": "shared-prompt-library",
+      "title": "Shared prompt library",
+      "initiative": "ai_engineering",
+      "owner": "Kasper",
+      "date_text": "22nd",
+      "status": "open",
+      "quote": "Kasper's shared prompt library slips, was meant for the 12th, now \"22nd-ish\" -> ok 22nd. no one blocked"
+     },
+     {
+      "key": "cloud-db-restore-drill",
+      "title": "Cloud database restore drill",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": null,
+      "status": "open",
+      "quote": "restore drill: still no name"
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "move-first-12-customers-to-cloud",
+      "first": [
+       "pen-test-tenant-storage",
+       "fix-pen-test-findings",
+       "close-public-log-bucket"
+      ],
+      "quote": "NOBODY gets moved until that's done + anything nasty is fixed."
+     },
+     {
+      "waiting": "help-centre-answers-beta",
+      "first": [
+       "eval-question-set"
+      ],
+      "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")"
+     },
+     {
+      "waiting": "help-centre-answers-beta",
+      "first": [
+       "eval-question-set"
+      ],
+      "quote": "QM-111 is blocked by QM-110"
+     },
+     {
+      "waiting": "coding-assistant-rollout",
+      "first": [
+       "data-handling-training"
+      ],
+      "quote": "but: data handling training has to happen before anyone gets a seat."
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "move-first-12-customers-to-cloud": {
+     "key": "move-first-12-customers-to-cloud",
+     "title": "Move first 12 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Oskar Lindqvist",
+     "due": "2027-04-20",
+     "moved_from": "2027-04-27",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-102",
+     "conditions": [
+      {
+       "first": [
+        "pen-test-tenant-storage",
+        "fix-pen-test-findings",
+        "close-public-log-bucket"
+       ],
+       "quote": "NOBODY gets moved until that's done + anything nasty is fixed.",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Oskar: first 12 customers go to cloud on Tue 27/4."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-102 Cutover: first 12 tenants to hosted platform | assignee: Oskar Lindqvist | due: 2027-04-27 | status: To do"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "Oskar: big one - Halvorsen contract renewal means wave 1 moves UP to Tue 20th, not 27."
+      }
+     ]
+    },
+    "pen-test-tenant-storage": {
+     "key": "pen-test-tenant-storage",
+     "title": "Pen test on new tenant storage",
+     "initiative": "cloud_move",
+     "owner": "Priya Raman",
+     "due": "2027-04-09",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "QM-101",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Priya: pen test on the new tenant storage runs this wk, report by Fri 9th."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-101 External penetration test - tenant storage layer | assignee: Priya Raman | due: 2027-04-09 | status: In progress | comment by Priya Raman: Testers have access since Tuesday, early notes look busy"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "PT report landed this morning (PR: done, on time)."
+      }
+     ]
+    },
+    "fix-pen-test-findings": {
+     "key": "fix-pen-test-findings",
+     "title": "Fix pen-test findings before any move",
+     "initiative": "cloud_move",
+     "owner": "Jonas Weil",
+     "due": "2027-04-16",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "NOBODY gets moved until that's done + anything nasty is fixed."
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "so now 2 things: test = finished. fixing the findings = Jonas, says Fri 16th."
+      }
+     ]
+    },
+    "help-centre-answers-beta": {
+     "key": "help-centre-answers-beta",
+     "title": "Help-centre answers beta for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Mei Tanaka",
+     "due": "2027-04-19",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-111",
+     "conditions": [
+      {
+       "first": [
+        "eval-question-set"
+       ],
+       "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      },
+      {
+       "first": [
+        "eval-question-set"
+       ],
+       "quote": "QM-111 is blocked by QM-110",
+       "meeting": "Jira",
+       "date": "2027-04-08"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Mei - help-centre answers beta for assistant, target 19th."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-111 Release help-article answering to beta customers | assignee: Mei Tanaka | due: 2027-04-19 | status: To do"
+      }
+     ]
+    },
+    "eval-question-set": {
+     "key": "eval-question-set",
+     "title": "Eval question set for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Daniel Okoye",
+     "due": "2027-04-09",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "QM-110",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")"
+      },
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "Daniel says the test questions for the assistant (approx 200) will be ready Fri."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-110 Build offline evaluation set for answer quality | assignee: Daniel Okoye | due: 2027-04-09 | status: In progress | comment by Daniel Okoye: 160 of 200 questions labelled"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "eval set - DO got it in last night."
+      }
+     ]
+    },
+    "coding-assistant-rollout": {
+     "key": "coding-assistant-rollout",
+     "title": "Roll out coding assistant to all engineers",
+     "initiative": "ai_engineering",
+     "owner": "Farah Haddad",
+     "due": "2027-04-19",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-120",
+     "conditions": [
+      {
+       "first": [
+        "data-handling-training"
+       ],
+       "quote": "but: data handling training has to happen before anyone gets a seat.",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Farah: going w/ Codelark for the coding assistant. buying seats this week, rollout to all eng Mon 19th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-120 Enable Codelark for all developers | assignee: Farah Haddad | due: 2027-04-19 | status: To do"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "FH: Codelark seats are bought. rollout still 19th. training still the 15th per Ben"
+      }
+     ]
+    },
+    "data-handling-training": {
+     "key": "data-handling-training",
+     "title": "Data handling training before engineer seats",
+     "initiative": "ai_engineering",
+     "owner": "Ben Adeyemi",
+     "due": "2027-04-15",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-121",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "but: data handling training has to happen before anyone gets a seat. Ben to run it, thu 15th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-121 Mandatory session: what code and data may go into AI tools | assignee: Ben Adeyemi | due: 2027-04-15 | status: To do | comment by Ben Adeyemi: Slides half done, room booked"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "FH: Codelark seats are bought. rollout still 19th. training still the 15th per Ben"
+      }
+     ]
+    },
+    "cloud-db-restore-drill": {
+     "key": "cloud-db-restore-drill",
+     "title": "Cloud database restore drill",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": "2027-04-30",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "restore drill - we havent done one on the cloud db since forever. needs doing before end of April. who?? (silence)"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "restore drill: still no name"
+      }
+     ]
+    },
+    "scope-assistant-refunds": {
+     "key": "scope-assistant-refunds",
+     "title": "Scope refunds for assistant beta",
+     "initiative": "ai_assistant",
+     "owner": "Mei Tanaka",
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "dropped",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Tom wants assistant to be able to issue refunds in the beta -> Mei ok will scope"
+      },
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "We are NOT doing it in the beta."
+      }
+     ]
+    },
+    "wave-1-heads-up-mail": {
+     "key": "wave-1-heads-up-mail",
+     "title": "Heads-up mail to wave 1 customers",
+     "initiative": "cloud_move",
+     "owner": "Lucia Ferrante",
+     "due": "2027-04-12",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Lucia to send wave 1 customers the heads-up mail by the 12th"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "heads-up mail must say 20th"
+      }
+     ]
+    },
+    "usage-dashboard-account-admins": {
+     "key": "usage-dashboard-account-admins",
+     "title": "Usage dashboard for account admins",
+     "initiative": "ai_assistant",
+     "owner": "Sofia Marek",
+     "due": "2027-04-23",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-130",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "Sofia's usage dashboard for account admins won't make this Friday, she's saying 23rd now."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-130 Admin-facing assistant usage stats page | assignee: Sofia Marek | due: 2027-04-23 | status: In progress | comment by Sofia Marek: Moved from 9 April, chart library fight"
+      }
+     ]
+    },
+    "close-public-log-bucket": {
+     "key": "close-public-log-bucket",
+     "title": "Close publicly open log bucket",
+     "initiative": "cloud_move",
+     "owner": "Jonas Weil",
+     "due": "2027-04-16",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "JW also found a log bucket that's open to the public (!!). separate from PT. close it by the 16th, his"
+      }
+     ]
+    },
+    "shared-prompt-library": {
+     "key": "shared-prompt-library",
+     "title": "Shared prompt library",
+     "initiative": "ai_engineering",
+     "owner": "Kasper Holm",
+     "due": "2027-04-22",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "Kasper's shared prompt library slips, was meant for the 12th, now \"22nd-ish\" -> ok 22nd. no one blocked"
+      }
+     ]
+    }
+   },
+   "pushed": [],
+   "watch": [
+    {
+     "key": "cloud-db-restore-drill",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "at risk",
+    "ai_assistant": "on track",
+    "ai_engineering": "on track"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-04-12_training_moved.txt",
+    "date": "2027-04-12",
+    "name": "Email from Ben Adeyemi",
+    "kind": "email",
+    "notes": "From: Ben Adeyemi\nTo: Engineering Leads\nDate: 12 April 2027\nSubject: thursday session - new date\n\nHi all,\n\nheads up, I have to move the AI data rules training. Our legal reviewer is out sick and the new vendor terms haven't been checked, I don't want to teach something we then have to un-teach.\n\nNew slot: Thursday 29 April, 10:00, same room. Old invite for the 15th is cancelled, new one follows (when the calendar lets me).\n\nIf your team has holidays that week tell me and I'll record it.\n\nUnrelated - whoever borrowed the big HDMI adapter, please.\n\nThanks\nBen\n",
+    "tickets": {}
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "data-handling-training",
+      "title": "Data handling training before engineer seats",
+      "initiative": "ai_engineering",
+      "owner": null,
+      "date_text": "Thursday 29 April",
+      "status": "open",
+      "quote": "New slot: Thursday 29 April, 10:00, same room."
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "move-first-12-customers-to-cloud",
+      "first": [
+       "pen-test-tenant-storage",
+       "fix-pen-test-findings",
+       "close-public-log-bucket"
+      ],
+      "quote": "NOBODY gets moved until that's done + anything nasty is fixed."
+     },
+     {
+      "waiting": "help-centre-answers-beta",
+      "first": [
+       "eval-question-set"
+      ],
+      "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")"
+     },
+     {
+      "waiting": "help-centre-answers-beta",
+      "first": [
+       "eval-question-set"
+      ],
+      "quote": "QM-111 is blocked by QM-110"
+     },
+     {
+      "waiting": "coding-assistant-rollout",
+      "first": [
+       "data-handling-training"
+      ],
+      "quote": "but: data handling training has to happen before anyone gets a seat."
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "move-first-12-customers-to-cloud": {
+     "key": "move-first-12-customers-to-cloud",
+     "title": "Move first 12 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Oskar Lindqvist",
+     "due": "2027-04-20",
+     "moved_from": "2027-04-27",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-102",
+     "conditions": [
+      {
+       "first": [
+        "pen-test-tenant-storage",
+        "fix-pen-test-findings",
+        "close-public-log-bucket"
+       ],
+       "quote": "NOBODY gets moved until that's done + anything nasty is fixed.",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Oskar: first 12 customers go to cloud on Tue 27/4."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-102 Cutover: first 12 tenants to hosted platform | assignee: Oskar Lindqvist | due: 2027-04-27 | status: To do"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "Oskar: big one - Halvorsen contract renewal means wave 1 moves UP to Tue 20th, not 27."
+      }
+     ]
+    },
+    "pen-test-tenant-storage": {
+     "key": "pen-test-tenant-storage",
+     "title": "Pen test on new tenant storage",
+     "initiative": "cloud_move",
+     "owner": "Priya Raman",
+     "due": "2027-04-09",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "QM-101",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Priya: pen test on the new tenant storage runs this wk, report by Fri 9th."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-101 External penetration test - tenant storage layer | assignee: Priya Raman | due: 2027-04-09 | status: In progress | comment by Priya Raman: Testers have access since Tuesday, early notes look busy"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "PT report landed this morning (PR: done, on time)."
+      }
+     ]
+    },
+    "fix-pen-test-findings": {
+     "key": "fix-pen-test-findings",
+     "title": "Fix pen-test findings before any move",
+     "initiative": "cloud_move",
+     "owner": "Jonas Weil",
+     "due": "2027-04-16",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "NOBODY gets moved until that's done + anything nasty is fixed."
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "so now 2 things: test = finished. fixing the findings = Jonas, says Fri 16th."
+      }
+     ]
+    },
+    "help-centre-answers-beta": {
+     "key": "help-centre-answers-beta",
+     "title": "Help-centre answers beta for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Mei Tanaka",
+     "due": "2027-04-19",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-111",
+     "conditions": [
+      {
+       "first": [
+        "eval-question-set"
+       ],
+       "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      },
+      {
+       "first": [
+        "eval-question-set"
+       ],
+       "quote": "QM-111 is blocked by QM-110",
+       "meeting": "Jira",
+       "date": "2027-04-08"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Mei - help-centre answers beta for assistant, target 19th."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-111 Release help-article answering to beta customers | assignee: Mei Tanaka | due: 2027-04-19 | status: To do"
+      }
+     ]
+    },
+    "eval-question-set": {
+     "key": "eval-question-set",
+     "title": "Eval question set for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Daniel Okoye",
+     "due": "2027-04-09",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "QM-110",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")"
+      },
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "Daniel says the test questions for the assistant (approx 200) will be ready Fri."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-110 Build offline evaluation set for answer quality | assignee: Daniel Okoye | due: 2027-04-09 | status: In progress | comment by Daniel Okoye: 160 of 200 questions labelled"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "eval set - DO got it in last night."
+      }
+     ]
+    },
+    "coding-assistant-rollout": {
+     "key": "coding-assistant-rollout",
+     "title": "Roll out coding assistant to all engineers",
+     "initiative": "ai_engineering",
+     "owner": "Farah Haddad",
+     "due": "2027-04-19",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-120",
+     "conditions": [
+      {
+       "first": [
+        "data-handling-training"
+       ],
+       "quote": "but: data handling training has to happen before anyone gets a seat.",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Farah: going w/ Codelark for the coding assistant. buying seats this week, rollout to all eng Mon 19th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-120 Enable Codelark for all developers | assignee: Farah Haddad | due: 2027-04-19 | status: To do"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "FH: Codelark seats are bought. rollout still 19th. training still the 15th per Ben"
+      }
+     ]
+    },
+    "data-handling-training": {
+     "key": "data-handling-training",
+     "title": "Data handling training before engineer seats",
+     "initiative": "ai_engineering",
+     "owner": "Ben Adeyemi",
+     "due": "2027-04-29",
+     "moved_from": "2027-04-15",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-121",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "but: data handling training has to happen before anyone gets a seat. Ben to run it, thu 15th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-121 Mandatory session: what code and data may go into AI tools | assignee: Ben Adeyemi | due: 2027-04-15 | status: To do | comment by Ben Adeyemi: Slides half done, room booked"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "FH: Codelark seats are bought. rollout still 19th. training still the 15th per Ben"
+      },
+      {
+       "meeting": "Email from Ben Adeyemi",
+       "date": "2027-04-12",
+       "quote": "New slot: Thursday 29 April, 10:00, same room."
+      }
+     ]
+    },
+    "cloud-db-restore-drill": {
+     "key": "cloud-db-restore-drill",
+     "title": "Cloud database restore drill",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": "2027-04-30",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "restore drill - we havent done one on the cloud db since forever. needs doing before end of April. who?? (silence)"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "restore drill: still no name"
+      }
+     ]
+    },
+    "scope-assistant-refunds": {
+     "key": "scope-assistant-refunds",
+     "title": "Scope refunds for assistant beta",
+     "initiative": "ai_assistant",
+     "owner": "Mei Tanaka",
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "dropped",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Tom wants assistant to be able to issue refunds in the beta -> Mei ok will scope"
+      },
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "We are NOT doing it in the beta."
+      }
+     ]
+    },
+    "wave-1-heads-up-mail": {
+     "key": "wave-1-heads-up-mail",
+     "title": "Heads-up mail to wave 1 customers",
+     "initiative": "cloud_move",
+     "owner": "Lucia Ferrante",
+     "due": "2027-04-12",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Lucia to send wave 1 customers the heads-up mail by the 12th"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "heads-up mail must say 20th"
+      }
+     ]
+    },
+    "usage-dashboard-account-admins": {
+     "key": "usage-dashboard-account-admins",
+     "title": "Usage dashboard for account admins",
+     "initiative": "ai_assistant",
+     "owner": "Sofia Marek",
+     "due": "2027-04-23",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-130",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "Sofia's usage dashboard for account admins won't make this Friday, she's saying 23rd now."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-130 Admin-facing assistant usage stats page | assignee: Sofia Marek | due: 2027-04-23 | status: In progress | comment by Sofia Marek: Moved from 9 April, chart library fight"
+      }
+     ]
+    },
+    "close-public-log-bucket": {
+     "key": "close-public-log-bucket",
+     "title": "Close publicly open log bucket",
+     "initiative": "cloud_move",
+     "owner": "Jonas Weil",
+     "due": "2027-04-16",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "JW also found a log bucket that's open to the public (!!). separate from PT. close it by the 16th, his"
+      }
+     ]
+    },
+    "shared-prompt-library": {
+     "key": "shared-prompt-library",
+     "title": "Shared prompt library",
+     "initiative": "ai_engineering",
+     "owner": "Kasper Holm",
+     "due": "2027-04-22",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "Kasper's shared prompt library slips, was meant for the 12th, now \"22nd-ish\" -> ok 22nd. no one blocked"
+      }
+     ]
+    }
+   },
+   "pushed": [
+    {
+     "kind": "wrong_order",
+     "waits": "coding-assistant-rollout",
+     "first": "data-handling-training",
+     "gap_days": 10,
+     "decide_by": "2027-04-15",
+     "rule_quote": {
+      "key": "data-handling-training",
+      "quote": "but: data handling training has to happen before anyone gets a seat.",
+      "meeting": "# Monday leads - 5 Apr\nTom",
+      "date": "2027-04-05"
+     },
+     "change_quote": {
+      "meeting": "Email from Ben Adeyemi",
+      "date": "2027-04-12",
+      "quote": "New slot: Thursday 29 April, 10:00, same room."
+     }
+    }
+   ],
+   "watch": [
+    {
+     "key": "cloud-db-restore-drill",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "at risk",
+    "ai_assistant": "on track",
+    "ai_engineering": "blocked"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-04-14_jira_export.json",
+    "date": "2027-04-14",
+    "name": "Jira",
+    "kind": "Jira",
+    "notes": "QM-101 External penetration test - tenant storage layer | assignee: Priya Raman | due: 2027-04-09 | status: Done | comment by Priya Raman: Final report attached, closing\nQM-140 Remediate storage isolation findings (3) | assignee: Jonas Weil | due: 2027-04-23 | status: In progress | comment by Jonas Weil: Cross-tenant listing needs a schema change, pushing the date\nQM-141 Restrict public access on logging bucket | assignee: Jonas Weil | due: 2027-04-16 | status: Done | comment by Jonas Weil: Locked down and verified\nQM-102 Cutover: first 12 tenants to hosted platform | assignee: Oskar Lindqvist | due: 2027-04-20 | status: In progress | comment by Oskar Lindqvist: Dry run scheduled, runbook in review\nQM-150 Wave 1 customer notification | assignee: Lucia Ferrante | due: 2027-04-12 | status: Done | comment by Lucia Ferrante: Sent Monday, two replies so far, both fine\nQM-110 Build offline evaluation set for answer quality | assignee: Daniel Okoye | due: 2027-04-09 | status: Done\nQM-131 Shared prompt snippets repo for engineers | assignee: Kasper Holm | due: 2027-04-22 | status: In progress",
+    "tickets": {
+     "QM-101": {
+      "id": "QM-101",
+      "summary": "External penetration test - tenant storage layer",
+      "assignee": "Priya Raman",
+      "due": "2027-04-09",
+      "status": "Done",
+      "blocked_by": [],
+      "comment": {
+       "by": "Priya Raman",
+       "text": "Final report attached, closing"
+      }
+     },
+     "QM-140": {
+      "id": "QM-140",
+      "summary": "Remediate storage isolation findings (3)",
+      "assignee": "Jonas Weil",
+      "due": "2027-04-23",
+      "status": "In progress",
+      "blocked_by": [],
+      "comment": {
+       "by": "Jonas Weil",
+       "text": "Cross-tenant listing needs a schema change, pushing the date"
+      }
+     },
+     "QM-141": {
+      "id": "QM-141",
+      "summary": "Restrict public access on logging bucket",
+      "assignee": "Jonas Weil",
+      "due": "2027-04-16",
+      "status": "Done",
+      "blocked_by": [],
+      "comment": {
+       "by": "Jonas Weil",
+       "text": "Locked down and verified"
+      }
+     },
+     "QM-102": {
+      "id": "QM-102",
+      "summary": "Cutover: first 12 tenants to hosted platform",
+      "assignee": "Oskar Lindqvist",
+      "due": "2027-04-20",
+      "status": "In progress",
+      "blocked_by": [],
+      "comment": {
+       "by": "Oskar Lindqvist",
+       "text": "Dry run scheduled, runbook in review"
+      }
+     },
+     "QM-150": {
+      "id": "QM-150",
+      "summary": "Wave 1 customer notification",
+      "assignee": "Lucia Ferrante",
+      "due": "2027-04-12",
+      "status": "Done",
+      "blocked_by": [],
+      "comment": {
+       "by": "Lucia Ferrante",
+       "text": "Sent Monday, two replies so far, both fine"
+      }
+     },
+     "QM-110": {
+      "id": "QM-110",
+      "summary": "Build offline evaluation set for answer quality",
+      "assignee": "Daniel Okoye",
+      "due": "2027-04-09",
+      "status": "Done",
+      "blocked_by": [],
+      "comment": null
+     },
+     "QM-131": {
+      "id": "QM-131",
+      "summary": "Shared prompt snippets repo for engineers",
+      "assignee": "Kasper Holm",
+      "due": "2027-04-22",
+      "status": "In progress",
+      "blocked_by": [],
+      "comment": null
+     }
+    }
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "pen-test-tenant-storage",
+      "title": "Pen test on new tenant storage",
+      "initiative": "cloud_move",
+      "owner": "Priya Raman",
+      "date_text": "2027-04-09",
+      "status": "done",
+      "quote": "QM-101 External penetration test - tenant storage layer | assignee: Priya Raman | due: 2027-04-09 | status: Done | comment by Priya Raman: Final report attached, closing"
+     },
+     {
+      "key": "fix-pen-test-findings",
+      "title": "Fix pen-test findings before any move",
+      "initiative": "cloud_move",
+      "owner": "Jonas Weil",
+      "date_text": "2027-04-23",
+      "status": "open",
+      "quote": "QM-140 Remediate storage isolation findings (3) | assignee: Jonas Weil | due: 2027-04-23 | status: In progress | comment by Jonas Weil: Cross-tenant listing needs a schema change, pushing the date"
+     },
+     {
+      "key": "close-public-log-bucket",
+      "title": "Close publicly open log bucket",
+      "initiative": "cloud_move",
+      "owner": "Jonas Weil",
+      "date_text": "2027-04-16",
+      "status": "done",
+      "quote": "QM-141 Restrict public access on logging bucket | assignee: Jonas Weil | due: 2027-04-16 | status: Done | comment by Jonas Weil: Locked down and verified"
+     },
+     {
+      "key": "move-first-12-customers-to-cloud",
+      "title": "Move first 12 customers to cloud",
+      "initiative": "cloud_move",
+      "owner": "Oskar Lindqvist",
+      "date_text": "2027-04-20",
+      "status": "open",
+      "quote": "QM-102 Cutover: first 12 tenants to hosted platform | assignee: Oskar Lindqvist | due: 2027-04-20 | status: In progress | comment by Oskar Lindqvist: Dry run scheduled, runbook in review"
+     },
+     {
+      "key": "wave-1-heads-up-mail",
+      "title": "Heads-up mail to wave 1 customers",
+      "initiative": "cloud_move",
+      "owner": "Lucia Ferrante",
+      "date_text": "2027-04-12",
+      "status": "done",
+      "quote": "QM-150 Wave 1 customer notification | assignee: Lucia Ferrante | due: 2027-04-12 | status: Done | comment by Lucia Ferrante: Sent Monday, two replies so far, both fine"
+     },
+     {
+      "key": "eval-question-set",
+      "title": "Eval question set for assistant",
+      "initiative": "ai_assistant",
+      "owner": "Daniel Okoye",
+      "date_text": "2027-04-09",
+      "status": "done",
+      "quote": "QM-110 Build offline evaluation set for answer quality | assignee: Daniel Okoye | due: 2027-04-09 | status: Done"
+     },
+     {
+      "key": "shared-prompt-library",
+      "title": "Shared prompt library",
+      "initiative": "ai_engineering",
+      "owner": "Kasper Holm",
+      "date_text": "2027-04-22",
+      "status": "open",
+      "quote": "QM-131 Shared prompt snippets repo for engineers | assignee: Kasper Holm | due: 2027-04-22 | status: In progress"
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "move-first-12-customers-to-cloud",
+      "first": [
+       "pen-test-tenant-storage",
+       "fix-pen-test-findings",
+       "close-public-log-bucket"
+      ],
+      "quote": "NOBODY gets moved until that's done + anything nasty is fixed."
+     },
+     {
+      "waiting": "help-centre-answers-beta",
+      "first": [
+       "eval-question-set"
+      ],
+      "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")"
+     },
+     {
+      "waiting": "help-centre-answers-beta",
+      "first": [
+       "eval-question-set"
+      ],
+      "quote": "QM-111 is blocked by QM-110"
+     },
+     {
+      "waiting": "coding-assistant-rollout",
+      "first": [
+       "data-handling-training"
+      ],
+      "quote": "but: data handling training has to happen before anyone gets a seat."
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "move-first-12-customers-to-cloud": {
+     "key": "move-first-12-customers-to-cloud",
+     "title": "Move first 12 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Oskar Lindqvist",
+     "due": "2027-04-20",
+     "moved_from": "2027-04-27",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-102",
+     "conditions": [
+      {
+       "first": [
+        "pen-test-tenant-storage",
+        "fix-pen-test-findings",
+        "close-public-log-bucket"
+       ],
+       "quote": "NOBODY gets moved until that's done + anything nasty is fixed.",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Oskar: first 12 customers go to cloud on Tue 27/4."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-102 Cutover: first 12 tenants to hosted platform | assignee: Oskar Lindqvist | due: 2027-04-27 | status: To do"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "Oskar: big one - Halvorsen contract renewal means wave 1 moves UP to Tue 20th, not 27."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-14",
+       "quote": "QM-102 Cutover: first 12 tenants to hosted platform | assignee: Oskar Lindqvist | due: 2027-04-20 | status: In progress | comment by Oskar Lindqvist: Dry run scheduled, runbook in review"
+      }
+     ]
+    },
+    "pen-test-tenant-storage": {
+     "key": "pen-test-tenant-storage",
+     "title": "Pen test on new tenant storage",
+     "initiative": "cloud_move",
+     "owner": "Priya Raman",
+     "due": "2027-04-09",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "QM-101",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Priya: pen test on the new tenant storage runs this wk, report by Fri 9th."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-101 External penetration test - tenant storage layer | assignee: Priya Raman | due: 2027-04-09 | status: In progress | comment by Priya Raman: Testers have access since Tuesday, early notes look busy"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "PT report landed this morning (PR: done, on time)."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-14",
+       "quote": "QM-101 External penetration test - tenant storage layer | assignee: Priya Raman | due: 2027-04-09 | status: Done | comment by Priya Raman: Final report attached, closing"
+      }
+     ]
+    },
+    "fix-pen-test-findings": {
+     "key": "fix-pen-test-findings",
+     "title": "Fix pen-test findings before any move",
+     "initiative": "cloud_move",
+     "owner": "Jonas Weil",
+     "due": "2027-04-23",
+     "moved_from": "2027-04-16",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-140",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "NOBODY gets moved until that's done + anything nasty is fixed."
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "so now 2 things: test = finished. fixing the findings = Jonas, says Fri 16th."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-14",
+       "quote": "QM-140 Remediate storage isolation findings (3) | assignee: Jonas Weil | due: 2027-04-23 | status: In progress | comment by Jonas Weil: Cross-tenant listing needs a schema change, pushing the date"
+      }
+     ]
+    },
+    "help-centre-answers-beta": {
+     "key": "help-centre-answers-beta",
+     "title": "Help-centre answers beta for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Mei Tanaka",
+     "due": "2027-04-19",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-111",
+     "conditions": [
+      {
+       "first": [
+        "eval-question-set"
+       ],
+       "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      },
+      {
+       "first": [
+        "eval-question-set"
+       ],
+       "quote": "QM-111 is blocked by QM-110",
+       "meeting": "Jira",
+       "date": "2027-04-08"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Mei - help-centre answers beta for assistant, target 19th."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-111 Release help-article answering to beta customers | assignee: Mei Tanaka | due: 2027-04-19 | status: To do"
+      }
+     ]
+    },
+    "eval-question-set": {
+     "key": "eval-question-set",
+     "title": "Eval question set for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Daniel Okoye",
+     "due": "2027-04-09",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "QM-110",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")"
+      },
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "Daniel says the test questions for the assistant (approx 200) will be ready Fri."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-110 Build offline evaluation set for answer quality | assignee: Daniel Okoye | due: 2027-04-09 | status: In progress | comment by Daniel Okoye: 160 of 200 questions labelled"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "eval set - DO got it in last night."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-14",
+       "quote": "QM-110 Build offline evaluation set for answer quality | assignee: Daniel Okoye | due: 2027-04-09 | status: Done"
+      }
+     ]
+    },
+    "coding-assistant-rollout": {
+     "key": "coding-assistant-rollout",
+     "title": "Roll out coding assistant to all engineers",
+     "initiative": "ai_engineering",
+     "owner": "Farah Haddad",
+     "due": "2027-04-19",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-120",
+     "conditions": [
+      {
+       "first": [
+        "data-handling-training"
+       ],
+       "quote": "but: data handling training has to happen before anyone gets a seat.",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Farah: going w/ Codelark for the coding assistant. buying seats this week, rollout to all eng Mon 19th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-120 Enable Codelark for all developers | assignee: Farah Haddad | due: 2027-04-19 | status: To do"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "FH: Codelark seats are bought. rollout still 19th. training still the 15th per Ben"
+      }
+     ]
+    },
+    "data-handling-training": {
+     "key": "data-handling-training",
+     "title": "Data handling training before engineer seats",
+     "initiative": "ai_engineering",
+     "owner": "Ben Adeyemi",
+     "due": "2027-04-29",
+     "moved_from": "2027-04-15",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-121",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "but: data handling training has to happen before anyone gets a seat. Ben to run it, thu 15th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-121 Mandatory session: what code and data may go into AI tools | assignee: Ben Adeyemi | due: 2027-04-15 | status: To do | comment by Ben Adeyemi: Slides half done, room booked"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "FH: Codelark seats are bought. rollout still 19th. training still the 15th per Ben"
+      },
+      {
+       "meeting": "Email from Ben Adeyemi",
+       "date": "2027-04-12",
+       "quote": "New slot: Thursday 29 April, 10:00, same room."
+      }
+     ]
+    },
+    "cloud-db-restore-drill": {
+     "key": "cloud-db-restore-drill",
+     "title": "Cloud database restore drill",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": "2027-04-30",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "restore drill - we havent done one on the cloud db since forever. needs doing before end of April. who?? (silence)"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "restore drill: still no name"
+      }
+     ]
+    },
+    "scope-assistant-refunds": {
+     "key": "scope-assistant-refunds",
+     "title": "Scope refunds for assistant beta",
+     "initiative": "ai_assistant",
+     "owner": "Mei Tanaka",
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "dropped",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Tom wants assistant to be able to issue refunds in the beta -> Mei ok will scope"
+      },
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "We are NOT doing it in the beta."
+      }
+     ]
+    },
+    "wave-1-heads-up-mail": {
+     "key": "wave-1-heads-up-mail",
+     "title": "Heads-up mail to wave 1 customers",
+     "initiative": "cloud_move",
+     "owner": "Lucia Ferrante",
+     "due": "2027-04-12",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "QM-150",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Lucia to send wave 1 customers the heads-up mail by the 12th"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "heads-up mail must say 20th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-14",
+       "quote": "QM-150 Wave 1 customer notification | assignee: Lucia Ferrante | due: 2027-04-12 | status: Done | comment by Lucia Ferrante: Sent Monday, two replies so far, both fine"
+      }
+     ]
+    },
+    "usage-dashboard-account-admins": {
+     "key": "usage-dashboard-account-admins",
+     "title": "Usage dashboard for account admins",
+     "initiative": "ai_assistant",
+     "owner": "Sofia Marek",
+     "due": "2027-04-23",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-130",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "Sofia's usage dashboard for account admins won't make this Friday, she's saying 23rd now."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-130 Admin-facing assistant usage stats page | assignee: Sofia Marek | due: 2027-04-23 | status: In progress | comment by Sofia Marek: Moved from 9 April, chart library fight"
+      }
+     ]
+    },
+    "close-public-log-bucket": {
+     "key": "close-public-log-bucket",
+     "title": "Close publicly open log bucket",
+     "initiative": "cloud_move",
+     "owner": "Jonas Weil",
+     "due": "2027-04-16",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "QM-141",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "JW also found a log bucket that's open to the public (!!). separate from PT. close it by the 16th, his"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-14",
+       "quote": "QM-141 Restrict public access on logging bucket | assignee: Jonas Weil | due: 2027-04-16 | status: Done | comment by Jonas Weil: Locked down and verified"
+      }
+     ]
+    },
+    "shared-prompt-library": {
+     "key": "shared-prompt-library",
+     "title": "Shared prompt library",
+     "initiative": "ai_engineering",
+     "owner": "Kasper Holm",
+     "due": "2027-04-22",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-131",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "Kasper's shared prompt library slips, was meant for the 12th, now \"22nd-ish\" -> ok 22nd. no one blocked"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-14",
+       "quote": "QM-131 Shared prompt snippets repo for engineers | assignee: Kasper Holm | due: 2027-04-22 | status: In progress"
+      }
+     ]
+    }
+   },
+   "pushed": [
+    {
+     "kind": "wrong_order",
+     "waits": "move-first-12-customers-to-cloud",
+     "first": "fix-pen-test-findings",
+     "gap_days": 3,
+     "decide_by": "2027-04-16",
+     "rule_quote": {
+      "key": "fix-pen-test-findings",
+      "quote": "NOBODY gets moved until that's done + anything nasty is fixed.",
+      "meeting": "# Monday leads - 5 Apr\nTom",
+      "date": "2027-04-05"
+     },
+     "change_quote": {
+      "meeting": "Jira",
+      "date": "2027-04-14",
+      "quote": "QM-140 Remediate storage isolation findings (3) | assignee: Jonas Weil | due: 2027-04-23 | status: In progress | comment by Jonas Weil: Cross-tenant listing needs a schema change, pushing the date"
+     }
+    },
+    {
+     "kind": "wrong_order",
+     "waits": "coding-assistant-rollout",
+     "first": "data-handling-training",
+     "gap_days": 10,
+     "decide_by": "2027-04-15",
+     "rule_quote": {
+      "key": "data-handling-training",
+      "quote": "but: data handling training has to happen before anyone gets a seat.",
+      "meeting": "# Monday leads - 5 Apr\nTom",
+      "date": "2027-04-05"
+     },
+     "change_quote": {
+      "meeting": "Email from Ben Adeyemi",
+      "date": "2027-04-12",
+      "quote": "New slot: Thursday 29 April, 10:00, same room."
+     }
+    }
+   ],
+   "watch": [
+    {
+     "key": "cloud-db-restore-drill",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "blocked",
+    "ai_assistant": "on track",
+    "ai_engineering": "blocked"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-04-16_leads_wrapup.md",
+    "date": "2027-04-16",
+    "name": "# leads wrap-up 16/4\npresent: TB",
+    "kind": "meeting notes",
+    "notes": "# leads wrap-up 16/4\npresent: TB, OL, MT, FH, LF. (Priya on leave)\n\n1. OL - dry run for the 12 went fine yesterday. Tuesday is a go from his side, customers have been told\n2. JW not here, msg in chat: \"isolation fixes moving along\"\n3. MT: beta opens Monday, eval numbers good enough (81%). support knows\n4. FH: Codelark switch-on Monday 19th, licences assigned, everyone excited\n5. LF asks if we can offer wave 2 dates to customers - TB: not before we see how Tuesday goes. no date\n6. restore drill... still nobody. TB \"lets sort it next week\"\n7. someone suggested a second EU region - parked until a customer actually pays for it\n8. usage stats page: Sofia still fine for 23rd\n9. offsite in June: Lisbon vs Gdansk, vote by email\n",
+    "tickets": {}
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "move-first-12-customers-to-cloud",
+      "title": "Move first 12 customers to cloud",
+      "initiative": "cloud_move",
+      "owner": "OL",
+      "date_text": "Tuesday",
+      "status": "open",
+      "quote": "Tuesday is a go from his side, customers have been told"
+     },
+     {
+      "key": "fix-pen-test-findings",
+      "title": "Fix pen-test findings before any move",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": null,
+      "status": "open",
+      "quote": "JW not here, msg in chat: \"isolation fixes moving along\""
+     },
+     {
+      "key": "help-centre-answers-beta",
+      "title": "Help-centre answers beta for assistant",
+      "initiative": "ai_assistant",
+      "owner": "MT",
+      "date_text": "Monday",
+      "status": "open",
+      "quote": "beta opens Monday, eval numbers good enough (81%)."
+     },
+     {
+      "key": "coding-assistant-rollout",
+      "title": "Roll out coding assistant to all engineers",
+      "initiative": "ai_engineering",
+      "owner": "FH",
+      "date_text": "Monday 19th",
+      "status": "open",
+      "quote": "FH: Codelark switch-on Monday 19th, licences assigned, everyone excited"
+     },
+     {
+      "key": "cloud-db-restore-drill",
+      "title": "Cloud database restore drill",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": null,
+      "status": "open",
+      "quote": "restore drill... still nobody. TB \"lets sort it next week\""
+     },
+     {
+      "key": "usage-dashboard-account-admins",
+      "title": "Usage dashboard for account admins",
+      "initiative": "ai_assistant",
+      "owner": "Sofia",
+      "date_text": "23rd",
+      "status": "open",
+      "quote": "usage stats page: Sofia still fine for 23rd"
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "move-first-12-customers-to-cloud",
+      "first": [
+       "pen-test-tenant-storage",
+       "fix-pen-test-findings",
+       "close-public-log-bucket"
+      ],
+      "quote": "NOBODY gets moved until that's done + anything nasty is fixed."
+     },
+     {
+      "waiting": "help-centre-answers-beta",
+      "first": [
+       "eval-question-set"
+      ],
+      "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")"
+     },
+     {
+      "waiting": "help-centre-answers-beta",
+      "first": [
+       "eval-question-set"
+      ],
+      "quote": "QM-111 is blocked by QM-110"
+     },
+     {
+      "waiting": "coding-assistant-rollout",
+      "first": [
+       "data-handling-training"
+      ],
+      "quote": "but: data handling training has to happen before anyone gets a seat."
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "move-first-12-customers-to-cloud": {
+     "key": "move-first-12-customers-to-cloud",
+     "title": "Move first 12 customers to cloud",
+     "initiative": "cloud_move",
+     "owner": "Oskar Lindqvist",
+     "due": "2027-04-20",
+     "moved_from": "2027-04-27",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-102",
+     "conditions": [
+      {
+       "first": [
+        "pen-test-tenant-storage",
+        "fix-pen-test-findings",
+        "close-public-log-bucket"
+       ],
+       "quote": "NOBODY gets moved until that's done + anything nasty is fixed.",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Oskar: first 12 customers go to cloud on Tue 27/4."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-102 Cutover: first 12 tenants to hosted platform | assignee: Oskar Lindqvist | due: 2027-04-27 | status: To do"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "Oskar: big one - Halvorsen contract renewal means wave 1 moves UP to Tue 20th, not 27."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-14",
+       "quote": "QM-102 Cutover: first 12 tenants to hosted platform | assignee: Oskar Lindqvist | due: 2027-04-20 | status: In progress | comment by Oskar Lindqvist: Dry run scheduled, runbook in review"
+      },
+      {
+       "meeting": "# leads wrap-up 16/4\npresent: TB",
+       "date": "2027-04-16",
+       "quote": "Tuesday is a go from his side, customers have been told"
+      }
+     ]
+    },
+    "pen-test-tenant-storage": {
+     "key": "pen-test-tenant-storage",
+     "title": "Pen test on new tenant storage",
+     "initiative": "cloud_move",
+     "owner": "Priya Raman",
+     "due": "2027-04-09",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "QM-101",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Priya: pen test on the new tenant storage runs this wk, report by Fri 9th."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-101 External penetration test - tenant storage layer | assignee: Priya Raman | due: 2027-04-09 | status: In progress | comment by Priya Raman: Testers have access since Tuesday, early notes look busy"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "PT report landed this morning (PR: done, on time)."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-14",
+       "quote": "QM-101 External penetration test - tenant storage layer | assignee: Priya Raman | due: 2027-04-09 | status: Done | comment by Priya Raman: Final report attached, closing"
+      }
+     ]
+    },
+    "fix-pen-test-findings": {
+     "key": "fix-pen-test-findings",
+     "title": "Fix pen-test findings before any move",
+     "initiative": "cloud_move",
+     "owner": "Jonas Weil",
+     "due": "2027-04-23",
+     "moved_from": "2027-04-16",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-140",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "NOBODY gets moved until that's done + anything nasty is fixed."
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "so now 2 things: test = finished. fixing the findings = Jonas, says Fri 16th."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-14",
+       "quote": "QM-140 Remediate storage isolation findings (3) | assignee: Jonas Weil | due: 2027-04-23 | status: In progress | comment by Jonas Weil: Cross-tenant listing needs a schema change, pushing the date"
+      },
+      {
+       "meeting": "# leads wrap-up 16/4\npresent: TB",
+       "date": "2027-04-16",
+       "quote": "JW not here, msg in chat: \"isolation fixes moving along\""
+      }
+     ]
+    },
+    "help-centre-answers-beta": {
+     "key": "help-centre-answers-beta",
+     "title": "Help-centre answers beta for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Mei Tanaka",
+     "due": "2027-04-19",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-111",
+     "conditions": [
+      {
+       "first": [
+        "eval-question-set"
+       ],
+       "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      },
+      {
+       "first": [
+        "eval-question-set"
+       ],
+       "quote": "QM-111 is blocked by QM-110",
+       "meeting": "Jira",
+       "date": "2027-04-08"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Mei - help-centre answers beta for assistant, target 19th."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-111 Release help-article answering to beta customers | assignee: Mei Tanaka | due: 2027-04-19 | status: To do"
+      },
+      {
+       "meeting": "# leads wrap-up 16/4\npresent: TB",
+       "date": "2027-04-16",
+       "quote": "beta opens Monday, eval numbers good enough (81%)."
+      }
+     ]
+    },
+    "eval-question-set": {
+     "key": "eval-question-set",
+     "title": "Eval question set for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Daniel Okoye",
+     "due": "2027-04-09",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "QM-110",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "needs the eval question set first (Daniel on it, \"by friday probably\")"
+      },
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "Daniel says the test questions for the assistant (approx 200) will be ready Fri."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-110 Build offline evaluation set for answer quality | assignee: Daniel Okoye | due: 2027-04-09 | status: In progress | comment by Daniel Okoye: 160 of 200 questions labelled"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "eval set - DO got it in last night."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-14",
+       "quote": "QM-110 Build offline evaluation set for answer quality | assignee: Daniel Okoye | due: 2027-04-09 | status: Done"
+      }
+     ]
+    },
+    "coding-assistant-rollout": {
+     "key": "coding-assistant-rollout",
+     "title": "Roll out coding assistant to all engineers",
+     "initiative": "ai_engineering",
+     "owner": "Farah Haddad",
+     "due": "2027-04-19",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-120",
+     "conditions": [
+      {
+       "first": [
+        "data-handling-training"
+       ],
+       "quote": "but: data handling training has to happen before anyone gets a seat.",
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Farah: going w/ Codelark for the coding assistant. buying seats this week, rollout to all eng Mon 19th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-120 Enable Codelark for all developers | assignee: Farah Haddad | due: 2027-04-19 | status: To do"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "FH: Codelark seats are bought. rollout still 19th. training still the 15th per Ben"
+      },
+      {
+       "meeting": "# leads wrap-up 16/4\npresent: TB",
+       "date": "2027-04-16",
+       "quote": "FH: Codelark switch-on Monday 19th, licences assigned, everyone excited"
+      }
+     ]
+    },
+    "data-handling-training": {
+     "key": "data-handling-training",
+     "title": "Data handling training before engineer seats",
+     "initiative": "ai_engineering",
+     "owner": "Ben Adeyemi",
+     "due": "2027-04-29",
+     "moved_from": "2027-04-15",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-121",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "but: data handling training has to happen before anyone gets a seat. Ben to run it, thu 15th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-121 Mandatory session: what code and data may go into AI tools | assignee: Ben Adeyemi | due: 2027-04-15 | status: To do | comment by Ben Adeyemi: Slides half done, room booked"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "FH: Codelark seats are bought. rollout still 19th. training still the 15th per Ben"
+      },
+      {
+       "meeting": "Email from Ben Adeyemi",
+       "date": "2027-04-12",
+       "quote": "New slot: Thursday 29 April, 10:00, same room."
+      }
+     ]
+    },
+    "cloud-db-restore-drill": {
+     "key": "cloud-db-restore-drill",
+     "title": "Cloud database restore drill",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": "2027-04-30",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "restore drill - we havent done one on the cloud db since forever. needs doing before end of April. who?? (silence)"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "restore drill: still no name"
+      },
+      {
+       "meeting": "# leads wrap-up 16/4\npresent: TB",
+       "date": "2027-04-16",
+       "quote": "restore drill... still nobody. TB \"lets sort it next week\""
+      }
+     ]
+    },
+    "scope-assistant-refunds": {
+     "key": "scope-assistant-refunds",
+     "title": "Scope refunds for assistant beta",
+     "initiative": "ai_assistant",
+     "owner": "Mei Tanaka",
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "dropped",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Tom wants assistant to be able to issue refunds in the beta -> Mei ok will scope"
+      },
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "We are NOT doing it in the beta."
+      }
+     ]
+    },
+    "wave-1-heads-up-mail": {
+     "key": "wave-1-heads-up-mail",
+     "title": "Heads-up mail to wave 1 customers",
+     "initiative": "cloud_move",
+     "owner": "Lucia Ferrante",
+     "due": "2027-04-12",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "QM-150",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Monday leads - 5 Apr\nTom",
+       "date": "2027-04-05",
+       "quote": "Lucia to send wave 1 customers the heads-up mail by the 12th"
+      },
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "heads-up mail must say 20th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-14",
+       "quote": "QM-150 Wave 1 customer notification | assignee: Lucia Ferrante | due: 2027-04-12 | status: Done | comment by Lucia Ferrante: Sent Monday, two replies so far, both fine"
+      }
+     ]
+    },
+    "usage-dashboard-account-admins": {
+     "key": "usage-dashboard-account-admins",
+     "title": "Usage dashboard for account admins",
+     "initiative": "ai_assistant",
+     "owner": "Sofia Marek",
+     "due": "2027-04-23",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-130",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Email from Mei Tanaka",
+       "date": "2027-04-07",
+       "quote": "Sofia's usage dashboard for account admins won't make this Friday, she's saying 23rd now."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-08",
+       "quote": "QM-130 Admin-facing assistant usage stats page | assignee: Sofia Marek | due: 2027-04-23 | status: In progress | comment by Sofia Marek: Moved from 9 April, chart library fight"
+      },
+      {
+       "meeting": "# leads wrap-up 16/4\npresent: TB",
+       "date": "2027-04-16",
+       "quote": "usage stats page: Sofia still fine for 23rd"
+      }
+     ]
+    },
+    "close-public-log-bucket": {
+     "key": "close-public-log-bucket",
+     "title": "Close publicly open log bucket",
+     "initiative": "cloud_move",
+     "owner": "Jonas Weil",
+     "due": "2027-04-16",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "QM-141",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "JW also found a log bucket that's open to the public (!!). separate from PT. close it by the 16th, his"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-14",
+       "quote": "QM-141 Restrict public access on logging bucket | assignee: Jonas Weil | due: 2027-04-16 | status: Done | comment by Jonas Weil: Locked down and verified"
+      }
+     ]
+    },
+    "shared-prompt-library": {
+     "key": "shared-prompt-library",
+     "title": "Shared prompt library",
+     "initiative": "ai_engineering",
+     "owner": "Kasper Holm",
+     "due": "2027-04-22",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "QM-131",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "## Fri 9.4 checkin - cloud + AI\n(my notes",
+       "date": "2027-04-09",
+       "quote": "Kasper's shared prompt library slips, was meant for the 12th, now \"22nd-ish\" -> ok 22nd. no one blocked"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-04-14",
+       "quote": "QM-131 Shared prompt snippets repo for engineers | assignee: Kasper Holm | due: 2027-04-22 | status: In progress"
+      }
+     ]
+    }
+   },
+   "pushed": [
+    {
+     "kind": "wrong_order",
+     "waits": "move-first-12-customers-to-cloud",
+     "first": "fix-pen-test-findings",
+     "gap_days": 3,
+     "decide_by": "2027-04-16",
+     "rule_quote": {
+      "key": "fix-pen-test-findings",
+      "quote": "NOBODY gets moved until that's done + anything nasty is fixed.",
+      "meeting": "# Monday leads - 5 Apr\nTom",
+      "date": "2027-04-05"
+     },
+     "change_quote": {
+      "meeting": "# leads wrap-up 16/4\npresent: TB",
+      "date": "2027-04-16",
+      "quote": "JW not here, msg in chat: \"isolation fixes moving along\""
+     }
+    },
+    {
+     "kind": "wrong_order",
+     "waits": "coding-assistant-rollout",
+     "first": "data-handling-training",
+     "gap_days": 10,
+     "decide_by": "2027-04-16",
+     "rule_quote": {
+      "key": "data-handling-training",
+      "quote": "but: data handling training has to happen before anyone gets a seat.",
+      "meeting": "# Monday leads - 5 Apr\nTom",
+      "date": "2027-04-05"
+     },
+     "change_quote": {
+      "meeting": "Email from Ben Adeyemi",
+      "date": "2027-04-12",
+      "quote": "New slot: Thursday 29 April, 10:00, same room."
+     }
+    }
+   ],
+   "watch": [
+    {
+     "key": "cloud-db-restore-drill",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "blocked",
+    "ai_assistant": "on track",
+    "ai_engineering": "blocked"
+   }
+  }
+ ]
+}

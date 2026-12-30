@@ -1,7 +1,7 @@
 {
  "model": "haiku",
  "run": 1,
- "when": "2026-12-30T15:42",
+ "when": "2026-12-30T18:35",
  "score": {
   "push_missed": [],
   "push_false": [],
@@ -11,7 +11,10 @@
   "missed": [],
   "extra": [],
   "split": [],
-  "wrong_fields": [],
+  "wrong_fields": [
+   "dev_training: owner is None, should be Sofia Lind",
+   "dev_training: due is None, should be 2027-02-23"
+  ],
   "links_ok": true,
   "links": [
    [
@@ -76,16 +79,16 @@
    "raw_answer": {
     "items": [
      {
-      "key": "first-customer-batch-move",
+      "key": "cloud-customer-batch",
       "title": "First customer batch moves to cloud",
       "initiative": "cloud_move",
       "owner": "Priya",
       "date_text": "Fri 26 Feb",
       "status": "open",
-      "quote": "Priya: first customer batch moves Fri 26 Feb."
+      "quote": "Priya: first customer batch moves Fri 26 Feb. 12 accounts, not 20 (decided, she wont do 20)"
      },
      {
-      "key": "pen-test-cloud-env",
+      "key": "cloud-pen-test",
       "title": "Pen test on new cloud environment",
       "initiative": "cloud_move",
       "owner": "Tom",
@@ -95,7 +98,7 @@
      },
      {
       "key": "assistant-customer-beta",
-      "title": "Customer assistant beta release",
+      "title": "Assistant beta for customers",
       "initiative": "ai_assistant",
       "owner": "Lena",
       "date_text": "Mon 1 March",
@@ -103,8 +106,8 @@
       "quote": "Lena: assistant beta for customers = Mon 1 March"
      },
      {
-      "key": "eval-question-set",
-      "title": "Evaluation question set for assistant",
+      "key": "assistant-eval-question-set",
+      "title": "Eval question set for assistant",
       "initiative": "ai_assistant",
       "owner": "Nikhil",
       "date_text": "wed 24 Feb",
@@ -112,7 +115,7 @@
       "quote": "Nikhil builds the eval question set, sign off wed 24 Feb"
      },
      {
-      "key": "ai-usage-policy-devs",
+      "key": "ai-dev-usage-policy",
       "title": "AI usage policy for developers",
       "initiative": "ai_engineering",
       "owner": "Marco",
@@ -125,25 +128,30 @@
    "raw_links": {
     "conditions": [
      {
-      "waiting": "first-customer-batch-move",
+      "waiting": "cloud-customer-batch",
       "first": [
-       "pen-test-cloud-env"
+       "cloud-pen-test"
       ],
       "quote": "DK very clear: no customer data moves until pen test is closed"
      },
      {
       "waiting": "assistant-customer-beta",
       "first": [
-       "eval-question-set"
+       "assistant-eval-question-set"
       ],
       "quote": "beta doesnt go out before eval set signed off. (everyone +1)"
      }
     ]
    },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
+   },
    "problems": [],
    "board": {
-    "first-customer-batch-move": {
-     "key": "first-customer-batch-move",
+    "cloud-customer-batch": {
+     "key": "cloud-customer-batch",
      "title": "First customer batch moves to cloud",
      "initiative": "cloud_move",
      "owner": "Priya Raman",
@@ -155,7 +163,7 @@
      "conditions": [
       {
        "first": [
-        "pen-test-cloud-env"
+        "cloud-pen-test"
        ],
        "quote": "DK very clear: no customer data moves until pen test is closed",
        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
@@ -166,12 +174,12 @@
       {
        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
        "date": "2027-02-08",
-       "quote": "Priya: first customer batch moves Fri 26 Feb."
+       "quote": "Priya: first customer batch moves Fri 26 Feb. 12 accounts, not 20 (decided, she wont do 20)"
       }
      ]
     },
-    "pen-test-cloud-env": {
-     "key": "pen-test-cloud-env",
+    "cloud-pen-test": {
+     "key": "cloud-pen-test",
      "title": "Pen test on new cloud environment",
      "initiative": "cloud_move",
      "owner": "Tom Okafor",
@@ -191,7 +199,7 @@
     },
     "assistant-customer-beta": {
      "key": "assistant-customer-beta",
-     "title": "Customer assistant beta release",
+     "title": "Assistant beta for customers",
      "initiative": "ai_assistant",
      "owner": "Lena Hoffmann",
      "due": "2027-03-01",
@@ -202,7 +210,7 @@
      "conditions": [
       {
        "first": [
-        "eval-question-set"
+        "assistant-eval-question-set"
        ],
        "quote": "beta doesnt go out before eval set signed off. (everyone +1)",
        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
@@ -217,9 +225,9 @@
       }
      ]
     },
-    "eval-question-set": {
-     "key": "eval-question-set",
-     "title": "Evaluation question set for assistant",
+    "assistant-eval-question-set": {
+     "key": "assistant-eval-question-set",
+     "title": "Eval question set for assistant",
      "initiative": "ai_assistant",
      "owner": "Nikhil Rao",
      "due": "2027-02-24",
@@ -236,8 +244,8 @@
       }
      ]
     },
-    "ai-usage-policy-devs": {
-     "key": "ai-usage-policy-devs",
+    "ai-dev-usage-policy": {
+     "key": "ai-dev-usage-policy",
      "title": "AI usage policy for developers",
      "initiative": "ai_engineering",
      "owner": "Marco Silva",
@@ -256,6 +264,31 @@
      ]
     }
    },
+   "loose": [],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "coffee machine on 3rd floor dead again. facilities know",
+     "look": false
+    },
+    {
+     "line": "idea (Marco) fine-tune our own small model?? not now, maybe summer",
+     "look": false
+    },
+    {
+     "line": "dark mode for the assistant widget - Lena says ppl keep asking. parking lot",
+     "look": false
+    },
+    {
+     "line": "next sync tbd, Dana travelling",
+     "look": false
+    }
+   ],
+   "decisions": [],
    "pushed": [],
    "watch": [],
    "initiatives": {
@@ -276,17 +309,17 @@
    "raw_answer": {
     "items": [
      {
-      "key": "coding-assistant-licences",
+      "key": "coding-assistant-seats",
       "title": "Coding assistant seats for all developers",
       "initiative": "ai_engineering",
       "owner": "MS",
       "date_text": "mon 15th",
       "status": "open",
-      "quote": "MS to get coding assistant seats to all devs by mon 15th. budget ok'd"
+      "quote": "MS to get coding assistant seats to all devs by mon 15th."
      },
      {
-      "key": "engineer-ai-training",
-      "title": "Recorded training video for engineers",
+      "key": "ai-dev-training",
+      "title": "AI tools training for engineers (recorded video)",
       "initiative": "ai_engineering",
       "owner": "Sofia",
       "date_text": null,
@@ -294,7 +327,7 @@
       "quote": "decided: recorded video only, no live sessions (saves SL time)"
      },
      {
-      "key": "ai-usage-policy-devs",
+      "key": "ai-dev-usage-policy",
       "title": "AI usage policy for developers",
       "initiative": "ai_engineering",
       "owner": null,
@@ -304,7 +337,7 @@
      },
      {
       "key": "dev-pulse-survey",
-      "title": "Developer pulse survey",
+      "title": "Dev pulse survey",
       "initiative": "ai_engineering",
       "owner": "SL",
       "date_text": "fri 12th",
@@ -325,34 +358,39 @@
    "raw_links": {
     "conditions": [
      {
-      "waiting": "first-customer-batch-move",
+      "waiting": "cloud-customer-batch",
       "first": [
-       "pen-test-cloud-env"
+       "cloud-pen-test"
       ],
       "quote": "DK very clear: no customer data moves until pen test is closed"
      },
      {
       "waiting": "assistant-customer-beta",
       "first": [
-       "eval-question-set"
+       "assistant-eval-question-set"
       ],
       "quote": "beta doesnt go out before eval set signed off. (everyone +1)"
      },
      {
-      "waiting": "engineer-ai-training",
+      "waiting": "ai-dev-training",
       "first": [
-       "ai-usage-policy-devs"
+       "ai-dev-usage-policy"
       ],
       "quote": "policy has to be signed before anyone gets trained (legal insists)"
      }
     ]
    },
+   "raw_facts": {
+    "finishes": [],
+    "promises": [],
+    "expects": []
+   },
    "problems": [
-    "'Recorded training video for engineers': owner 'Sofia' is not in the same line of the source."
+    "'AI tools training for engineers (recorded video)': owner 'Sofia' is not in the same line of the source."
    ],
    "board": {
-    "first-customer-batch-move": {
-     "key": "first-customer-batch-move",
+    "cloud-customer-batch": {
+     "key": "cloud-customer-batch",
      "title": "First customer batch moves to cloud",
      "initiative": "cloud_move",
      "owner": "Priya Raman",
@@ -364,7 +402,7 @@
      "conditions": [
       {
        "first": [
-        "pen-test-cloud-env"
+        "cloud-pen-test"
        ],
        "quote": "DK very clear: no customer data moves until pen test is closed",
        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
@@ -375,12 +413,12 @@
       {
        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
        "date": "2027-02-08",
-       "quote": "Priya: first customer batch moves Fri 26 Feb."
+       "quote": "Priya: first customer batch moves Fri 26 Feb. 12 accounts, not 20 (decided, she wont do 20)"
       }
      ]
     },
-    "pen-test-cloud-env": {
-     "key": "pen-test-cloud-env",
+    "cloud-pen-test": {
+     "key": "cloud-pen-test",
      "title": "Pen test on new cloud environment",
      "initiative": "cloud_move",
      "owner": "Tom Okafor",
@@ -400,7 +438,7 @@
     },
     "assistant-customer-beta": {
      "key": "assistant-customer-beta",
-     "title": "Customer assistant beta release",
+     "title": "Assistant beta for customers",
      "initiative": "ai_assistant",
      "owner": "Lena Hoffmann",
      "due": "2027-03-01",
@@ -411,7 +449,7 @@
      "conditions": [
       {
        "first": [
-        "eval-question-set"
+        "assistant-eval-question-set"
        ],
        "quote": "beta doesnt go out before eval set signed off. (everyone +1)",
        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
@@ -426,9 +464,9 @@
       }
      ]
     },
-    "eval-question-set": {
-     "key": "eval-question-set",
-     "title": "Evaluation question set for assistant",
+    "assistant-eval-question-set": {
+     "key": "assistant-eval-question-set",
+     "title": "Eval question set for assistant",
      "initiative": "ai_assistant",
      "owner": "Nikhil Rao",
      "due": "2027-02-24",
@@ -445,8 +483,8 @@
       }
      ]
     },
-    "ai-usage-policy-devs": {
-     "key": "ai-usage-policy-devs",
+    "ai-dev-usage-policy": {
+     "key": "ai-dev-usage-policy",
      "title": "AI usage policy for developers",
      "initiative": "ai_engineering",
      "owner": "Marco Silva",
@@ -469,8 +507,8 @@
       }
      ]
     },
-    "coding-assistant-licences": {
-     "key": "coding-assistant-licences",
+    "coding-assistant-seats": {
+     "key": "coding-assistant-seats",
      "title": "Coding assistant seats for all developers",
      "initiative": "ai_engineering",
      "owner": "Marco Silva",
@@ -484,13 +522,13 @@
       {
        "meeting": "AI tools for eng — Wed 10 Feb\nMarco Silva / Sofia Lind / Grace Ito / 2 ppl from platform (late)\n\n1) licences\n  - MS to get coding assistant seats to all devs by mon 15th. budget ok'd\n2) trainig\n  - Sofia: 1st hands-on session Tue 23 Feb",
        "date": "2027-02-10",
-       "quote": "MS to get coding assistant seats to all devs by mon 15th. budget ok'd"
+       "quote": "MS to get coding assistant seats to all devs by mon 15th."
       }
      ]
     },
-    "engineer-ai-training": {
-     "key": "engineer-ai-training",
-     "title": "Recorded training video for engineers",
+    "ai-dev-training": {
+     "key": "ai-dev-training",
+     "title": "AI tools training for engineers (recorded video)",
      "initiative": "ai_engineering",
      "owner": null,
      "due": null,
@@ -501,7 +539,7 @@
      "conditions": [
       {
        "first": [
-        "ai-usage-policy-devs"
+        "ai-dev-usage-policy"
        ],
        "quote": "policy has to be signed before anyone gets trained (legal insists)",
        "meeting": "AI tools for eng — Wed 10 Feb\nMarco Silva / Sofia Lind / Grace Ito / 2 ppl from platform (late)\n\n1) licences\n  - MS to get coding assistant seats to all devs by mon 15th. budget ok'd\n2) trainig\n  - Sofia: 1st hands-on session Tue 23 Feb",
@@ -518,7 +556,7 @@
     },
     "dev-pulse-survey": {
      "key": "dev-pulse-survey",
-     "title": "Developer pulse survey",
+     "title": "Dev pulse survey",
      "initiative": "ai_engineering",
      "owner": "Sofia Lind",
      "due": "2027-02-12",
@@ -555,14 +593,43 @@
      ]
     }
    },
+   "loose": [],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {}
+   },
+   "unused": [
+    {
+     "line": "AI tools for eng — Wed 10 Feb",
+     "look": false
+    },
+    {
+     "line": "Marco Silva / Sofia Lind / Grace Ito / 2 ppl from platform (late)",
+     "look": false
+    },
+    {
+     "line": "Sofia: 1st hands-on session Tue 23 Feb, 2 more after",
+     "look": true
+    },
+    {
+     "line": "hackathon in april?? someone should think abt it. not decided",
+     "look": false
+    },
+    {
+     "line": "GI wants to try another CI provider. Marco: lets not open that now",
+     "look": false
+    }
+   ],
+   "decisions": [],
    "pushed": [],
    "watch": [
     {
-     "key": "engineer-ai-training",
+     "key": "ai-dev-training",
      "why": "Has to wait for 'AI usage policy for developers', but a date is missing or unclear, so the order cannot be checked."
     },
     {
-     "key": "engineer-ai-training",
+     "key": "ai-dev-training",
      "why": "No owner yet."
     }
    ],
@@ -584,17 +651,17 @@
    "raw_answer": {
     "items": [
      {
-      "key": "pen-test-cloud-env",
+      "key": "cloud-pen-test",
       "title": "Pen test on new cloud environment",
       "initiative": "cloud_move",
       "owner": null,
       "date_text": "Fri 5 March",
       "status": "open",
-      "quote": "TO: pen test vendor cant start before 22nd. report realistically Fri 5 March now. nothing we can do, booked out"
+      "quote": "report realistically Fri 5 March now."
      },
      {
       "key": "secrets-rotation-prod-cloud",
-      "title": "Rotate secrets on prod cloud accounts",
+      "title": "Secrets rotation on prod cloud accounts",
       "initiative": "cloud_move",
       "owner": "Tom",
       "date_text": "this morning",
@@ -602,7 +669,7 @@
       "quote": "secrets rotation on the prod cloud accts = DONE this morning (Tom) 🎉 finally"
      },
      {
-      "key": "batch1-heads-up-mail",
+      "key": "batch-1-heads-up-mail",
       "title": "Heads-up mail to batch 1 customers",
       "initiative": "cloud_move",
       "owner": "Jonas",
@@ -617,49 +684,74 @@
       "owner": "Ravi",
       "date_text": "wed 17th",
       "status": "open",
-      "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th. needed before beta"
+      "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th."
      },
      {
       "key": "assistant-customer-beta",
-      "title": "Customer assistant beta release",
+      "title": "Assistant beta for customers",
       "initiative": "ai_assistant",
       "owner": null,
       "date_text": null,
       "status": "open",
-      "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th. needed before beta"
+      "quote": "needed before beta"
      }
     ]
    },
    "raw_links": {
     "conditions": [
      {
-      "waiting": "first-customer-batch-move",
+      "waiting": "cloud-customer-batch",
       "first": [
-       "pen-test-cloud-env"
+       "cloud-pen-test"
       ],
       "quote": "DK very clear: no customer data moves until pen test is closed"
      },
      {
       "waiting": "assistant-customer-beta",
       "first": [
-       "eval-question-set",
-       "pii-scrubbing-chat-logs"
+       "assistant-eval-question-set"
       ],
       "quote": "beta doesnt go out before eval set signed off. (everyone +1)"
      },
      {
-      "waiting": "engineer-ai-training",
+      "waiting": "ai-dev-training",
       "first": [
-       "ai-usage-policy-devs"
+       "ai-dev-usage-policy"
       ],
       "quote": "policy has to be signed before anyone gets trained (legal insists)"
+     },
+     {
+      "waiting": "assistant-customer-beta",
+      "first": [
+       "pii-scrubbing-chat-logs"
+      ],
+      "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th. needed before beta"
+     }
+    ]
+   },
+   "raw_facts": {
+    "finishes": [
+     {
+      "step": "cloud-pen-test",
+      "possible": false,
+      "date_text": null,
+      "cost_text": null,
+      "answer_by_text": null,
+      "quote": "TO: pen test vendor cant start before 22nd. report realistically Fri 5 March now. nothing we can do, booked out"
+     }
+    ],
+    "promises": [],
+    "expects": [
+     {
+      "task": "cloud-customer-batch",
+      "quote": "Jonas to write the heads-up mail to the batch 1 customers, by end of next week (he's not here, PR will tell him)"
      }
     ]
    },
    "problems": [],
    "board": {
-    "first-customer-batch-move": {
-     "key": "first-customer-batch-move",
+    "cloud-customer-batch": {
+     "key": "cloud-customer-batch",
      "title": "First customer batch moves to cloud",
      "initiative": "cloud_move",
      "owner": "Priya Raman",
@@ -671,7 +763,7 @@
      "conditions": [
       {
        "first": [
-        "pen-test-cloud-env"
+        "cloud-pen-test"
        ],
        "quote": "DK very clear: no customer data moves until pen test is closed",
        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
@@ -682,12 +774,12 @@
       {
        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
        "date": "2027-02-08",
-       "quote": "Priya: first customer batch moves Fri 26 Feb."
+       "quote": "Priya: first customer batch moves Fri 26 Feb. 12 accounts, not 20 (decided, she wont do 20)"
       }
      ]
     },
-    "pen-test-cloud-env": {
-     "key": "pen-test-cloud-env",
+    "cloud-pen-test": {
+     "key": "cloud-pen-test",
      "title": "Pen test on new cloud environment",
      "initiative": "cloud_move",
      "owner": "Tom Okafor",
@@ -706,13 +798,13 @@
       {
        "meeting": "cloud + sec",
        "date": "2027-02-12",
-       "quote": "TO: pen test vendor cant start before 22nd. report realistically Fri 5 March now. nothing we can do, booked out"
+       "quote": "report realistically Fri 5 March now."
       }
      ]
     },
     "assistant-customer-beta": {
      "key": "assistant-customer-beta",
-     "title": "Customer assistant beta release",
+     "title": "Assistant beta for customers",
      "initiative": "ai_assistant",
      "owner": "Lena Hoffmann",
      "due": "2027-03-01",
@@ -723,12 +815,19 @@
      "conditions": [
       {
        "first": [
-        "eval-question-set",
-        "pii-scrubbing-chat-logs"
+        "assistant-eval-question-set"
        ],
        "quote": "beta doesnt go out before eval set signed off. (everyone +1)",
        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
        "date": "2027-02-08"
+      },
+      {
+       "first": [
+        "pii-scrubbing-chat-logs"
+       ],
+       "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th. needed before beta",
+       "meeting": "cloud + sec",
+       "date": "2027-02-12"
       }
      ],
      "proof": [
@@ -740,13 +839,13 @@
       {
        "meeting": "cloud + sec",
        "date": "2027-02-12",
-       "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th. needed before beta"
+       "quote": "needed before beta"
       }
      ]
     },
-    "eval-question-set": {
-     "key": "eval-question-set",
-     "title": "Evaluation question set for assistant",
+    "assistant-eval-question-set": {
+     "key": "assistant-eval-question-set",
+     "title": "Eval question set for assistant",
      "initiative": "ai_assistant",
      "owner": "Nikhil Rao",
      "due": "2027-02-24",
@@ -763,8 +862,8 @@
       }
      ]
     },
-    "ai-usage-policy-devs": {
-     "key": "ai-usage-policy-devs",
+    "ai-dev-usage-policy": {
+     "key": "ai-dev-usage-policy",
      "title": "AI usage policy for developers",
      "initiative": "ai_engineering",
      "owner": "Marco Silva",
@@ -787,8 +886,8 @@
       }
      ]
     },
-    "coding-assistant-licences": {
-     "key": "coding-assistant-licences",
+    "coding-assistant-seats": {
+     "key": "coding-assistant-seats",
      "title": "Coding assistant seats for all developers",
      "initiative": "ai_engineering",
      "owner": "Marco Silva",
@@ -802,13 +901,13 @@
       {
        "meeting": "AI tools for eng — Wed 10 Feb\nMarco Silva / Sofia Lind / Grace Ito / 2 ppl from platform (late)\n\n1) licences\n  - MS to get coding assistant seats to all devs by mon 15th. budget ok'd\n2) trainig\n  - Sofia: 1st hands-on session Tue 23 Feb",
        "date": "2027-02-10",
-       "quote": "MS to get coding assistant seats to all devs by mon 15th. budget ok'd"
+       "quote": "MS to get coding assistant seats to all devs by mon 15th."
       }
      ]
     },
-    "engineer-ai-training": {
-     "key": "engineer-ai-training",
-     "title": "Recorded training video for engineers",
+    "ai-dev-training": {
+     "key": "ai-dev-training",
+     "title": "AI tools training for engineers (recorded video)",
      "initiative": "ai_engineering",
      "owner": null,
      "due": null,
@@ -819,7 +918,7 @@
      "conditions": [
       {
        "first": [
-        "ai-usage-policy-devs"
+        "ai-dev-usage-policy"
        ],
        "quote": "policy has to be signed before anyone gets trained (legal insists)",
        "meeting": "AI tools for eng — Wed 10 Feb\nMarco Silva / Sofia Lind / Grace Ito / 2 ppl from platform (late)\n\n1) licences\n  - MS to get coding assistant seats to all devs by mon 15th. budget ok'd\n2) trainig\n  - Sofia: 1st hands-on session Tue 23 Feb",
@@ -836,7 +935,7 @@
     },
     "dev-pulse-survey": {
      "key": "dev-pulse-survey",
-     "title": "Developer pulse survey",
+     "title": "Dev pulse survey",
      "initiative": "ai_engineering",
      "owner": "Sofia Lind",
      "due": "2027-02-12",
@@ -874,7 +973,7 @@
     },
     "secrets-rotation-prod-cloud": {
      "key": "secrets-rotation-prod-cloud",
-     "title": "Rotate secrets on prod cloud accounts",
+     "title": "Secrets rotation on prod cloud accounts",
      "initiative": "cloud_move",
      "owner": "Tom Okafor",
      "due": null,
@@ -891,8 +990,8 @@
       }
      ]
     },
-    "batch1-heads-up-mail": {
-     "key": "batch1-heads-up-mail",
+    "batch-1-heads-up-mail": {
+     "key": "batch-1-heads-up-mail",
      "title": "Heads-up mail to batch 1 customers",
      "initiative": "cloud_move",
      "owner": "Jonas Weber",
@@ -925,20 +1024,152 @@
       {
        "meeting": "cloud + sec",
        "date": "2027-02-12",
-       "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th. needed before beta"
+       "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th."
       }
      ]
     }
    },
+   "loose": [],
+   "facts": {
+    "finish": {
+     "cloud-pen-test": {
+      "quote": "TO: pen test vendor cant start before 22nd. report realistically Fri 5 March now. nothing we can do, booked out",
+      "meeting": "cloud + sec",
+      "date": "2027-02-12",
+      "until": null,
+      "cost": null,
+      "answer_by": null
+     }
+    },
+    "promise": {},
+    "expect": {
+     "cloud-customer-batch": {
+      "quote": "Jonas to write the heads-up mail to the batch 1 customers, by end of next week (he's not here, PR will tell him)",
+      "meeting": "cloud + sec",
+      "date": "2027-02-12"
+     }
+    }
+   },
+   "unused": [
+    {
+     "line": "cloud + sec, fri 12 feb (notes: PR)",
+     "look": true
+    },
+    {
+     "line": "Tom, Priya, Ravi Menon (half), Grace",
+     "look": false
+    },
+    {
+     "line": "absent: Jonas Weber (sick kid)",
+     "look": false
+    },
+    {
+     "line": "Priya asked for a deploy freeze next wk... then dropped it after Grace pointed out the hotfix. NO freeze",
+     "look": false
+    },
+    {
+     "line": "rollback playbook for the migration - we really need one written. who?? nobody volunteered, revisit",
+     "look": false
+    },
+    {
+     "line": "second region in APAC - sales keeps asking. park it",
+     "look": false
+    },
+    {
+     "line": "side: who took the good HDMI cable",
+     "look": false
+    }
+   ],
+   "decisions": [
+    {
+     "item": "cloud-customer-batch",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "cloud-customer-batch",
+       "first": "cloud-pen-test",
+       "gap_days": 7,
+       "decide_by": "2027-02-24",
+       "rule_quote": {
+        "key": "cloud-pen-test",
+        "quote": "DK very clear: no customer data moves until pen test is closed",
+        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
+        "date": "2027-02-08"
+       },
+       "change_quote": {
+        "meeting": "cloud + sec",
+        "date": "2027-02-12",
+        "quote": "report realistically Fri 5 March now."
+       }
+      }
+     ],
+     "decide_by": "2027-02-24",
+     "questions": [
+      {
+       "to": "Priya Raman",
+       "about": "cloud-customer-batch",
+       "text": "Did we promise anybody a date for \"First customer batch moves to cloud\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Wait, go ahead on Monday 8 March",
+       "new": "2027-03-08",
+       "people": "New date, 10 days later. They already planned with 26 February.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "Everything that waits for this task moves too."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Friday 26 February, without the missing step",
+       "new": "2027-02-26",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"DK very clear: no customer data moves until pen test is closed\"",
+       "rule_tone": "bad",
+       "catch": "\"Pen test on new cloud environment\" is not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": false,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [
+      {
+       "quote": "TO: pen test vendor cant start before 22nd. report realistically Fri 5 March now. nothing we can do, booked out",
+       "meeting": "cloud + sec",
+       "date": "2027-02-12",
+       "until": null,
+       "cost": null,
+       "answer_by": null
+      },
+      {
+       "quote": "Jonas to write the heads-up mail to the batch 1 customers, by end of next week (he's not here, PR will tell him)",
+       "meeting": "cloud + sec",
+       "date": "2027-02-12"
+      }
+     ],
+     "no_decision": "The task stays planned for 26 February, although the step before it is not finished."
+    }
+   ],
    "pushed": [
     {
      "kind": "wrong_order",
-     "waits": "first-customer-batch-move",
-     "first": "pen-test-cloud-env",
+     "waits": "cloud-customer-batch",
+     "first": "cloud-pen-test",
      "gap_days": 7,
      "decide_by": "2027-02-24",
      "rule_quote": {
-      "key": "pen-test-cloud-env",
+      "key": "cloud-pen-test",
       "quote": "DK very clear: no customer data moves until pen test is closed",
       "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
       "date": "2027-02-08"
@@ -946,17 +1177,17 @@
      "change_quote": {
       "meeting": "cloud + sec",
       "date": "2027-02-12",
-      "quote": "TO: pen test vendor cant start before 22nd. report realistically Fri 5 March now. nothing we can do, booked out"
+      "quote": "report realistically Fri 5 March now."
      }
     }
    ],
    "watch": [
     {
-     "key": "engineer-ai-training",
+     "key": "ai-dev-training",
      "why": "Has to wait for 'AI usage policy for developers', but a date is missing or unclear, so the order cannot be checked."
     },
     {
-     "key": "engineer-ai-training",
+     "key": "ai-dev-training",
      "why": "No owner yet."
     }
    ],
@@ -979,7 +1210,7 @@
     "items": [
      {
       "key": "assistant-customer-beta",
-      "title": "Customer assistant beta release",
+      "title": "Assistant beta for customers",
       "initiative": "ai_assistant",
       "owner": null,
       "date_text": "Monday the 22nd",
@@ -991,18 +1222,18 @@
       "title": "PII scrubbing on assistant chat logs",
       "initiative": "ai_assistant",
       "owner": null,
-      "date_text": "yesterday",
+      "date_text": null,
       "status": "done",
-      "quote": "fyi log redaction is live since yesterday, tested on staging + prod"
+      "quote": "R: fyi log redaction is live since yesterday, tested on staging + prod"
      },
      {
-      "key": "eval-question-set",
-      "title": "Evaluation question set for assistant",
+      "key": "assistant-eval-question-set",
+      "title": "Eval question set for assistant",
       "initiative": "ai_assistant",
       "owner": "Nikhil",
       "date_text": null,
       "status": "open",
-      "quote": "Nikhil still writing them i think, he's at the other workshop today"
+      "quote": "G: Nikhil still writing them i think, he's at the other workshop today"
      },
      {
       "key": "assistant-token-spend-dashboard",
@@ -1011,58 +1242,98 @@
       "owner": null,
       "date_text": "5 March",
       "status": "open",
-      "quote": "token cost view slipping, pushed to 5 March."
+      "quote": "G: token cost view slipping, pushed to 5 March."
      },
      {
-      "key": "ai-usage-policy-devs",
+      "key": "ai-dev-usage-policy",
       "title": "AI usage policy for developers",
       "initiative": "ai_engineering",
       "owner": null,
       "date_text": "wed 17th",
       "status": "open",
-      "quote": "also AI usage policy - Marco says pushed to wed 17th, legal had comments"
+      "quote": "L: also AI usage policy - Marco says pushed to wed 17th, legal had comments"
      },
      {
       "key": "dev-pulse-survey",
-      "title": "Developer pulse survey",
+      "title": "Dev pulse survey",
       "initiative": "ai_engineering",
       "owner": null,
       "date_text": "26th",
       "status": "open",
-      "quote": "dev pulse questionnaire also didnt go out, Sofia moved it to 26th, no rush"
+      "quote": "G: dev pulse questionnaire also didnt go out, Sofia moved it to 26th, no rush"
      }
     ]
    },
    "raw_links": {
     "conditions": [
      {
-      "waiting": "first-customer-batch-move",
+      "waiting": "cloud-customer-batch",
       "first": [
-       "pen-test-cloud-env"
+       "cloud-pen-test"
       ],
       "quote": "DK very clear: no customer data moves until pen test is closed"
      },
      {
       "waiting": "assistant-customer-beta",
       "first": [
-       "eval-question-set",
-       "pii-scrubbing-chat-logs"
+       "assistant-eval-question-set"
       ],
       "quote": "beta doesnt go out before eval set signed off. (everyone +1)"
      },
      {
-      "waiting": "engineer-ai-training",
+      "waiting": "assistant-customer-beta",
       "first": [
-       "ai-usage-policy-devs"
+       "pii-scrubbing-chat-logs"
+      ],
+      "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th. needed before beta"
+     },
+     {
+      "waiting": "ai-dev-training",
+      "first": [
+       "ai-dev-usage-policy"
       ],
       "quote": "policy has to be signed before anyone gets trained (legal insists)"
      }
     ]
    },
-   "problems": [],
+   "raw_facts": {
+    "finishes": [
+     {
+      "step": "cloud-pen-test",
+      "possible": true,
+      "date_text": "Fri 5 March",
+      "cost_text": null,
+      "answer_by_text": null,
+      "quote": "TO: pen test vendor cant start before 22nd. report realistically Fri 5 March now. nothing we can do, booked out"
+     }
+    ],
+    "promises": [
+     {
+      "task": "assistant-customer-beta",
+      "exists": true,
+      "date_text": null,
+      "who_text": "sales",
+      "cost_text": null,
+      "quote": "DK: sales already promised two big accts they get it early"
+     }
+    ],
+    "expects": [
+     {
+      "task": "assistant-customer-beta",
+      "quote": "DK: sales already promised two big accts they get it early"
+     },
+     {
+      "task": "cloud-customer-batch",
+      "quote": "Jonas to write the heads-up mail to the batch 1 customers, by end of next week (he's not here, PR will tell him)"
+     }
+    ]
+   },
+   "problems": [
+    "The promised date is not clear: \"DK: sales already promised two big accts they get it early\""
+   ],
    "board": {
-    "first-customer-batch-move": {
-     "key": "first-customer-batch-move",
+    "cloud-customer-batch": {
+     "key": "cloud-customer-batch",
      "title": "First customer batch moves to cloud",
      "initiative": "cloud_move",
      "owner": "Priya Raman",
@@ -1074,7 +1345,7 @@
      "conditions": [
       {
        "first": [
-        "pen-test-cloud-env"
+        "cloud-pen-test"
        ],
        "quote": "DK very clear: no customer data moves until pen test is closed",
        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
@@ -1085,12 +1356,12 @@
       {
        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
        "date": "2027-02-08",
-       "quote": "Priya: first customer batch moves Fri 26 Feb."
+       "quote": "Priya: first customer batch moves Fri 26 Feb. 12 accounts, not 20 (decided, she wont do 20)"
       }
      ]
     },
-    "pen-test-cloud-env": {
-     "key": "pen-test-cloud-env",
+    "cloud-pen-test": {
+     "key": "cloud-pen-test",
      "title": "Pen test on new cloud environment",
      "initiative": "cloud_move",
      "owner": "Tom Okafor",
@@ -1109,13 +1380,13 @@
       {
        "meeting": "cloud + sec",
        "date": "2027-02-12",
-       "quote": "TO: pen test vendor cant start before 22nd. report realistically Fri 5 March now. nothing we can do, booked out"
+       "quote": "report realistically Fri 5 March now."
       }
      ]
     },
     "assistant-customer-beta": {
      "key": "assistant-customer-beta",
-     "title": "Customer assistant beta release",
+     "title": "Assistant beta for customers",
      "initiative": "ai_assistant",
      "owner": "Lena Hoffmann",
      "due": "2027-02-22",
@@ -1126,12 +1397,19 @@
      "conditions": [
       {
        "first": [
-        "eval-question-set",
-        "pii-scrubbing-chat-logs"
+        "assistant-eval-question-set"
        ],
        "quote": "beta doesnt go out before eval set signed off. (everyone +1)",
        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
        "date": "2027-02-08"
+      },
+      {
+       "first": [
+        "pii-scrubbing-chat-logs"
+       ],
+       "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th. needed before beta",
+       "meeting": "cloud + sec",
+       "date": "2027-02-12"
       }
      ],
      "proof": [
@@ -1143,7 +1421,7 @@
       {
        "meeting": "cloud + sec",
        "date": "2027-02-12",
-       "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th. needed before beta"
+       "quote": "needed before beta"
       },
       {
        "meeting": "Assistant product mtg 16.02.\nLena H",
@@ -1152,9 +1430,9 @@
       }
      ]
     },
-    "eval-question-set": {
-     "key": "eval-question-set",
-     "title": "Evaluation question set for assistant",
+    "assistant-eval-question-set": {
+     "key": "assistant-eval-question-set",
+     "title": "Eval question set for assistant",
      "initiative": "ai_assistant",
      "owner": "Nikhil Rao",
      "due": "2027-02-24",
@@ -1172,12 +1450,12 @@
       {
        "meeting": "Assistant product mtg 16.02.\nLena H",
        "date": "2027-02-16",
-       "quote": "Nikhil still writing them i think, he's at the other workshop today"
+       "quote": "G: Nikhil still writing them i think, he's at the other workshop today"
       }
      ]
     },
-    "ai-usage-policy-devs": {
-     "key": "ai-usage-policy-devs",
+    "ai-dev-usage-policy": {
+     "key": "ai-dev-usage-policy",
      "title": "AI usage policy for developers",
      "initiative": "ai_engineering",
      "owner": "Marco Silva",
@@ -1201,12 +1479,12 @@
       {
        "meeting": "Assistant product mtg 16.02.\nLena H",
        "date": "2027-02-16",
-       "quote": "also AI usage policy - Marco says pushed to wed 17th, legal had comments"
+       "quote": "L: also AI usage policy - Marco says pushed to wed 17th, legal had comments"
       }
      ]
     },
-    "coding-assistant-licences": {
-     "key": "coding-assistant-licences",
+    "coding-assistant-seats": {
+     "key": "coding-assistant-seats",
      "title": "Coding assistant seats for all developers",
      "initiative": "ai_engineering",
      "owner": "Marco Silva",
@@ -1220,13 +1498,13 @@
       {
        "meeting": "AI tools for eng — Wed 10 Feb\nMarco Silva / Sofia Lind / Grace Ito / 2 ppl from platform (late)\n\n1) licences\n  - MS to get coding assistant seats to all devs by mon 15th. budget ok'd\n2) trainig\n  - Sofia: 1st hands-on session Tue 23 Feb",
        "date": "2027-02-10",
-       "quote": "MS to get coding assistant seats to all devs by mon 15th. budget ok'd"
+       "quote": "MS to get coding assistant seats to all devs by mon 15th."
       }
      ]
     },
-    "engineer-ai-training": {
-     "key": "engineer-ai-training",
-     "title": "Recorded training video for engineers",
+    "ai-dev-training": {
+     "key": "ai-dev-training",
+     "title": "AI tools training for engineers (recorded video)",
      "initiative": "ai_engineering",
      "owner": null,
      "due": null,
@@ -1237,7 +1515,7 @@
      "conditions": [
       {
        "first": [
-        "ai-usage-policy-devs"
+        "ai-dev-usage-policy"
        ],
        "quote": "policy has to be signed before anyone gets trained (legal insists)",
        "meeting": "AI tools for eng — Wed 10 Feb\nMarco Silva / Sofia Lind / Grace Ito / 2 ppl from platform (late)\n\n1) licences\n  - MS to get coding assistant seats to all devs by mon 15th. budget ok'd\n2) trainig\n  - Sofia: 1st hands-on session Tue 23 Feb",
@@ -1254,7 +1532,7 @@
     },
     "dev-pulse-survey": {
      "key": "dev-pulse-survey",
-     "title": "Developer pulse survey",
+     "title": "Dev pulse survey",
      "initiative": "ai_engineering",
      "owner": "Sofia Lind",
      "due": "2027-02-26",
@@ -1272,7 +1550,7 @@
       {
        "meeting": "Assistant product mtg 16.02.\nLena H",
        "date": "2027-02-16",
-       "quote": "dev pulse questionnaire also didnt go out, Sofia moved it to 26th, no rush"
+       "quote": "G: dev pulse questionnaire also didnt go out, Sofia moved it to 26th, no rush"
       }
      ]
     },
@@ -1296,13 +1574,13 @@
       {
        "meeting": "Assistant product mtg 16.02.\nLena H",
        "date": "2027-02-16",
-       "quote": "token cost view slipping, pushed to 5 March."
+       "quote": "G: token cost view slipping, pushed to 5 March."
       }
      ]
     },
     "secrets-rotation-prod-cloud": {
      "key": "secrets-rotation-prod-cloud",
-     "title": "Rotate secrets on prod cloud accounts",
+     "title": "Secrets rotation on prod cloud accounts",
      "initiative": "cloud_move",
      "owner": "Tom Okafor",
      "due": null,
@@ -1319,8 +1597,8 @@
       }
      ]
     },
-    "batch1-heads-up-mail": {
-     "key": "batch1-heads-up-mail",
+    "batch-1-heads-up-mail": {
+     "key": "batch-1-heads-up-mail",
      "title": "Heads-up mail to batch 1 customers",
      "initiative": "cloud_move",
      "owner": "Jonas Weber",
@@ -1353,25 +1631,222 @@
       {
        "meeting": "cloud + sec",
        "date": "2027-02-12",
-       "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th. needed before beta"
+       "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th."
       },
       {
        "meeting": "Assistant product mtg 16.02.\nLena H",
        "date": "2027-02-16",
-       "quote": "fyi log redaction is live since yesterday, tested on staging + prod"
+       "quote": "R: fyi log redaction is live since yesterday, tested on staging + prod"
       }
      ]
     }
    },
+   "loose": [],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {
+     "assistant-customer-beta": {
+      "quote": "DK: sales already promised two big accts they get it early",
+      "meeting": "Assistant product mtg 16.02.\nLena H",
+      "date": "2027-02-16"
+     },
+     "cloud-customer-batch": {
+      "quote": "Jonas to write the heads-up mail to the batch 1 customers, by end of next week (he's not here, PR will tell him)",
+      "meeting": "cloud + sec",
+      "date": "2027-02-12"
+     }
+    }
+   },
+   "unused": [
+    {
+     "line": "Assistant product mtg 16.02.",
+     "look": false
+    },
+    {
+     "line": "Lena H, Dana (first 15 min), Ravi, Grace, Mei",
+     "look": false
+    },
+    {
+     "line": "L: ...ok. 22nd it is. I'll redo the invite list",
+     "look": false
+    },
+    {
+     "line": "L: nice. what about the test questions",
+     "look": false
+    },
+    {
+     "line": "Mei: voice input in the widget? customers on the call mentioned it",
+     "look": false
+    },
+    {
+     "line": "L: cute. backlog, not this year prob",
+     "look": false
+    }
+   ],
+   "decisions": [
+    {
+     "item": "cloud-customer-batch",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "cloud-customer-batch",
+       "first": "cloud-pen-test",
+       "gap_days": 7,
+       "decide_by": "2027-02-24",
+       "rule_quote": {
+        "key": "cloud-pen-test",
+        "quote": "DK very clear: no customer data moves until pen test is closed",
+        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
+        "date": "2027-02-08"
+       },
+       "change_quote": {
+        "meeting": "cloud + sec",
+        "date": "2027-02-12",
+        "quote": "report realistically Fri 5 March now."
+       }
+      }
+     ],
+     "decide_by": "2027-02-24",
+     "questions": [
+      {
+       "to": "Tom Okafor",
+       "about": "cloud-pen-test",
+       "text": "Can \"Pen test on new cloud environment\" be finished before 5 March? What is the earliest date, what does it cost, and by when do you need a yes?"
+      },
+      {
+       "to": "Priya Raman",
+       "about": "cloud-customer-batch",
+       "text": "Did we promise anybody a date for \"First customer batch moves to cloud\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Wait, go ahead on Monday 8 March",
+       "new": "2027-03-08",
+       "people": "New date, 10 days later. They already planned with 26 February.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "Everything that waits for this task moves too."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Friday 26 February, without the missing step",
+       "new": "2027-02-26",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"DK very clear: no customer data moves until pen test is closed\"",
+       "rule_tone": "bad",
+       "catch": "\"Pen test on new cloud environment\" is not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": false,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [
+      {
+       "quote": "Jonas to write the heads-up mail to the batch 1 customers, by end of next week (he's not here, PR will tell him)",
+       "meeting": "cloud + sec",
+       "date": "2027-02-12"
+      }
+     ],
+     "no_decision": "The task stays planned for 26 February, although the step before it is not finished."
+    },
+    {
+     "item": "assistant-customer-beta",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "assistant-customer-beta",
+       "first": "assistant-eval-question-set",
+       "gap_days": 2,
+       "decide_by": "2027-02-18",
+       "rule_quote": {
+        "key": "assistant-eval-question-set",
+        "quote": "beta doesnt go out before eval set signed off. (everyone +1)",
+        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
+        "date": "2027-02-08"
+       },
+       "change_quote": {
+        "meeting": "Assistant product mtg 16.02.\nLena H",
+        "date": "2027-02-16",
+        "quote": "G: Nikhil still writing them i think, he's at the other workshop today"
+       }
+      }
+     ],
+     "decide_by": "2027-02-18",
+     "questions": [
+      {
+       "to": "Nikhil Rao",
+       "about": "assistant-eval-question-set",
+       "text": "Can \"Eval question set for assistant\" be finished before 24 February? What is the earliest date, what does it cost, and by when do you need a yes?"
+      },
+      {
+       "to": "Lena Hoffmann",
+       "about": "assistant-customer-beta",
+       "text": "Did we promise anybody a date for \"Assistant beta for customers\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Wait, go ahead on Thursday 25 February",
+       "new": "2027-02-25",
+       "people": "New date, 3 days later. They already planned with 22 February.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "Everything that waits for this task moves too."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Monday 22 February, without the missing step",
+       "new": "2027-02-22",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"beta doesnt go out before eval set signed off. (everyone +1)\"",
+       "rule_tone": "bad",
+       "catch": "\"Eval question set for assistant\" is not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": false,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [
+      {
+       "quote": "DK: sales already promised two big accts they get it early",
+       "meeting": "Assistant product mtg 16.02.\nLena H",
+       "date": "2027-02-16"
+      }
+     ],
+     "no_decision": "The task stays planned for 22 February, although the step before it is not finished."
+    }
+   ],
    "pushed": [
     {
      "kind": "wrong_order",
-     "waits": "first-customer-batch-move",
-     "first": "pen-test-cloud-env",
+     "waits": "cloud-customer-batch",
+     "first": "cloud-pen-test",
      "gap_days": 7,
      "decide_by": "2027-02-24",
      "rule_quote": {
-      "key": "pen-test-cloud-env",
+      "key": "cloud-pen-test",
       "quote": "DK very clear: no customer data moves until pen test is closed",
       "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
       "date": "2027-02-08"
@@ -1379,17 +1854,17 @@
      "change_quote": {
       "meeting": "cloud + sec",
       "date": "2027-02-12",
-      "quote": "TO: pen test vendor cant start before 22nd. report realistically Fri 5 March now. nothing we can do, booked out"
+      "quote": "report realistically Fri 5 March now."
      }
     },
     {
      "kind": "wrong_order",
      "waits": "assistant-customer-beta",
-     "first": "eval-question-set",
+     "first": "assistant-eval-question-set",
      "gap_days": 2,
      "decide_by": "2027-02-18",
      "rule_quote": {
-      "key": "eval-question-set",
+      "key": "assistant-eval-question-set",
       "quote": "beta doesnt go out before eval set signed off. (everyone +1)",
       "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
       "date": "2027-02-08"
@@ -1397,21 +1872,21 @@
      "change_quote": {
       "meeting": "Assistant product mtg 16.02.\nLena H",
       "date": "2027-02-16",
-      "quote": "Nikhil still writing them i think, he's at the other workshop today"
+      "quote": "G: Nikhil still writing them i think, he's at the other workshop today"
      }
     }
    ],
    "watch": [
     {
-     "key": "coding-assistant-licences",
+     "key": "coding-assistant-seats",
      "why": "Late."
     },
     {
-     "key": "engineer-ai-training",
+     "key": "ai-dev-training",
      "why": "Has to wait for 'AI usage policy for developers', but a date is missing or unclear, so the order cannot be checked."
     },
     {
-     "key": "engineer-ai-training",
+     "key": "ai-dev-training",
      "why": "No owner yet."
     }
    ],
@@ -1433,80 +1908,80 @@
    "raw_answer": {
     "items": [
      {
-      "key": "ai-usage-policy-devs",
+      "key": "ai-dev-usage-policy",
       "title": "AI usage policy for developers",
       "initiative": "ai_engineering",
       "owner": "MS",
       "date_text": "wed",
       "status": "done",
-      "quote": "MS: usage policy signed by legal wed. done. pls read it"
+      "quote": "usage policy signed by legal wed."
      },
      {
-      "key": "coding-assistant-licences",
+      "key": "coding-assistant-seats",
       "title": "Coding assistant seats for all developers",
       "initiative": "ai_engineering",
       "owner": "MS",
       "date_text": "mon",
       "status": "done",
-      "quote": "MS: all devs have their assistant seats now (done mon)"
+      "quote": "all devs have their assistant seats now (done mon)"
      },
      {
-      "key": "engineer-ai-training",
-      "title": "Live training for engineers",
+      "key": "ai-dev-training",
+      "title": "AI tools training for engineers (live)",
       "initiative": "ai_engineering",
       "owner": "SL",
       "date_text": "23rd",
       "status": "open",
-      "quote": "SL: training on the 23rd stays. we WILL do it live after all, the video-only idea is scrapped"
+      "quote": "we WILL do it live after all, the video-only idea is scrapped."
      },
      {
-      "key": "batch1-heads-up-mail",
+      "key": "batch-1-heads-up-mail",
       "title": "Heads-up mail to batch 1 customers",
       "initiative": "cloud_move",
       "owner": "JW",
       "date_text": "yesterday",
       "status": "done",
-      "quote": "JW: customer heads-up mail sent yesterday, 2 replies already, both fine"
+      "quote": "customer heads-up mail sent yesterday, 2 replies already, both fine"
      },
      {
-      "key": "first-customer-batch-move",
+      "key": "cloud-customer-batch",
       "title": "First customer batch moves to cloud",
       "initiative": "cloud_move",
       "owner": "PR",
       "date_text": "26th",
       "status": "open",
-      "quote": "PR: batch 1 migration still on for the 26th, support rota sorted"
+      "quote": "batch 1 migration still on for the 26th, support rota sorted."
      },
      {
-      "key": "pen-test-cloud-env",
+      "key": "cloud-pen-test",
       "title": "Pen test on new cloud environment",
       "initiative": "cloud_move",
       "owner": "TO",
       "date_text": "5/3",
       "status": "open",
-      "quote": "TO: vendor kickoff confirmed for monday, final report 5/3 as said"
+      "quote": "vendor kickoff confirmed for monday, final report 5/3 as said"
      },
      {
       "key": "assistant-customer-beta",
-      "title": "Customer assistant beta release",
+      "title": "Assistant beta for customers",
       "initiative": "ai_assistant",
       "owner": "LH",
       "date_text": "monday morning",
       "status": "open",
-      "quote": "LH: beta invites queued for monday morning 🚀"
+      "quote": "beta invites queued for monday morning 🚀"
      },
      {
-      "key": "rollback-doc-cloud-migration",
-      "title": "Rollback document for cloud migration",
+      "key": "rollback-doc",
+      "title": "Rollback doc for cloud migration",
       "initiative": "cloud_move",
       "owner": null,
       "date_text": null,
       "status": "open",
-      "quote": "rollback doc: still no name on it. DK: \"somebody pls\""
+      "quote": "rollback doc: still no name on it."
      },
      {
       "key": "dev-pulse-survey",
-      "title": "Developer pulse survey",
+      "title": "Dev pulse survey",
       "initiative": "ai_engineering",
       "owner": "SL",
       "date_text": "next fri",
@@ -1518,33 +1993,74 @@
    "raw_links": {
     "conditions": [
      {
-      "waiting": "first-customer-batch-move",
+      "waiting": "cloud-customer-batch",
       "first": [
-       "pen-test-cloud-env"
+       "cloud-pen-test"
       ],
       "quote": "DK very clear: no customer data moves until pen test is closed"
      },
      {
       "waiting": "assistant-customer-beta",
       "first": [
-       "eval-question-set",
-       "pii-scrubbing-chat-logs"
+       "assistant-eval-question-set"
       ],
       "quote": "beta doesnt go out before eval set signed off. (everyone +1)"
      },
      {
-      "waiting": "engineer-ai-training",
+      "waiting": "assistant-customer-beta",
       "first": [
-       "ai-usage-policy-devs"
+       "pii-scrubbing-chat-logs"
+      ],
+      "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th. needed before beta"
+     },
+     {
+      "waiting": "ai-dev-training",
+      "first": [
+       "ai-dev-usage-policy"
       ],
       "quote": "policy has to be signed before anyone gets trained (legal insists)"
      }
     ]
    },
-   "problems": [],
+   "raw_facts": {
+    "finishes": [
+     {
+      "step": "cloud-pen-test",
+      "possible": true,
+      "date_text": "5/3",
+      "cost_text": null,
+      "answer_by_text": null,
+      "quote": "TO: vendor kickoff confirmed for monday, final report 5/3 as said"
+     }
+    ],
+    "promises": [
+     {
+      "task": "assistant-customer-beta",
+      "exists": true,
+      "date_text": "Monday the 22nd",
+      "who_text": "two big accts",
+      "cost_text": null,
+      "quote": "DK: sales already promised two big accts they get it early"
+     }
+    ],
+    "expects": [
+     {
+      "task": "cloud-customer-batch",
+      "quote": "JW: customer heads-up mail sent yesterday, 2 replies already, both fine"
+     },
+     {
+      "task": "assistant-customer-beta",
+      "quote": "LH: beta invites queued for monday morning 🚀"
+     }
+    ]
+   },
+   "problems": [
+    "'AI tools training for engineers (live)' left out: its quote is not in the source (\"we WILL do it live after all, the video-only idea is scrapped.\").",
+    "The promised date is not clear: \"DK: sales already promised two big accts they get it early\""
+   ],
    "board": {
-    "first-customer-batch-move": {
-     "key": "first-customer-batch-move",
+    "cloud-customer-batch": {
+     "key": "cloud-customer-batch",
      "title": "First customer batch moves to cloud",
      "initiative": "cloud_move",
      "owner": "Priya Raman",
@@ -1556,7 +2072,7 @@
      "conditions": [
       {
        "first": [
-        "pen-test-cloud-env"
+        "cloud-pen-test"
        ],
        "quote": "DK very clear: no customer data moves until pen test is closed",
        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
@@ -1567,7 +2083,7 @@
       {
        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
        "date": "2027-02-08",
-       "quote": "Priya: first customer batch moves Fri 26 Feb."
+       "quote": "Priya: first customer batch moves Fri 26 Feb. 12 accounts, not 20 (decided, she wont do 20)"
       },
       {
        "meeting": "wrap up fri 19/2\nDK",
@@ -1576,8 +2092,8 @@
       }
      ]
     },
-    "pen-test-cloud-env": {
-     "key": "pen-test-cloud-env",
+    "cloud-pen-test": {
+     "key": "cloud-pen-test",
      "title": "Pen test on new cloud environment",
      "initiative": "cloud_move",
      "owner": "Tom Okafor",
@@ -1596,18 +2112,18 @@
       {
        "meeting": "cloud + sec",
        "date": "2027-02-12",
-       "quote": "TO: pen test vendor cant start before 22nd. report realistically Fri 5 March now. nothing we can do, booked out"
+       "quote": "report realistically Fri 5 March now."
       },
       {
        "meeting": "wrap up fri 19/2\nDK",
        "date": "2027-02-19",
-       "quote": "TO: vendor kickoff confirmed for monday, final report 5/3 as said"
+       "quote": "vendor kickoff confirmed for monday, final report 5/3 as said"
       }
      ]
     },
     "assistant-customer-beta": {
      "key": "assistant-customer-beta",
-     "title": "Customer assistant beta release",
+     "title": "Assistant beta for customers",
      "initiative": "ai_assistant",
      "owner": "Lena Hoffmann",
      "due": "2027-02-22",
@@ -1618,12 +2134,19 @@
      "conditions": [
       {
        "first": [
-        "eval-question-set",
-        "pii-scrubbing-chat-logs"
+        "assistant-eval-question-set"
        ],
        "quote": "beta doesnt go out before eval set signed off. (everyone +1)",
        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
        "date": "2027-02-08"
+      },
+      {
+       "first": [
+        "pii-scrubbing-chat-logs"
+       ],
+       "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th. needed before beta",
+       "meeting": "cloud + sec",
+       "date": "2027-02-12"
       }
      ],
      "proof": [
@@ -1635,7 +2158,7 @@
       {
        "meeting": "cloud + sec",
        "date": "2027-02-12",
-       "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th. needed before beta"
+       "quote": "needed before beta"
       },
       {
        "meeting": "Assistant product mtg 16.02.\nLena H",
@@ -1645,13 +2168,13 @@
       {
        "meeting": "wrap up fri 19/2\nDK",
        "date": "2027-02-19",
-       "quote": "LH: beta invites queued for monday morning 🚀"
+       "quote": "beta invites queued for monday morning 🚀"
       }
      ]
     },
-    "eval-question-set": {
-     "key": "eval-question-set",
-     "title": "Evaluation question set for assistant",
+    "assistant-eval-question-set": {
+     "key": "assistant-eval-question-set",
+     "title": "Eval question set for assistant",
      "initiative": "ai_assistant",
      "owner": "Nikhil Rao",
      "due": "2027-02-24",
@@ -1669,12 +2192,12 @@
       {
        "meeting": "Assistant product mtg 16.02.\nLena H",
        "date": "2027-02-16",
-       "quote": "Nikhil still writing them i think, he's at the other workshop today"
+       "quote": "G: Nikhil still writing them i think, he's at the other workshop today"
       }
      ]
     },
-    "ai-usage-policy-devs": {
-     "key": "ai-usage-policy-devs",
+    "ai-dev-usage-policy": {
+     "key": "ai-dev-usage-policy",
      "title": "AI usage policy for developers",
      "initiative": "ai_engineering",
      "owner": "Marco Silva",
@@ -1698,17 +2221,17 @@
       {
        "meeting": "Assistant product mtg 16.02.\nLena H",
        "date": "2027-02-16",
-       "quote": "also AI usage policy - Marco says pushed to wed 17th, legal had comments"
+       "quote": "L: also AI usage policy - Marco says pushed to wed 17th, legal had comments"
       },
       {
        "meeting": "wrap up fri 19/2\nDK",
        "date": "2027-02-19",
-       "quote": "MS: usage policy signed by legal wed. done. pls read it"
+       "quote": "usage policy signed by legal wed."
       }
      ]
     },
-    "coding-assistant-licences": {
-     "key": "coding-assistant-licences",
+    "coding-assistant-seats": {
+     "key": "coding-assistant-seats",
      "title": "Coding assistant seats for all developers",
      "initiative": "ai_engineering",
      "owner": "Marco Silva",
@@ -1722,21 +2245,21 @@
       {
        "meeting": "AI tools for eng — Wed 10 Feb\nMarco Silva / Sofia Lind / Grace Ito / 2 ppl from platform (late)\n\n1) licences\n  - MS to get coding assistant seats to all devs by mon 15th. budget ok'd\n2) trainig\n  - Sofia: 1st hands-on session Tue 23 Feb",
        "date": "2027-02-10",
-       "quote": "MS to get coding assistant seats to all devs by mon 15th. budget ok'd"
+       "quote": "MS to get coding assistant seats to all devs by mon 15th."
       },
       {
        "meeting": "wrap up fri 19/2\nDK",
        "date": "2027-02-19",
-       "quote": "MS: all devs have their assistant seats now (done mon)"
+       "quote": "all devs have their assistant seats now (done mon)"
       }
      ]
     },
-    "engineer-ai-training": {
-     "key": "engineer-ai-training",
-     "title": "Recorded training video for engineers",
+    "ai-dev-training": {
+     "key": "ai-dev-training",
+     "title": "AI tools training for engineers (recorded video)",
      "initiative": "ai_engineering",
-     "owner": "Sofia Lind",
-     "due": "2027-02-23",
+     "owner": null,
+     "due": null,
      "moved_from": null,
      "date_unclear": false,
      "status": "open",
@@ -1744,7 +2267,7 @@
      "conditions": [
       {
        "first": [
-        "ai-usage-policy-devs"
+        "ai-dev-usage-policy"
        ],
        "quote": "policy has to be signed before anyone gets trained (legal insists)",
        "meeting": "AI tools for eng — Wed 10 Feb\nMarco Silva / Sofia Lind / Grace Ito / 2 ppl from platform (late)\n\n1) licences\n  - MS to get coding assistant seats to all devs by mon 15th. budget ok'd\n2) trainig\n  - Sofia: 1st hands-on session Tue 23 Feb",
@@ -1756,17 +2279,12 @@
        "meeting": "AI tools for eng — Wed 10 Feb\nMarco Silva / Sofia Lind / Grace Ito / 2 ppl from platform (late)\n\n1) licences\n  - MS to get coding assistant seats to all devs by mon 15th. budget ok'd\n2) trainig\n  - Sofia: 1st hands-on session Tue 23 Feb",
        "date": "2027-02-10",
        "quote": "decided: recorded video only, no live sessions (saves SL time)"
-      },
-      {
-       "meeting": "wrap up fri 19/2\nDK",
-       "date": "2027-02-19",
-       "quote": "SL: training on the 23rd stays. we WILL do it live after all, the video-only idea is scrapped"
       }
      ]
     },
     "dev-pulse-survey": {
      "key": "dev-pulse-survey",
-     "title": "Developer pulse survey",
+     "title": "Dev pulse survey",
      "initiative": "ai_engineering",
      "owner": "Sofia Lind",
      "due": "2027-02-26",
@@ -1784,7 +2302,7 @@
       {
        "meeting": "Assistant product mtg 16.02.\nLena H",
        "date": "2027-02-16",
-       "quote": "dev pulse questionnaire also didnt go out, Sofia moved it to 26th, no rush"
+       "quote": "G: dev pulse questionnaire also didnt go out, Sofia moved it to 26th, no rush"
       },
       {
        "meeting": "wrap up fri 19/2\nDK",
@@ -1813,13 +2331,13 @@
       {
        "meeting": "Assistant product mtg 16.02.\nLena H",
        "date": "2027-02-16",
-       "quote": "token cost view slipping, pushed to 5 March."
+       "quote": "G: token cost view slipping, pushed to 5 March."
       }
      ]
     },
     "secrets-rotation-prod-cloud": {
      "key": "secrets-rotation-prod-cloud",
-     "title": "Rotate secrets on prod cloud accounts",
+     "title": "Secrets rotation on prod cloud accounts",
      "initiative": "cloud_move",
      "owner": "Tom Okafor",
      "due": null,
@@ -1836,8 +2354,8 @@
       }
      ]
     },
-    "batch1-heads-up-mail": {
-     "key": "batch1-heads-up-mail",
+    "batch-1-heads-up-mail": {
+     "key": "batch-1-heads-up-mail",
      "title": "Heads-up mail to batch 1 customers",
      "initiative": "cloud_move",
      "owner": "Jonas Weber",
@@ -1856,7 +2374,7 @@
       {
        "meeting": "wrap up fri 19/2\nDK",
        "date": "2027-02-19",
-       "quote": "JW: customer heads-up mail sent yesterday, 2 replies already, both fine"
+       "quote": "customer heads-up mail sent yesterday, 2 replies already, both fine"
       }
      ]
     },
@@ -1875,18 +2393,18 @@
       {
        "meeting": "cloud + sec",
        "date": "2027-02-12",
-       "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th. needed before beta"
+       "quote": "Ravi: PII scrubbing on assistant chat logs, live by wed 17th."
       },
       {
        "meeting": "Assistant product mtg 16.02.\nLena H",
        "date": "2027-02-16",
-       "quote": "fyi log redaction is live since yesterday, tested on staging + prod"
+       "quote": "R: fyi log redaction is live since yesterday, tested on staging + prod"
       }
      ]
     },
-    "rollback-doc-cloud-migration": {
-     "key": "rollback-doc-cloud-migration",
-     "title": "Rollback document for cloud migration",
+    "rollback-doc": {
+     "key": "rollback-doc",
+     "title": "Rollback doc for cloud migration",
      "initiative": "cloud_move",
      "owner": null,
      "due": null,
@@ -1899,20 +2417,217 @@
       {
        "meeting": "wrap up fri 19/2\nDK",
        "date": "2027-02-19",
-       "quote": "rollback doc: still no name on it. DK: \"somebody pls\""
+       "quote": "rollback doc: still no name on it."
       }
      ]
     }
    },
+   "loose": [],
+   "facts": {
+    "finish": {},
+    "promise": {},
+    "expect": {
+     "cloud-customer-batch": {
+      "quote": "JW: customer heads-up mail sent yesterday, 2 replies already, both fine",
+      "meeting": "wrap up fri 19/2\nDK",
+      "date": "2027-02-19"
+     },
+     "assistant-customer-beta": {
+      "quote": "LH: beta invites queued for monday morning 🚀",
+      "meeting": "wrap up fri 19/2\nDK",
+      "date": "2027-02-19"
+     }
+    }
+   },
+   "unused": [
+    {
+     "line": "wrap up fri 19/2",
+     "look": false
+    },
+    {
+     "line": "DK, PR, TO, LH, MS, SL, JW",
+     "look": false
+    },
+    {
+     "line": "SL: training on the 23rd stays. we WILL do it live after all, the video-only idea is scrapped",
+     "look": true
+    },
+    {
+     "line": "MS idea: AI code review bot on every PR. interesting, not deciding today",
+     "look": false
+    },
+    {
+     "line": "DK out next tue",
+     "look": true
+    },
+    {
+     "line": "cake for Priya's bday at 3",
+     "look": false
+    }
+   ],
+   "decisions": [
+    {
+     "item": "cloud-customer-batch",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "cloud-customer-batch",
+       "first": "cloud-pen-test",
+       "gap_days": 7,
+       "decide_by": "2027-02-24",
+       "rule_quote": {
+        "key": "cloud-pen-test",
+        "quote": "DK very clear: no customer data moves until pen test is closed",
+        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
+        "date": "2027-02-08"
+       },
+       "change_quote": {
+        "meeting": "wrap up fri 19/2\nDK",
+        "date": "2027-02-19",
+        "quote": "vendor kickoff confirmed for monday, final report 5/3 as said"
+       }
+      }
+     ],
+     "decide_by": "2027-02-24",
+     "questions": [
+      {
+       "to": "Tom Okafor",
+       "about": "cloud-pen-test",
+       "text": "Can \"Pen test on new cloud environment\" be finished before 5 March? What is the earliest date, what does it cost, and by when do you need a yes?"
+      },
+      {
+       "to": "Priya Raman",
+       "about": "cloud-customer-batch",
+       "text": "Did we promise anybody a date for \"First customer batch moves to cloud\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Wait, go ahead on Monday 8 March",
+       "new": "2027-03-08",
+       "people": "New date, 10 days later. They already planned with 26 February.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "Everything that waits for this task moves too."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Friday 26 February, without the missing step",
+       "new": "2027-02-26",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"DK very clear: no customer data moves until pen test is closed\"",
+       "rule_tone": "bad",
+       "catch": "\"Pen test on new cloud environment\" is not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": false,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [
+      {
+       "quote": "JW: customer heads-up mail sent yesterday, 2 replies already, both fine",
+       "meeting": "wrap up fri 19/2\nDK",
+       "date": "2027-02-19"
+      }
+     ],
+     "no_decision": "The task stays planned for 26 February, although the step before it is not finished."
+    },
+    {
+     "item": "assistant-customer-beta",
+     "risks": [
+      {
+       "kind": "wrong_order",
+       "waits": "assistant-customer-beta",
+       "first": "assistant-eval-question-set",
+       "gap_days": 2,
+       "decide_by": "2027-02-19",
+       "rule_quote": {
+        "key": "assistant-eval-question-set",
+        "quote": "beta doesnt go out before eval set signed off. (everyone +1)",
+        "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
+        "date": "2027-02-08"
+       },
+       "change_quote": {
+        "meeting": "Assistant product mtg 16.02.\nLena H",
+        "date": "2027-02-16",
+        "quote": "G: Nikhil still writing them i think, he's at the other workshop today"
+       }
+      }
+     ],
+     "decide_by": "2027-02-19",
+     "questions": [
+      {
+       "to": "Nikhil Rao",
+       "about": "assistant-eval-question-set",
+       "text": "Can \"Eval question set for assistant\" be finished before 24 February? What is the earliest date, what does it cost, and by when do you need a yes?"
+      },
+      {
+       "to": "Lena Hoffmann",
+       "about": "assistant-customer-beta",
+       "text": "Did we promise anybody a date for \"Assistant beta for customers\"? What happens if we miss it?"
+      }
+     ],
+     "options": [
+      {
+       "id": "wait",
+       "title": "Wait, go ahead on Thursday 25 February",
+       "new": "2027-02-25",
+       "people": "New date, 3 days later. They already planned with 22 February.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Kept: the missing step comes first.",
+       "rule_tone": "ok",
+       "catch": "Everything that waits for this task moves too."
+      },
+      {
+       "id": "keep",
+       "title": "Keep Monday 22 February, without the missing step",
+       "new": "2027-02-22",
+       "people": "Nothing changes for them.",
+       "agreement": "Not known yet.",
+       "agreement_tone": "soft",
+       "cost": "None known.",
+       "rule": "Broken: \"beta doesnt go out before eval set signed off. (everyone +1)\"",
+       "rule_tone": "bad",
+       "catch": "\"Eval question set for assistant\" is not finished then. You accept this risk yourself."
+      }
+     ],
+     "ready": true,
+     "recommended": null,
+     "reason": "None yet, because important answers are missing.",
+     "gone": [],
+     "answer_by": null,
+     "faster_dates": {},
+     "facts": [
+      {
+       "quote": "LH: beta invites queued for monday morning 🚀",
+       "meeting": "wrap up fri 19/2\nDK",
+       "date": "2027-02-19"
+      }
+     ],
+     "no_decision": "The task stays planned for 22 February, although the step before it is not finished."
+    }
+   ],
    "pushed": [
     {
      "kind": "wrong_order",
-     "waits": "first-customer-batch-move",
-     "first": "pen-test-cloud-env",
+     "waits": "cloud-customer-batch",
+     "first": "cloud-pen-test",
      "gap_days": 7,
      "decide_by": "2027-02-24",
      "rule_quote": {
-      "key": "pen-test-cloud-env",
+      "key": "cloud-pen-test",
       "quote": "DK very clear: no customer data moves until pen test is closed",
       "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
       "date": "2027-02-08"
@@ -1920,17 +2635,17 @@
      "change_quote": {
       "meeting": "wrap up fri 19/2\nDK",
       "date": "2027-02-19",
-      "quote": "TO: vendor kickoff confirmed for monday, final report 5/3 as said"
+      "quote": "vendor kickoff confirmed for monday, final report 5/3 as said"
      }
     },
     {
      "kind": "wrong_order",
      "waits": "assistant-customer-beta",
-     "first": "eval-question-set",
+     "first": "assistant-eval-question-set",
      "gap_days": 2,
      "decide_by": "2027-02-19",
      "rule_quote": {
-      "key": "eval-question-set",
+      "key": "assistant-eval-question-set",
       "quote": "beta doesnt go out before eval set signed off. (everyone +1)",
       "meeting": "# Mon sync 8/2\nthere: Dana Kessler (chair)",
       "date": "2027-02-08"
@@ -1938,20 +2653,24 @@
      "change_quote": {
       "meeting": "Assistant product mtg 16.02.\nLena H",
       "date": "2027-02-16",
-      "quote": "Nikhil still writing them i think, he's at the other workshop today"
+      "quote": "G: Nikhil still writing them i think, he's at the other workshop today"
      }
     }
    ],
    "watch": [
     {
-     "key": "rollback-doc-cloud-migration",
+     "key": "ai-dev-training",
+     "why": "No owner yet."
+    },
+    {
+     "key": "rollback-doc",
      "why": "No owner yet."
     }
    ],
    "initiatives": {
     "cloud_move": "blocked",
     "ai_assistant": "blocked",
-    "ai_engineering": "on track"
+    "ai_engineering": "at risk"
    }
   }
  ]

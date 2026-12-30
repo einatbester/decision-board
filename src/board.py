@@ -35,7 +35,7 @@ DECIDE_BEFORE_BUSINESS_DAYS = 2  # a decision is needed this long before the ear
 
 
 class Condition(BaseModel):
-    waiting: str = Field(description="Key of the item that has to wait.")
+    waiting: str | None = Field(description="Key of the item that has to wait. null if it is not on the board.")
     first: list[str] = Field(description="Keys of ALL items that must be finished before it. Empty if none is on the board.")
     quote: str = Field(description="Exact verbatim sentence that states the condition.")
 
@@ -98,7 +98,10 @@ before something else is finished.
    carefully: "no launch before the test findings are fixed" needs the test AND the fixing of its findings, if both are items.
 3. Check each KNOWN CONDITION again against the whole board. Return it again, with the same quote, if an item on
    the board belongs to it and is not listed yet. This happens when a task was split or created later.
-4. "waiting" is the item that is held back, never an item in "first".
+4. "waiting" is the item that is held back, never an item in "first". If a stated condition holds back something that
+   is not on the board, return it with waiting = null. Never pick an item that only looks similar.
+   Skip conditions about ideas that were parked or rejected.
+   A known condition with "waiting: (no item yet)": if its item is on the board now, return it with that key.
 5. Quotes are exact copies of one line or sentence. Copy placeholders such as [PERSON_1] as they are.
 
 ITEMS ON THE BOARD
@@ -288,10 +291,11 @@ def extract(call_llm, meeting: dict, board: dict, team: list[str]) -> MeetingExt
     return MeetingExtract.model_validate(data)
 
 
-def extract_links(call_llm, meeting: dict, board: dict, team: list[str]) -> LinkExtract:
+def extract_links(call_llm, meeting: dict, board: dict, team: list[str], loose: list[dict] = ()) -> LinkExtract:
     """Step 2, after the items are on the board. Asks again about every known condition."""
     known = "\n".join(f'- waiting: {k} | first: {", ".join(c["first"]) or "(no item yet)"} | quote: {c["quote"]}'
-                      for k, v in board.items() for c in v["conditions"]) or "(none)"
+                      for k, c in [*((k, c) for k, v in board.items() for c in v["conditions"]),
+                                   *(("(no item yet)", c) for c in loose)]) or "(none)"
     split = "\n=====\n"
     masked, names = mask(known + split + meeting["notes"], team)
     known, notes = masked.split(split, 1)
@@ -349,20 +353,34 @@ def merge(board: dict, meeting: dict, answer: MeetingExtract, team: list[str]) -
     return problems
 
 
-def add_conditions(board: dict, meeting: dict, answer: LinkExtract) -> list[str]:
-    """Check each condition and store it on the item that waits. Conditions are only added, never silently lost."""
+def add_conditions(board: dict, meeting: dict, answer: LinkExtract, loose: list[dict] | None = None) -> list[str]:
+    """Check each condition and store it on the item that waits. Conditions are only added, never silently lost.
+
+    loose = conditions whose waiting item is not on the board. They are kept, shown to a person after every source,
+    and move to their item as soon as it appears.
+    """
+    loose = [] if loose is None else loose
     problems, source = [], {"meeting": meeting["name"], "date": meeting["date"]}
     known = {_flat(c["quote"]): (k, c) for k, v in board.items() for c in v["conditions"]}
     for c in answer.conditions:
         first = [k for k in dict.fromkeys(c.first) if k in board and k != c.waiting]
-        old = known.get(_flat(c.quote))
-        if not old:
+        if _flat(c.quote) not in known and _flat(c.quote) not in {_flat(x["quote"]) for x in loose}:
             c.quote = real_quote(c.quote, meeting["notes"]) or c.quote
-            old = known.get(_flat(c.quote))
-        if old:
+        old = known.get(_flat(c.quote))
+        kept = next((x for x in loose if _flat(x["quote"]) == _flat(c.quote)), None)
+        if kept:
+            kept["first"] += [k for k in first if k not in kept["first"]]
+            if c.waiting in board:
+                kept["first"] = [k for k in kept["first"] if k != c.waiting]
+                board[c.waiting]["conditions"].append(kept)
+                known[_flat(c.quote)] = (c.waiting, kept)
+                loose.remove(kept)
+        elif old:
             old[1]["first"] += [k for k in first if k not in old[1]["first"] and k != old[0]]
-        elif c.waiting not in board or not in_notes(c.quote, meeting["notes"]):
+        elif not in_notes(c.quote, meeting["notes"]):
             problems.append(f"Condition could not be checked: \"{c.quote}\"")
+        elif c.waiting not in board:
+            loose.append({"first": first, "quote": c.quote, **source})
         else:
             new = {"first": first, "quote": c.quote, **source}
             board[c.waiting]["conditions"].append(new)
@@ -374,6 +392,7 @@ def add_conditions(board: dict, meeting: dict, answer: LinkExtract) -> list[str]
         quote = f"{t['id']} is blocked by {', '.join(t.get('blocked_by') or [])}"
         if row and first and quote not in [c["quote"] for c in row["conditions"]]:
             row["conditions"].append({"first": first, "quote": quote, **source})
+    problems += [f"Rule without a task: \"{c['quote']}\" Which task has to wait?" for c in loose]
     problems += [f"'{v['title']}' waits for something that is not on the board: \"{c['quote']}\""
                  for v in board.values() for c in v["conditions"] if not c["first"] and v["status"] == "open"]
     return problems

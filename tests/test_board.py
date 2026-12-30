@@ -154,6 +154,18 @@ class Board(unittest.TestCase):
             links=[{"waiting": "move", "first": ["review", "fixes"], "quote": "No move before the review."}])
         self.assertEqual([p["first"] for p in judge(b, "2027-01-13")["pushed"]], ["fixes"])
 
+    def test_rule_without_a_task_is_kept_shown_and_joins_later(self):
+        b, loose, quote = {}, [], "No move before the review."
+        src = {"name": "Test", "date": "2027-01-11", "notes": NOTES, "tickets": {}}
+        merge(b, src, MeetingExtract(items=[{k: v for k, v in item("review", "The review moves to 27 January.", "27 January").items() if k != "deps"}]), [])
+        rule = lambda w: LinkExtract(conditions=[{"waiting": w, "first": ["review"], "quote": quote}])
+        self.assertIn("Rule without a task", " ".join(add_conditions(b, src, rule(None), loose)))
+        later = {"name": "Later", "date": "2027-01-13", "notes": "- We move on 20 January.", "tickets": {}}
+        self.assertIn("Rule without a task", " ".join(add_conditions(b, later, LinkExtract(conditions=[]), loose)))
+        merge(b, later, MeetingExtract(items=[{k: v for k, v in item("move", "We move on 20 January.", "20 January").items() if k != "deps"}]), [])
+        self.assertEqual(add_conditions(b, later, rule("move"), loose), [])
+        self.assertEqual((loose, len(judge(b, "2027-01-13")["pushed"])), ([], 1))
+
     def test_jira_fields_win_over_the_ai(self):
         t = {"id": "SEC-1", "summary": "Review", "assignee": "Mira Vogt", "due": "2027-01-27", "status": "Done",
              "blocked_by": [], "comment": None}

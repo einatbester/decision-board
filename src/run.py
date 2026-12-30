@@ -20,17 +20,17 @@ from llm import claude_caller
 
 def one_run(call_items, call_links, data_set: str = DEFAULT_SET, saved: list[dict] | None = None) -> list[dict]:
     """saved = the states of an earlier run: use its AI answers again and only redo the Python part."""
-    board, states, meetings = {}, [], load_meetings(data_set)
+    board, loose, states, meetings = {}, [], [], load_meetings(data_set)
     team = team_list(meetings)
     for i, m in enumerate(meetings):
         items = (MeetingExtract.model_validate(saved[i]["raw_answer"]) if saved
                  else extract(call_items, m, board, team))
         raw = items.model_dump()
         problems = merge(board, m, items, team)
-        links = LinkExtract.model_validate(saved[i]["raw_links"]) if saved else extract_links(call_links, m, board, team)
-        problems += add_conditions(board, m, links)
+        links = LinkExtract.model_validate(saved[i]["raw_links"]) if saved else extract_links(call_links, m, board, team, loose)
+        problems += add_conditions(board, m, links, loose)
         states.append({"meeting": m, "raw_answer": raw, "raw_links": links.model_dump(), "problems": problems,
-                       "board": copy.deepcopy(board), **judge(board, m["date"])})
+                       "board": copy.deepcopy(board), "loose": copy.deepcopy(loose), **judge(board, m["date"])})
     return states
 
 

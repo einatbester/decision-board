@@ -1,0 +1,10 @@
+{"tickets":[
+{"id":"NX-201","summary":"Pentest - new tenant environment (external vendor)","assignee":"Hanne Dijkstra","due":"2027-05-14","status":"In progress","blocked_by":[],"comment":{"by":"Hanne Dijkstra","text":"vendor has creds, kickoff done"}},
+{"id":"NX-202","summary":"Backup restore drill, cloud snapshots","assignee":"Rui Castellano","due":"2027-05-07","status":"Done","blocked_by":[],"comment":{"by":"Rui Castellano","text":"worked 2nd try. 3h40 end to end. writeup in wiki"}},
+{"id":"NX-207","summary":"Sandbox repository with synthetic data","assignee":"Gregor Lindt","due":"2027-05-07","status":"Done","blocked_by":[],"comment":null},
+{"id":"NX-209","summary":"Coding assistant usage policy","assignee":"Ines Moreau","due":"2027-05-11","status":"In progress","blocked_by":[],"comment":{"by":"Ines Moreau","text":"draft 1 out to Clara for comments"}},
+{"id":"NX-211","summary":"DPA addendum for assistant - legal countersignature","assignee":"Clara Nyberg","due":"2027-05-13","status":"In progress","blocked_by":[],"comment":null},
+{"id":"NX-212","summary":"Eval golden set + scoring run","assignee":"Pavel Sorin","due":"2027-05-12","status":"In progress","blocked_by":[],"comment":{"by":"Pavel Sorin","text":"140 of 200 questions written"}},
+{"id":"NX-214","summary":"Admin audit logging (cloud accounts)","assignee":"Rui Castellano","due":"2027-05-18","status":"To do","blocked_by":[],"comment":null},
+{"id":"NX-215","summary":"Usage analytics dashboard for assistant","assignee":"Noor Haddad","due":"2027-05-21","status":"Cancelled","blocked_by":[],"comment":{"by":"Noor Haddad","text":"killing this, the vendor console already shows it"}}
+]}

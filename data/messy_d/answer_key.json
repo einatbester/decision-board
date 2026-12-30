@@ -1,0 +1,19 @@
+{"items":[
+{"id":"pentest","phrases":["external pen test on the new tenant env","until the pentest is signed off","Pentest - new tenant environment","the penetration test wraps up later","testers back at it since this morning"],"owner":"Hanne Dijkstra","due":"2027-05-25","status":"open","initiative":"cloud_move"},
+{"id":"wave1","phrases":["not one customer gets moved over","first batch of customers goes over","W1 migration still on"],"owner":"Yusuf Aydin","due":"2027-05-20","status":"open","initiative":"cloud_move"},
+{"id":"restore_drill","phrases":["restore-from-backup drill","before a restore has actually worked once","Backup restore drill"],"owner":"Rui Castellano","due":"2027-05-07","status":"done","initiative":"cloud_move"},
+{"id":"rack_off","phrases":["we do NOT pull the plug","switch off the old Frankfurt rack","rack shutdown moves"],"owner":"Rui Castellano","due":"2027-06-04","status":"open","initiative":"cloud_move"},
+{"id":"audit_log","phrases":["audit logging for cloud admin accounts","Admin audit logging","admin logging slips"],"owner":"Rui Castellano","due":"2027-05-21","status":"open","initiative":"cloud_move"},
+{"id":"dpa","phrases":["updated data processing addendum","until your DPA addendum is countersigned","DPA addendum for assistant","addendum countersigned yesterday"],"owner":"Clara Nyberg","due":"2027-05-13","status":"done","initiative":"ai_assistant"},
+{"id":"eval","phrases":["golden question set / eval","golden Qs + scoring run","before the eval scores are in","Eval golden set","eval run finished"],"owner":"Pavel Sorin","due":"2027-05-12","status":"done","initiative":"ai_assistant"},
+{"id":"beta","phrases":["customer beta of the assistant stays shut","beta opens to customers","beta date unchanged"],"owner":"Noor Haddad","due":"2027-05-24","status":"open","initiative":"ai_assistant"},
+{"id":"announce","phrases":["no newsletter announcement","newsletter piece announcing it","announcement text half written"],"owner":"Noor Haddad","due":"2027-05-27","status":"open","initiative":"ai_assistant"},
+{"id":"dashboard","phrases":["Usage analytics dashboard"],"owner":"Noor Haddad","due":"2027-05-21","status":"dropped","initiative":"ai_assistant"},
+{"id":"policy","phrases":["drafting usage rules for the coding assistant","before those rules are published","AI usage policy still on track","Coding assistant usage policy","policy draft needs works council input","usage rules now with works council"],"owner":"Ines Moreau","due":"2027-05-21","status":"open","initiative":"ai_engineering"},
+{"id":"seats","phrases":["nobody hands out seats","coding tool seats for all devs","licences went out"],"owner":"Gregor Lindt","due":"2027-05-17","status":"done","initiative":"ai_engineering"},
+{"id":"sandbox","phrases":["practice repo w/ fake data","once the sandbox repo exists","Sandbox repository with synthetic data"],"owner":"Gregor Lindt","due":"2027-05-07","status":"done","initiative":"ai_engineering"},
+{"id":"training","phrases":["hands-on training for devs","dev training session","training wed 19th, 34 signed up"],"owner":"Ines Moreau","due":"2027-05-19","status":"open","initiative":"ai_engineering"}
+],
+"links":[["announce","eval"],["beta","dpa"],["rack_off","restore_drill"],["seats","policy"],["training","sandbox"],["wave1","pentest"]],
+"pushed_after_each_meeting":[[],[],[],[],[["seats","policy"]],[["seats","policy"],["wave1","pentest"]],[["seats","policy"],["wave1","pentest"]]],
+"not_items":["dark mode for internal wiki","voice mode","buy a GPU box","slack bot for sales quotes","canteen closed","offsite vote","coffee machine dead","lunch thursday","birthday cake"]}

@@ -1,0 +1,13 @@
+From: Hanne Dijkstra
+To: Anika Vogel
+Date: Wed, 12 May 2027 08:15
+Subject: vendor update
+
+Anika,
+
+bad news from the testers. Their lead is out sick, so the penetration test wraps up later: signed report now tue 25th, not this friday. I pushed back, this is the best they can do.
+Scope unchanged, no extra cost.
+
+Separately, lunch thursday?
+
+H.

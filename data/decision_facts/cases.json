@@ -1,0 +1,526 @@
+[
+ {
+  "id": "e1",
+  "today": "2027-09-08",
+  "waiting": {
+   "key": "portal-launch",
+   "title": "Launch new customer portal for Brightwater",
+   "owner": "Dana Levi",
+   "due": "2027-09-20"
+  },
+  "missing": [
+   {
+    "key": "sso-setup",
+    "title": "Single sign-on setup",
+    "owner": "Marek Novak",
+    "due": "2027-09-24"
+   }
+  ],
+  "sources": [
+   {
+    "date": "2027-09-07",
+    "kind": "email",
+    "text": "Hi Dana,\nSSO is slipping, I know. I can pull it in to fri 17th if we bring the contractor back,\nthat's 4k on top and I need your yes by Thu 9/9 or he takes another gig.\nSorry for the short note, between calls all day.\nAlso the printer on floor 2 is dead again, not my problem this time.\nMarek"
+   },
+   {
+    "date": "2027-09-08",
+    "kind": "email",
+    "text": "Dana - re Brightwater. I checked the order form: we committed in writing that the portal is live on 20 Sept,\nand there's a 2.500 euros credit to them if we miss it.\nTheir team already booked user training for Tue 21 Sept, Julia Brandt told me on the phone.\nPlease dont let this one slide.\nTom Fischer"
+   }
+  ],
+  "expected": {
+   "faster": [
+    {
+     "step": "sso-setup",
+     "possible": true,
+     "date": "2027-09-17",
+     "cost": 4000,
+     "answer_by": "2027-09-09"
+    }
+   ],
+   "promises": [
+    {
+     "exists": true,
+     "date": "2027-09-20",
+     "amount": 2500
+    }
+   ],
+   "affected": true
+  }
+ },
+ {
+  "id": "e2",
+  "today": "2027-03-10",
+  "waiting": {
+   "key": "payroll-switch",
+   "title": "Switch payroll to the new system",
+   "owner": "Priya Raman",
+   "due": "2027-04-01"
+  },
+  "missing": [
+   {
+    "key": "data-cleanup",
+    "title": "Clean employee master data",
+    "owner": "Jonas Weber",
+    "due": "2027-04-09"
+   },
+   {
+    "key": "bank-interface",
+    "title": "Bank file interface test",
+    "owner": "Sofia Marino",
+    "due": "2027-04-06"
+   }
+  ],
+  "sources": [
+   {
+    "date": "2027-03-09",
+    "kind": "meeting notes",
+    "text": "Payroll sync, Tue. Present: Priya Raman, Jonas Weber, Sofia Marino.\n- JW: data cleanup cant be done before 9 April, two people out, no way to compress it. Not a money issue.\n- SM: bank test maybe the 26th?? dont quote me, need to talk to the bank first.\n- PR asked about the old licence renewal (EUR 6,000, belongs to the HR archive project, not us).\n- Next sync in a week."
+   },
+   {
+    "date": "2027-03-10",
+    "kind": "email",
+    "text": "Priya,\nspoke with the bank. They can give us a test slot so the interface test is done by Fri 26 March.\nBank charges EUR 1,200 for the extra slot. They want confirmation by end of day Monday 15 March, otherwise the slot goes to someone else.\nCan you let me know today or tomorrow if Finance is fine with that? I'm out on Friday.\nSofia"
+   }
+  ],
+  "expected": {
+   "faster": [
+    {
+     "step": "data-cleanup",
+     "possible": false,
+     "date": null,
+     "cost": null,
+     "answer_by": null
+    },
+    {
+     "step": "bank-interface",
+     "possible": true,
+     "date": "2027-03-26",
+     "cost": 1200,
+     "answer_by": "2027-03-15"
+    }
+   ],
+   "promises": [],
+   "affected": false
+  }
+ },
+ {
+  "id": "e3",
+  "today": "2027-05-18",
+  "waiting": {
+   "key": "warehouse-move",
+   "title": "Move stock to the new warehouse",
+   "owner": "Elena Petrova",
+   "due": "2027-05-31"
+  },
+  "missing": [
+   {
+    "key": "racking",
+    "title": "Install racking in new hall",
+    "owner": "Ben Okafor",
+    "due": "2027-06-07"
+   }
+  ],
+  "sources": [
+   {
+    "date": "2027-05-17",
+    "kind": "email",
+    "text": "Elena, short version: racking crew is stuck on another site. I've asked if they can come sooner.\nNo answer yet. I'll chase tomorow.\nAlso the forklift lease quote came in at 3,400 euros, that one is for the yard project, not this one, dont mix them up.\nBen Okafor"
+   }
+  ],
+  "expected": {
+   "faster": [],
+   "promises": [],
+   "affected": false
+  }
+ },
+ {
+  "id": "e4",
+  "today": "2027-10-05",
+  "waiting": {
+   "key": "audit-pack",
+   "title": "Send audit evidence pack to Nordhaven",
+   "owner": "Lucas Meyer",
+   "due": "2027-10-15"
+  },
+  "missing": [
+   {
+    "key": "pen-test",
+    "title": "External penetration test report",
+    "owner": "Aisha Khan",
+    "due": "2027-10-22"
+   }
+  ],
+  "sources": [
+   {
+    "date": "2027-10-04",
+    "kind": "email",
+    "text": "Lucas,\nthe pentest vendor says they could deliver the report on Wed 13 Oct with a second tester.\nPrice for that: EUR 5,500. They need our go by Wed 6th.\nI am checking whether the number is final, their account guy was a bit vague.\nAisha"
+   },
+   {
+    "date": "2027-10-05",
+    "kind": "email",
+    "text": "L. - correction from the vendor this morning: it's EUR 7,200 not 5,500, they forgot the retest.\nDate (13/10) and the go by tomorrow stay the same.\nSorry for the confusion, I did say he was vague. Shout if the new figure is a problem on your side.\nA.K."
+   },
+   {
+    "date": "2027-10-05",
+    "kind": "email",
+    "text": "Hi Lucas, you asked about Nordhaven. I went through the contract and all the mails: we never gave them a date for the evidence pack. Nothing promised, no penalty.\nI have no idea what their auditor has in the calendar, havent asked.\nRegards, Hannah Schulz"
+   }
+  ],
+  "expected": {
+   "faster": [
+    {
+     "step": "pen-test",
+     "possible": true,
+     "date": "2027-10-13",
+     "cost": 7200,
+     "answer_by": "2027-10-06"
+    }
+   ],
+   "promises": [
+    {
+     "exists": false,
+     "date": null,
+     "amount": null
+    }
+   ],
+   "affected": false
+  }
+ },
+ {
+  "id": "e5",
+  "today": "2027-06-16",
+  "waiting": {
+   "key": "event-invites",
+   "title": "Send invitations for the partner summit",
+   "owner": "Carla Gomez",
+   "due": "2027-06-21"
+  },
+  "missing": [
+   {
+    "key": "venue-contract",
+    "title": "Sign venue contract",
+    "owner": "Peter Lang",
+    "due": "2027-06-28"
+   },
+   {
+    "key": "agenda",
+    "title": "Final agenda with speakers",
+    "owner": "Mei Tanaka",
+    "due": "2027-06-25"
+   }
+  ],
+  "sources": [
+   {
+    "date": "2027-06-15",
+    "kind": "meeting notes",
+    "text": "Summit check-in (Carla Gomez, Peter Lang, Mei Tanaka)\nPL: venue legal is slow. Idea: pay the rush fee of 900 euros to jump the queue. CG said no, we are not paying that, rejected.\nPL will ask legal nicely instead, nothing new to report.\nMT: agenda - if I drop the second panel I can have it by Fri 18th. Costs nothing. Carla to decide by end of day Thursday 17 June."
+   },
+   {
+    "date": "2027-06-16",
+    "kind": "email",
+    "text": "Carla,\ngood news, legal moved us up without any fee. Venue contract will be signed on Tue 22/6 instead of the 28th. Nothing needed from you.\nFYI the partners have already been told invitations arrive on the 21st, several are holding their calendars and waiting for it.\nPeter"
+   }
+  ],
+  "expected": {
+   "faster": [
+    {
+     "step": "venue-contract",
+     "possible": true,
+     "date": "2027-06-22",
+     "cost": null,
+     "answer_by": null
+    },
+    {
+     "step": "agenda",
+     "possible": true,
+     "date": "2027-06-18",
+     "cost": 0,
+     "answer_by": "2027-06-17"
+    }
+   ],
+   "promises": [],
+   "affected": true
+  }
+ },
+ {
+  "id": "e6",
+  "today": "2027-11-03",
+  "waiting": {
+   "key": "app-release",
+   "title": "Release mobile app update to Ferro Logistics",
+   "owner": "Nina Kowalski",
+   "due": "2027-11-12"
+  },
+  "missing": [
+   {
+    "key": "security-review",
+    "title": "Security review sign-off",
+    "owner": "Omar Haddad",
+    "due": "2027-11-19"
+   }
+  ],
+  "sources": [
+   {
+    "date": "2027-11-02",
+    "kind": "Jira",
+    "text": "Comment by Omar Haddad on SEC-review:\nCan't finish before the 19th. We looked at outsourcing part of it, but the outside firm needs three weeks lead time, so that doesn't help.\nThe 19th is the earliest, full stop. No amount of money changes it.\n(ticket APP-88 about the icon colours is unrelated, stop linking it here pls)"
+   },
+   {
+    "date": "2027-11-03",
+    "kind": "email",
+    "text": "Nina, on Ferro: the signed SOW says the update is delivered by Mon 15 November. Penalty is four thousand euros if later.\nTheir drivers are scheduled for the walkthrough on 16 Nov, ops manager Rita Alves confirmed the room.\nWe need to talk about what we tell them.\nSam O'Brien"
+   }
+  ],
+  "expected": {
+   "faster": [
+    {
+     "step": "security-review",
+     "possible": false,
+     "date": null,
+     "cost": null,
+     "answer_by": null
+    }
+   ],
+   "promises": [
+    {
+     "exists": true,
+     "date": "2027-11-15",
+     "amount": 4000
+    }
+   ],
+   "affected": true
+  }
+ },
+ {
+  "id": "e7",
+  "today": "2027-02-10",
+  "waiting": {
+   "key": "price-list",
+   "title": "Publish new price list to resellers",
+   "owner": "Victor Almeida",
+   "due": "2027-02-19"
+  },
+  "missing": [
+   {
+    "key": "cost-model",
+    "title": "Updated cost model from finance",
+    "owner": "Ingrid Berg",
+    "due": "2027-02-26"
+   }
+  ],
+  "sources": [
+   {
+    "date": "2027-02-09",
+    "kind": "email",
+    "text": "Vic,\nmaybe I can get the cost model to you on the 17th, dont quote me, depends if Raj Patel is back from sick leave.\nNo idea yet what it would cost in overtime.\nI know you want it for the reseller list, will write again as soon as I know more.\nI.B."
+   },
+   {
+    "date": "2027-02-10",
+    "kind": "email",
+    "text": "Victor, update: Raj is back. Confirmed, cost model will be with you Wed 17 Feb.\nIt needs weekend overtime, no idea what that costs, payroll will tell us after. I need your ok by Fri 12th.\n(The 1.800 EUR you saw in the thread is the audit fee, different thing.)\nIngrid Berg"
+   },
+   {
+    "date": "2027-02-10",
+    "kind": "meeting notes",
+    "text": "Reseller call prep - Victor Almeida, Leah Cohen\nLC: checked the reseller agreements, there is no date in any of them and we have not promised one to anybody.\nLC still has to draft the cover note for the list.\nVA to read Ingrid's mail."
+   }
+  ],
+  "expected": {
+   "faster": [
+    {
+     "step": "cost-model",
+     "possible": true,
+     "date": "2027-02-17",
+     "cost": null,
+     "answer_by": "2027-02-12"
+    }
+   ],
+   "promises": [
+    {
+     "exists": false,
+     "date": null,
+     "amount": null
+    }
+   ],
+   "affected": false
+  }
+ },
+ {
+  "id": "e8",
+  "today": "2027-08-25",
+  "waiting": {
+   "key": "line-restart",
+   "title": "Restart packaging line 2",
+   "owner": "Stefan Huber",
+   "due": "2027-09-06"
+  },
+  "missing": [
+   {
+    "key": "motor-delivery",
+    "title": "Replacement drive motor delivered",
+    "owner": "Rosa Jimenez",
+    "due": "2027-09-13"
+   },
+   {
+    "key": "safety-cert",
+    "title": "Safety re-certification",
+    "owner": "Kwame Mensah",
+    "due": "2027-09-15"
+   }
+  ],
+  "sources": [
+   {
+    "date": "2027-08-24",
+    "kind": "email",
+    "text": "Stefan,\nsupplier can air freight the motor so it lands Wed 1 Sept. Extra EUR 3,000, they need a yes by Fri 27/8.\nSea/road stays at the 13th if we do nothing.\nSorry for the late mail, was on the phone with them most of the afternoon.\nRosa Jimenez"
+   },
+   {
+    "date": "2027-08-25",
+    "kind": "email",
+    "text": "S., inspector can't come earlier than planned for line 2, I asked twice. 15 Sept it is. Don't confuse with line 4, there he offered the 2nd for 650 euros.\nI know this is not what you wanted to hear, sorry.\nKwame M"
+   },
+   {
+    "date": "2027-08-25",
+    "kind": "email",
+    "text": "Stefan - heads up from sales. We promised Molkerei Sudfeld in the supply agreement first pallets from line 2 on 8 Sept. Penalty EUR 12k.\nThey have trucks booked for that morning.\nCan we talk before you answer anyone?\nFreya Lindqvist"
+   }
+  ],
+  "expected": {
+   "faster": [
+    {
+     "step": "motor-delivery",
+     "possible": true,
+     "date": "2027-09-01",
+     "cost": 3000,
+     "answer_by": "2027-08-27"
+    },
+    {
+     "step": "safety-cert",
+     "possible": false,
+     "date": null,
+     "cost": null,
+     "answer_by": null
+    }
+   ],
+   "promises": [
+    {
+     "exists": true,
+     "date": "2027-09-08",
+     "amount": 12000
+    }
+   ],
+   "affected": true
+  }
+ },
+ {
+  "id": "e9",
+  "today": "2027-04-14",
+  "waiting": {
+   "key": "training-rollout",
+   "title": "Roll out compliance training to all staff",
+   "owner": "Amira Nasser",
+   "due": "2027-04-30"
+  },
+  "missing": [
+   {
+    "key": "translations",
+    "title": "German and Polish translations",
+    "owner": "Piotr Zielinski",
+    "due": "2027-05-07"
+   }
+  ],
+  "sources": [
+   {
+    "date": "2027-04-13",
+    "kind": "email",
+    "text": "Amira,\nagency can turn the translations round by Friday 23 April for a rush surcharge. First quote said 2,000 but that was German only.\nWith Polish the surcharge is EUR 2,750 all in. They want the PO confirmed by Mon 19th.\nPiotr"
+   },
+   {
+    "date": "2027-04-14",
+    "kind": "meeting notes",
+    "text": "L&D weekly: Amira Nasser, Piotr Zielinski, Greta Olsen\nGO: no external commitment on the 30 April date, its an internal target only. Nothing promised to any customer or the regulator.\nGO also said site managers have already planned shift cover for training in the first week of May, they expect the modules to be open."
+   }
+  ],
+  "expected": {
+   "faster": [
+    {
+     "step": "translations",
+     "possible": true,
+     "date": "2027-04-23",
+     "cost": 2750,
+     "answer_by": "2027-04-19"
+    }
+   ],
+   "promises": [
+    {
+     "exists": false,
+     "date": null,
+     "amount": null
+    }
+   ],
+   "affected": true
+  }
+ },
+ {
+  "id": "e10",
+  "today": "2027-12-01",
+  "waiting": {
+   "key": "data-migration",
+   "title": "Migrate Holm Insurance to the new platform",
+   "owner": "Yusuf Demir",
+   "due": "2027-12-10"
+  },
+  "missing": [
+   {
+    "key": "mapping",
+    "title": "Field mapping document",
+    "owner": "Clara Rossi",
+    "due": "2027-12-13"
+   },
+   {
+    "key": "test-env",
+    "title": "Test environment provisioned",
+    "owner": "Henrik Dahl",
+    "due": "2027-12-14"
+   }
+  ],
+  "sources": [
+   {
+    "date": "2027-11-30",
+    "kind": "email",
+    "text": "Yusuf,\nenv is late, sorry. Earliest I can do is Mon 6 Dec if Infra lends me someone, roughly 1,5k internal cross-charge... let me confirm both.\nDon't plan on it yet.\nAlso lunch thurs? I owe you one after last week, and I want to complain about the ticket queue.\nHenrik"
+   },
+   {
+    "date": "2027-12-01",
+    "kind": "email",
+    "text": "Y. confirmed with infra: test env ready tue 7/12, not the 6th. Cross charge is 1.800 euros. Need your go by end of day Thursday 2 December.\nMapping is Clara's thing, ask her.\nSorry for the back and forth yesterday, this one is now confirmed.\nH. Dahl"
+   },
+   {
+    "date": "2027-12-01",
+    "kind": "Jira",
+    "text": "Comment, Maya Singh (account lead):\nHolm has a written commitment from us: migration done by Tue 14 Dec. I don't see any penalty amount in it, the letter just states the date.\nTheir claims team is planning to start working in the new system on the 15th."
+   }
+  ],
+  "expected": {
+   "faster": [
+    {
+     "step": "test-env",
+     "possible": true,
+     "date": "2027-12-07",
+     "cost": 1800,
+     "answer_by": "2027-12-02"
+    }
+   ],
+   "promises": [
+    {
+     "exists": true,
+     "date": "2027-12-14",
+     "amount": null
+    }
+   ],
+   "affected": true
+  }
+ }
+]

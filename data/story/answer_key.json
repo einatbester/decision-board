@@ -1,5 +1,5 @@
 {
- "written": "2026-12-30, before the first model run of version 2",
+ "written": "2026-12-30, before the first model run of this version",
  "items": [
   {"id": "customer move", "anchor": "first 20 customers", "owner": "Daniel Kruse", "due": "2027-01-20", "status": "open", "initiative": "cloud_move"},
   {"id": "security review", "anchor": "review is planned|SEC-41|External security review", "owner": "Mira Vogt", "due": "2027-01-27", "status": "open", "initiative": "cloud_move"},
@@ -11,5 +11,8 @@
   {"id": "assistant rules", "anchor": "rules are due|cannot start before we have written rules", "owner": null, "due": "2027-01-22", "status": "open", "initiative": "ai_assistant"}
  ],
  "links": [["customer move", "security review"], ["customer move", "admin passwords"], ["assistant pilot", "assistant rules"]],
- "pushed_after_each_meeting": [[], [], [["customer move", "security review"]], [["customer move", "security review"]], [["customer move", "security review"], ["customer move", "admin passwords"]]]
+ "decision": {"after": 4, "item": "customer move", "expected": {"ready": true, "recommended": "faster", "decide_by": "2027-01-15",
+  "options": {"faster": "2027-01-25", "wait": "2027-01-28", "keep": "2027-01-20"},
+  "cost": {"faster": "6,000 euros.", "wait": "9,000 euros.", "keep": "None known."}}},
+ "pushed_after_each_meeting": [[], [], [["customer move", "security review"]], [["customer move", "security review"]], [["customer move", "security review"]], [["customer move", "security review"], ["customer move", "admin passwords"]]]
 }

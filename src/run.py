@@ -13,12 +13,13 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 
 from board import (DEFAULT_SET, ROOT, LinkExtract, MeetingExtract, add_conditions, dependencies, extract, extract_links,
-                   judge, load_meetings, merge, team_list)
+                   judge, load_meetings, merge, team_list, unused_lines)
+from decision import FactExtract, build_decisions, check_facts, extract_facts
 from llm import claude_caller
 
 
 
-def one_run(call_items, call_links, data_set: str = DEFAULT_SET, saved: list[dict] | None = None) -> list[dict]:
+def one_run(call_items, call_links, call_facts, data_set: str = DEFAULT_SET, saved: list[dict] | None = None) -> list[dict]:
     """saved = the states of an earlier run: use its AI answers again and only redo the Python part."""
     board, loose, states, meetings = {}, [], [], load_meetings(data_set)
     team = team_list(meetings)
@@ -29,9 +30,24 @@ def one_run(call_items, call_links, data_set: str = DEFAULT_SET, saved: list[dic
         problems = merge(board, m, items, team)
         links = LinkExtract.model_validate(saved[i]["raw_links"]) if saved else extract_links(call_links, m, board, team, loose)
         problems += add_conditions(board, m, links, loose)
-        states.append({"meeting": m, "raw_answer": raw, "raw_links": links.model_dump(), "problems": problems,
-                       "board": copy.deepcopy(board), "loose": copy.deepcopy(loose), **judge(board, m["date"])})
+        found = judge(board, m["date"])
+        if saved:
+            raw_facts = FactExtract.model_validate(saved[i].get("raw_facts") or NO_FACTS)
+        else:
+            raw_facts = (extract_facts(call_facts, meetings[:i + 1], board, found["pushed"], team) if found["pushed"]
+                         else FactExtract.model_validate(NO_FACTS))
+        raw_facts_saved = raw_facts.model_dump()
+        facts, unclear = check_facts(raw_facts, meetings[:i + 1], found["pushed"], board)
+        quotes = [it.quote for it in items.items] + [c.quote for c in links.conditions] + [
+            f["quote"] for part in facts.values() for f in part.values()]
+        states.append({"meeting": m, "raw_answer": raw, "raw_links": links.model_dump(), "raw_facts": raw_facts_saved,
+                       "problems": problems + unclear, "board": copy.deepcopy(board), "loose": copy.deepcopy(loose),
+                       "facts": facts, "unused": [] if m["kind"] == "Jira" else unused_lines(m, quotes, team),
+                       "decisions": build_decisions(board, found["pushed"], facts, m["date"]), **found})
     return states
+
+
+NO_FACTS = {"finishes": [], "promises": [], "expects": []}
 
 
 def score(states: list[dict], data_set: str = DEFAULT_SET) -> dict:
@@ -60,7 +76,13 @@ def score(states: list[dict], data_set: str = DEFAULT_SET) -> dict:
     pushed = [pairs((p["waits"], p["first"]) for p in s["pushed"]) for s in states]
     want_push = [[tuple(x) for x in after] for after in key["pushed_after_each_meeting"]]
     got_push = [[tuple(x) for x in after] for after in pushed]
-    return {"push_missed": [f"meeting {i}: {x}" for i, (w, g) in enumerate(zip(want_push, got_push), 1)
+    decision = {}
+    if want_d := key.get("decision"):  # the one decision of the demo story, after the answers came in
+        got = next((d for d in states[want_d["after"] - 1]["decisions"] if names.get(d["item"]) == want_d["item"]), None)
+        got = got and {"ready": got["ready"], "recommended": got["recommended"], "decide_by": got["decide_by"],
+                       "options": {o["id"]: o["new"] for o in got["options"]}, "cost": {o["id"]: o["cost"] for o in got["options"]}}
+        decision = {"decision": "ok" if got == want_d["expected"] else got}
+    return {**decision, "push_missed": [f"meeting {i}: {x}" for i, (w, g) in enumerate(zip(want_push, got_push), 1)
                             for x in w if x not in g],
             "push_false": [f"meeting {i}: {x}" for i, (w, g) in enumerate(zip(want_push, got_push), 1)
                            for x in g if x not in w],
@@ -83,13 +105,13 @@ def main() -> None:
     if a.recheck:
         for p in sorted(runs_dir.glob("*.json")):
             run = json.loads(p.read_text(encoding="utf-8"))
-            run["states"] = one_run(None, None, a.set, run["states"])
+            run["states"] = one_run(None, None, None, a.set, run["states"])
             run["score"] = score(run["states"], a.set)
             p.write_text(json.dumps(run, indent=1, ensure_ascii=False), encoding="utf-8")
             print(p.name, {k: v for k, v in run["score"].items() if k not in ("links", "pushed")},
                   [x for s in run["states"] for x in s["problems"]])
         return
-    label, calls = a.model, [claude_caller(a.model, m) for m in (MeetingExtract, LinkExtract)]
+    label, calls = a.model, [claude_caller(a.model, m) for m in (MeetingExtract, LinkExtract, FactExtract)]
     runs_dir.mkdir(parents=True, exist_ok=True)
     # runs do not depend on each other, so they go side by side
     with ThreadPoolExecutor(a.runs) as pool:
@@ -103,6 +125,7 @@ def main() -> None:
               f"  fields wrong {len(s['wrong_fields'])}/{s['fields_checked']}: {s['wrong_fields']}\n"
               f"  links ok {s['links_ok']} {'' if s['links_ok'] else s['links']}\n"
               f"  push missed {s['push_missed']} | push false {s['push_false']}\n"
+              f"  decision {s.get('decision', 'not in the answer key')}\n"
               f"  to check by a person: {[p for st in states for p in st['problems']]}")
 
 

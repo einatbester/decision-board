@@ -336,6 +336,9 @@ def merge(board: dict, meeting: dict, answer: MeetingExtract, team: list[str]) -
                 due = resolve_date(it.date_text, day) if in_notes(it.date_text.lower(), nearby(it.quote, notes).lower()) else None
                 if not due:
                     problems.append(f"'{it.title}': date '{it.date_text}' is not clear.")
+            elif status == "open" and re.search(r"\d", it.quote) and (seen := resolve_date(it.quote, day)) and seen >= day \
+                    and seen.isoformat() != board.get(it.key, {}).get("due"):
+                problems.append(f"'{it.title}': this line has a date that is not on the board: \"{it.quote}\"")
         row = board.setdefault(it.key, {"key": it.key, "title": it.title, "initiative": it.initiative, "owner": None,
                                         "due": None, "moved_from": None, "date_unclear": False, "status": "open",
                                         "ticket": None, "conditions": [], "proof": []})
@@ -425,6 +428,9 @@ def judge(board: dict, as_of: str) -> dict:
             first = board[dep["key"]]
             if first["status"] == "done":
                 continue
+            if dep["key"] in row.get("accepted", []):
+                watch.append({"key": row["key"], "why": f"The CTO accepted the risk: '{first['title']}' is not finished."})
+                continue
             if first["status"] == "dropped":
                 if not done:
                     watch.append({"key": row["key"], "why": f"'{first['title']}' had to come first, but was dropped."})
@@ -470,33 +476,22 @@ def judge(board: dict, as_of: str) -> dict:
     return {"pushed": pushed, "watch": watch, "initiatives": status}
 
 
-def decisions(board: dict, pushed: list[dict], as_of: str) -> list[dict]:
-    """One decision per item that cannot go ahead: what is missing, the options and which one the rules suggest.
+DATE_LIKE = re.compile(rf"{DAY_RE}|\b\d{{1,2}}(?:st|nd|rd|th)\b|\b\d{{1,2}}[/.]\d{{1,2}}\b|{MONTH_RE}|\bmid \w+|\bend of\b", re.I)
+HEADER = re.compile(r"#|(from|to|cc|date|subject|attendees|there|present)\s*:|(hi|hello|dear|best|thanks|regards)\b[^.]*$", re.I)
 
-    Suggested: "move" if the missing steps end more than 2 working days after the planned date, otherwise "meet".
-    A suggestion only: the program manager checks it before it goes to the CTO.
+
+def unused_lines(meeting: dict, quotes: list[str], team: list[str]) -> list[dict]:
+    """Lines no task, rule or fact was taken from: a person sees what the AI skipped.
+
+    look = the line names a colleague and a date, so it could be a task that was missed.
     """
-    out = {}
-    for risk in pushed:
-        d = out.setdefault(risk["waits"], {"item": risk["waits"], "decide_by": risk["decide_by"], "risks": []})
-        d["risks"].append(risk)
-    for d in out.values():
-        row = board[d["item"]]
-        firsts = [board[r["first"]] for r in d["risks"]]
-        dated = [f["due"] for f in firsts if f["due"] and f["due"] >= as_of]
-        d["no_new_date"] = [f["key"] for f in firsts if not f["due"] or f["due"] < as_of]  # late: the old date is worthless
-        d["move_to"] = d["ready_by"] = None
-        d["suggested"] = "meet"
-        if row["status"] == "done" or not row["due"]:
+    used = [_flat(q).strip("-*• ") for q in quotes if q]
+    names = {a for t in team for a in aliases(t)}
+    out = []
+    for line in map(_flat, meeting["notes"].splitlines()):
+        bare = line.strip("-*• ")
+        if len(bare.split()) < 4 or HEADER.match(line) or any(q in bare or bare in q for q in used):
             continue
-        due = date.fromisoformat(row["due"])
-        d["ready_by"] = max(date.fromisoformat(as_of), business_days_before(due, 1)).isoformat()
-        if dated:
-            last = date.fromisoformat(max(dated))
-            new = last + timedelta(days=1)
-            while new.weekday() > 4:
-                new += timedelta(days=1)
-            d["move_to"] = new.isoformat()
-            if business_days_after(due, last) > 2:
-                d["suggested"] = "move"
-    return list(out.values())
+        named = any(re.search(rf"(?<!\w){re.escape(a)}(?!\w)", bare) for a in names)
+        out.append({"line": bare, "look": named and bool(DATE_LIKE.search(bare))})
+    return out

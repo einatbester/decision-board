@@ -5,7 +5,8 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
-from board import LinkExtract, MeetingExtract, add_conditions, business_days_before, decisions, find_person, judge, mask, merge, resolve_date, ticket_line  # noqa: E402
+from board import LinkExtract, MeetingExtract, add_conditions, business_days_before, find_person, judge, mask, merge, resolve_date, ticket_line, unused_lines  # noqa: E402
+from decision import FactExtract, apply_choice, build_decisions, check_facts  # noqa: E402
 
 MON = date(2027, 1, 11)
 NOTES = ("Attendees: Mira Vogt, Daniel Kruse\n- We move on 20 January. Daniel Kruse owns this.\n"
@@ -178,7 +179,7 @@ class Board(unittest.TestCase):
 
     def test_almost_right_quote_becomes_the_real_line(self):
         b = {}
-        self.assertEqual(add(b, item("move", "We move on the 20 January. Daniel Kruse owns this")), [])
+        self.assertEqual(add(b, item("move", "We move on the 20 January. Daniel Kruse owns this", "20 January")), [])
         self.assertEqual(b["move"]["proof"][0]["quote"], "We move on 20 January. Daniel Kruse owns this.")
 
     def test_invented_condition_is_stopped(self):
@@ -187,23 +188,96 @@ class Board(unittest.TestCase):
         self.assertEqual(len(add(b, links=[{"waiting": "review", "first": ["move"], "quote": "Review after the move."}])), 1)
         self.assertEqual(len(b["review"]["conditions"]), n)
 
-    def test_options_for_a_long_and_a_short_gap(self):
-        b = two_items("27 January")
-        d = decisions(b, judge(b, "2027-01-13")["pushed"], "2027-01-13")[0]
-        self.assertEqual((d["suggested"], d["move_to"], d["ready_by"]), ("move", "2027-01-28", "2027-01-19"))
-        b["review"]["due"] = "2027-01-22"  # Friday: the next working day is Monday
-        d = decisions(b, judge(b, "2027-01-13")["pushed"], "2027-01-13")[0]
-        self.assertEqual((d["suggested"], d["move_to"]), ("meet", "2027-01-25"))
-
-    def test_late_step_without_a_new_date_gives_no_invented_date(self):
-        b = two_items()
-        d = decisions(b, judge(b, "2027-01-18")["pushed"], "2027-01-18")[0]
-        self.assertEqual((d["suggested"], d["move_to"], d["no_new_date"]), ("meet", None, ["review"]))
-
     def test_done_keeps_the_deadline(self):
         b = two_items()
         add(b, item("move", "We move on 20 January.", "today", status="done"))
         self.assertEqual((b["move"]["status"], b["move"]["due"]), ("done", "2027-01-20"))
+
+
+ANSWERS = ("- The review can be finished on 22 January, for 6,000 euros. We need a yes by 15 January.\n"
+           "- For three customers 25 January is the latest date. If we miss it, it costs 9,000 euros.\n"
+           "- Somebody asked for 500 euros for cake.")
+FINISH = {"step": "review", "possible": True, "date_text": "22 January", "cost_text": "6,000 euros",
+          "answer_by_text": "15 January", "quote": "The review can be finished on 22 January, for 6,000 euros."}
+PROMISE = {"task": "move", "exists": True, "date_text": "25 January", "who_text": "three customers", "cost_text": "9,000 euros",
+           "quote": "For three customers 25 January is the latest date."}
+
+
+class Decisions(unittest.TestCase):
+    def decide(self, finish=FINISH, promise=PROMISE, day="2027-01-14"):
+        b = two_items("27 January")
+        risks = judge(b, day)["pushed"]
+        src = [{"name": "Answers", "date": "2027-01-14", "notes": ANSWERS, "kind": "email"}]
+        raw = FactExtract(finishes=[finish] if finish else [], promises=[promise] if promise else [], expects=[])
+        facts, problems = check_facts(raw, src, risks, b)
+        return b, build_decisions(b, risks, facts, day)[0], problems
+
+    def test_questions_come_before_the_decision(self):
+        _, d, _ = self.decide(None, None, "2027-01-13")
+        self.assertEqual((d["ready"], [x["to"] for x in d["questions"]], d["decide_by"]),
+                         (False, ["Mira Vogt", "Daniel Kruse"], "2027-01-18"))
+        self.assertIsNone(d["recommended"])
+
+    def test_planned_date_said_again_is_no_answer(self):
+        same = "The review moves to 27 January."
+        b = two_items("27 January")
+        risks = judge(b, "2027-01-13")["pushed"]
+        raw = FactExtract(finishes=[{**FINISH, "date_text": "27 January", "cost_text": None, "answer_by_text": None, "quote": same}], promises=[], expects=[])
+        facts, _ = check_facts(raw, [{"name": "Jira", "date": "2027-01-13", "notes": NOTES, "kind": "Jira"}], risks, b)
+        self.assertEqual(facts["finish"], {})
+
+    def test_answers_make_options_with_consequences(self):
+        _, d, _ = self.decide()
+        o = {x["id"]: x for x in d["options"]}
+        self.assertEqual((d["ready"], d["recommended"], d["decide_by"]), (True, "faster", "2027-01-15"))
+        self.assertEqual((o["faster"]["new"], o["faster"]["cost"], o["faster"]["agreement_tone"]), ("2027-01-25", "6,000 euros.", "ok"))
+        self.assertEqual((o["wait"]["new"], o["wait"]["cost"], o["wait"]["agreement_tone"]), ("2027-01-28", "9,000 euros.", "bad"))
+        self.assertEqual((o["keep"]["new"], o["keep"]["rule_tone"]), ("2027-01-20", "bad"))
+        self.assertIn("No spare day", o["faster"]["catch"])
+
+    def test_invented_amount_or_amount_from_elsewhere_is_not_shown(self):
+        for wrong in ("7,000 euros", "500 euros"):
+            _, d, _ = self.decide({**FINISH, "cost_text": wrong})
+            self.assertNotIn(wrong, str(d["options"]))
+            self.assertIn("Not known", next(o for o in d["options"] if o["id"] == "faster")["cost"])
+
+    def test_invented_quote_is_not_a_fact(self):
+        _, d, problems = self.decide({**FINISH, "quote": "The testers promised to finish tomorrow for free."})
+        self.assertTrue(problems)
+        self.assertNotIn("faster", [o["id"] for o in d["options"]])
+
+    def test_nothing_promised_means_wait_without_cost(self):
+        _, d, _ = self.decide(promise={**PROMISE, "exists": False, "date_text": None, "cost_text": None})
+        self.assertEqual(d["recommended"], "wait")
+
+    def test_offer_ends_after_its_last_day(self):
+        _, d, _ = self.decide(day="2027-01-18")
+        self.assertNotIn("faster", [o["id"] for o in d["options"]])
+        self.assertTrue(d["gone"])
+        self.assertIsNone(d["recommended"])
+
+    def test_without_answers_it_reaches_the_cto_on_the_last_day(self):
+        _, d, _ = self.decide(None, None, "2027-01-18")
+        self.assertTrue(d["ready"] and d["questions"])
+
+    def test_every_choice_changes_the_board(self):
+        b, d, _ = self.decide()
+        after = {c: apply_choice(b, d, c) for c in ("faster", "wait", "keep")}
+        self.assertEqual((after["faster"]["move"]["due"], after["faster"]["review"]["due"]), ("2027-01-25", "2027-01-22"))
+        self.assertEqual(after["wait"]["move"]["due"], "2027-01-28")
+        self.assertEqual(b["move"]["due"], "2027-01-20")  # the board before the decision is not touched
+        for c, new in after.items():
+            self.assertEqual(judge(new, "2027-01-14")["pushed"], [], c)
+
+
+class WhatTheAiSkipped(unittest.TestCase):
+    def test_unused_line_with_name_and_date_is_marked(self):
+        notes = "# Leads\n- Mira wants the customers moved mid march\n- the coffee machine is dead again\n- We move on 20 January."
+        got = unused_lines({"notes": notes}, ["We move on 20 January."], ["Mira Vogt"])
+        self.assertEqual([x["look"] for x in got], [True, False])
+
+    def test_date_left_out_by_the_ai_is_reported(self):
+        self.assertIn("a date that is not on the board", " ".join(add({}, item("move", "We move on 20 January."))))
 
 
 if __name__ == "__main__":

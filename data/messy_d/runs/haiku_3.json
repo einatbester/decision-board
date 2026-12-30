@@ -1,0 +1,3756 @@
+{
+ "model": "haiku",
+ "run": 3,
+ "when": "2026-12-30T17:29",
+ "score": {
+  "push_missed": [],
+  "push_false": [],
+  "fields_checked": 56,
+  "expected": 14,
+  "found": 14,
+  "missed": [],
+  "extra": [],
+  "split": [
+   "Sort coding assistant seats with procurement"
+  ],
+  "wrong_fields": [],
+  "links_ok": true,
+  "links": [
+   [
+    "announce",
+    "eval"
+   ],
+   [
+    "beta",
+    "dpa"
+   ],
+   [
+    "rack_off",
+    "restore_drill"
+   ],
+   [
+    "seats",
+    "policy"
+   ],
+   [
+    "training",
+    "sandbox"
+   ],
+   [
+    "wave1",
+    "pentest"
+   ]
+  ],
+  "push_ok": true,
+  "pushed": [
+   [],
+   [],
+   [],
+   [],
+   [
+    [
+     "seats",
+     "policy"
+    ]
+   ],
+   [
+    [
+     "seats",
+     "policy"
+    ],
+    [
+     "wave1",
+     "pentest"
+    ]
+   ],
+   [
+    [
+     "seats",
+     "policy"
+    ],
+    [
+     "wave1",
+     "pentest"
+    ]
+   ]
+  ]
+ },
+ "states": [
+  {
+   "meeting": {
+    "file": "2027-05-03_monday_leads.md",
+    "date": "2027-05-03",
+    "name": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+    "kind": "meeting notes",
+    "notes": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel, Hanne D, Rui, Ines, Pavel, Clara\n\n## cloud\n- HD: external pen test on the new tenant env - vendor booked, sign-off expected fri 14th. Hanne owns\n- Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones\n- Rui will do the restore-from-backup drill this week (cloud snapshots -> clean env)\n- old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once. who/when for shutdown = later\n\n## ai stuff\n- Ines drafting usage rules for the coding assistant, aim tue 11th\n- and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)\n- Clara: updated data processing addendum for the assistant, legal countersign thu 13th\n- Pavel - golden question set / eval for the assistant, mid next wk, will confirm\n\n## misc\n- canteen closed wed, bring lunch\n- idea (Pavel): dark mode for internal wiki?? -> parked, nobody has time\n",
+    "tickets": {}
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "pen-test-new-tenant",
+      "title": "External pen test on new tenant environment",
+      "initiative": "cloud_move",
+      "owner": "Hanne",
+      "date_text": "fri 14th",
+      "status": "open",
+      "quote": "HD: external pen test on the new tenant env - vendor booked, sign-off expected fri 14th. Hanne owns"
+     },
+     {
+      "key": "customer-migration",
+      "title": "Move customers to new cloud tenant",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": null,
+      "status": "open",
+      "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones"
+     },
+     {
+      "key": "restore-drill",
+      "title": "Restore-from-backup drill to clean environment",
+      "initiative": "cloud_move",
+      "owner": "Rui",
+      "date_text": "this week",
+      "status": "open",
+      "quote": "Rui will do the restore-from-backup drill this week (cloud snapshots -> clean env)"
+     },
+     {
+      "key": "old-rack-shutdown",
+      "title": "Shut down old Frankfurt rack",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": null,
+      "status": "open",
+      "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once. who/when for shutdown = later"
+     },
+     {
+      "key": "coding-assistant-usage-rules",
+      "title": "Usage rules for coding assistant",
+      "initiative": "ai_engineering",
+      "owner": "Ines",
+      "date_text": "tue 11th",
+      "status": "open",
+      "quote": "Ines drafting usage rules for the coding assistant, aim tue 11th"
+     },
+     {
+      "key": "coding-assistant-seats",
+      "title": "Hand out coding assistant seats",
+      "initiative": "ai_engineering",
+      "owner": null,
+      "date_text": null,
+      "status": "open",
+      "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)"
+     },
+     {
+      "key": "assistant-dpa",
+      "title": "Updated data processing addendum for assistant",
+      "initiative": "ai_assistant",
+      "owner": "Clara",
+      "date_text": "thu 13th",
+      "status": "open",
+      "quote": "Clara: updated data processing addendum for the assistant, legal countersign thu 13th"
+     },
+     {
+      "key": "assistant-eval-question-set",
+      "title": "Golden question set and eval for assistant",
+      "initiative": "ai_assistant",
+      "owner": "Pavel",
+      "date_text": "mid next wk",
+      "status": "open",
+      "quote": "Pavel - golden question set / eval for the assistant, mid next wk, will confirm"
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "customer-migration",
+      "first": [
+       "pen-test-new-tenant"
+      ],
+      "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones"
+     },
+     {
+      "waiting": "old-rack-shutdown",
+      "first": [
+       "restore-drill"
+      ],
+      "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once."
+     },
+     {
+      "waiting": "coding-assistant-seats",
+      "first": [
+       "coding-assistant-usage-rules"
+      ],
+      "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)"
+     }
+    ]
+   },
+   "problems": [
+    "'Golden question set and eval for assistant': date 'mid next wk' is not clear."
+   ],
+   "board": {
+    "pen-test-new-tenant": {
+     "key": "pen-test-new-tenant",
+     "title": "External pen test on new tenant environment",
+     "initiative": "cloud_move",
+     "owner": "Hanne Dijkstra",
+     "due": "2027-05-14",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "HD: external pen test on the new tenant env - vendor booked, sign-off expected fri 14th. Hanne owns"
+      }
+     ]
+    },
+    "customer-migration": {
+     "key": "customer-migration",
+     "title": "Move customers to new cloud tenant",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "pen-test-new-tenant"
+       ],
+       "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones"
+      }
+     ]
+    },
+    "restore-drill": {
+     "key": "restore-drill",
+     "title": "Restore-from-backup drill to clean environment",
+     "initiative": "cloud_move",
+     "owner": "Rui Castellano",
+     "due": "2027-05-07",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Rui will do the restore-from-backup drill this week (cloud snapshots -> clean env)"
+      }
+     ]
+    },
+    "old-rack-shutdown": {
+     "key": "old-rack-shutdown",
+     "title": "Shut down old Frankfurt rack",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "restore-drill"
+       ],
+       "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once.",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once. who/when for shutdown = later"
+      }
+     ]
+    },
+    "coding-assistant-usage-rules": {
+     "key": "coding-assistant-usage-rules",
+     "title": "Usage rules for coding assistant",
+     "initiative": "ai_engineering",
+     "owner": "Ines Moreau",
+     "due": "2027-05-11",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Ines drafting usage rules for the coding assistant, aim tue 11th"
+      }
+     ]
+    },
+    "coding-assistant-seats": {
+     "key": "coding-assistant-seats",
+     "title": "Hand out coding assistant seats",
+     "initiative": "ai_engineering",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "coding-assistant-usage-rules"
+       ],
+       "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)"
+      }
+     ]
+    },
+    "assistant-dpa": {
+     "key": "assistant-dpa",
+     "title": "Updated data processing addendum for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Clara Nyberg",
+     "due": "2027-05-13",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Clara: updated data processing addendum for the assistant, legal countersign thu 13th"
+      }
+     ]
+    },
+    "assistant-eval-question-set": {
+     "key": "assistant-eval-question-set",
+     "title": "Golden question set and eval for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Pavel Sorin",
+     "due": null,
+     "moved_from": null,
+     "date_unclear": true,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Pavel - golden question set / eval for the assistant, mid next wk, will confirm"
+      }
+     ]
+    }
+   },
+   "loose": [],
+   "pushed": [],
+   "watch": [
+    {
+     "key": "customer-migration",
+     "why": "Has to wait for 'External pen test on new tenant environment', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "customer-migration",
+     "why": "No owner yet."
+    },
+    {
+     "key": "old-rack-shutdown",
+     "why": "Has to wait for 'Restore-from-backup drill to clean environment', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "old-rack-shutdown",
+     "why": "No owner yet."
+    },
+    {
+     "key": "coding-assistant-seats",
+     "why": "Has to wait for 'Usage rules for coding assistant', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "coding-assistant-seats",
+     "why": "No owner yet."
+    },
+    {
+     "key": "assistant-eval-question-set",
+     "why": "The latest date is unclear."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "at risk",
+    "ai_assistant": "at risk",
+    "ai_engineering": "at risk"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-05-04_beta_thread.txt",
+    "date": "2027-05-04",
+    "name": "Email from Noor Haddad",
+    "kind": "email",
+    "notes": "From: Noor Haddad\nTo: Pavel Sorin; Clara Nyberg\nDate: Tue, 4 May 2027 17:42\nSubject: quick ones before I forget\n\nHi both,\n\nPavel - can you commit to wed 12th for the golden Qs + scoring run? I need a date to tell people.\nClara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned. Sales keeps asking, answer is no.\nAlso no newsletter announcement about the assistant before the eval scores are in and look ok. I dont want to promise something that hallucinates invoices.\nSomeone in sales suggested a voice mode. I said no, not this year.\n\nthx\nN\n",
+    "tickets": {}
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "assistant-eval-question-set",
+      "title": "Golden question set and eval for assistant",
+      "initiative": "ai_assistant",
+      "owner": "Pavel",
+      "date_text": "wed 12th",
+      "status": "open",
+      "quote": "Pavel - can you commit to wed 12th for the golden Qs + scoring run?"
+     },
+     {
+      "key": "assistant-dpa",
+      "title": "Updated data processing addendum for assistant",
+      "initiative": "ai_assistant",
+      "owner": "Clara",
+      "date_text": null,
+      "status": "open",
+      "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+     },
+     {
+      "key": "customer-beta-open",
+      "title": "Open customer beta of the assistant",
+      "initiative": "ai_assistant",
+      "owner": null,
+      "date_text": null,
+      "status": "open",
+      "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+     },
+     {
+      "key": "assistant-newsletter-announcement",
+      "title": "Newsletter announcement about the assistant",
+      "initiative": "ai_assistant",
+      "owner": null,
+      "date_text": null,
+      "status": "open",
+      "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok."
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "customer-migration",
+      "first": [
+       "pen-test-new-tenant"
+      ],
+      "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones"
+     },
+     {
+      "waiting": "old-rack-shutdown",
+      "first": [
+       "restore-drill"
+      ],
+      "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once."
+     },
+     {
+      "waiting": "coding-assistant-seats",
+      "first": [
+       "coding-assistant-usage-rules"
+      ],
+      "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)"
+     },
+     {
+      "waiting": "customer-beta-open",
+      "first": [
+       "assistant-dpa"
+      ],
+      "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+     },
+     {
+      "waiting": "assistant-newsletter-announcement",
+      "first": [
+       "assistant-eval-question-set"
+      ],
+      "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok."
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "pen-test-new-tenant": {
+     "key": "pen-test-new-tenant",
+     "title": "External pen test on new tenant environment",
+     "initiative": "cloud_move",
+     "owner": "Hanne Dijkstra",
+     "due": "2027-05-14",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "HD: external pen test on the new tenant env - vendor booked, sign-off expected fri 14th. Hanne owns"
+      }
+     ]
+    },
+    "customer-migration": {
+     "key": "customer-migration",
+     "title": "Move customers to new cloud tenant",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "pen-test-new-tenant"
+       ],
+       "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones"
+      }
+     ]
+    },
+    "restore-drill": {
+     "key": "restore-drill",
+     "title": "Restore-from-backup drill to clean environment",
+     "initiative": "cloud_move",
+     "owner": "Rui Castellano",
+     "due": "2027-05-07",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Rui will do the restore-from-backup drill this week (cloud snapshots -> clean env)"
+      }
+     ]
+    },
+    "old-rack-shutdown": {
+     "key": "old-rack-shutdown",
+     "title": "Shut down old Frankfurt rack",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "restore-drill"
+       ],
+       "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once.",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once. who/when for shutdown = later"
+      }
+     ]
+    },
+    "coding-assistant-usage-rules": {
+     "key": "coding-assistant-usage-rules",
+     "title": "Usage rules for coding assistant",
+     "initiative": "ai_engineering",
+     "owner": "Ines Moreau",
+     "due": "2027-05-11",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Ines drafting usage rules for the coding assistant, aim tue 11th"
+      }
+     ]
+    },
+    "coding-assistant-seats": {
+     "key": "coding-assistant-seats",
+     "title": "Hand out coding assistant seats",
+     "initiative": "ai_engineering",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "coding-assistant-usage-rules"
+       ],
+       "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)"
+      }
+     ]
+    },
+    "assistant-dpa": {
+     "key": "assistant-dpa",
+     "title": "Updated data processing addendum for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Clara Nyberg",
+     "due": "2027-05-13",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Clara: updated data processing addendum for the assistant, legal countersign thu 13th"
+      },
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+      }
+     ]
+    },
+    "assistant-eval-question-set": {
+     "key": "assistant-eval-question-set",
+     "title": "Golden question set and eval for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Pavel Sorin",
+     "due": "2027-05-12",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Pavel - golden question set / eval for the assistant, mid next wk, will confirm"
+      },
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Pavel - can you commit to wed 12th for the golden Qs + scoring run?"
+      }
+     ]
+    },
+    "customer-beta-open": {
+     "key": "customer-beta-open",
+     "title": "Open customer beta of the assistant",
+     "initiative": "ai_assistant",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "assistant-dpa"
+       ],
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned.",
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+      }
+     ]
+    },
+    "assistant-newsletter-announcement": {
+     "key": "assistant-newsletter-announcement",
+     "title": "Newsletter announcement about the assistant",
+     "initiative": "ai_assistant",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "assistant-eval-question-set"
+       ],
+       "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok.",
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok."
+      }
+     ]
+    }
+   },
+   "loose": [],
+   "pushed": [],
+   "watch": [
+    {
+     "key": "customer-migration",
+     "why": "Has to wait for 'External pen test on new tenant environment', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "customer-migration",
+     "why": "No owner yet."
+    },
+    {
+     "key": "old-rack-shutdown",
+     "why": "Has to wait for 'Restore-from-backup drill to clean environment', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "old-rack-shutdown",
+     "why": "No owner yet."
+    },
+    {
+     "key": "coding-assistant-seats",
+     "why": "Has to wait for 'Usage rules for coding assistant', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "coding-assistant-seats",
+     "why": "No owner yet."
+    },
+    {
+     "key": "customer-beta-open",
+     "why": "Has to wait for 'Updated data processing addendum for assistant', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "customer-beta-open",
+     "why": "No owner yet."
+    },
+    {
+     "key": "assistant-newsletter-announcement",
+     "why": "Has to wait for 'Golden question set and eval for assistant', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "assistant-newsletter-announcement",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "at risk",
+    "ai_assistant": "at risk",
+    "ai_engineering": "at risk"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-05-05_ai_eng_catchup.md",
+    "date": "2027-05-05",
+    "name": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+    "kind": "meeting notes",
+    "notes": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt, Ines Moreau, Rui Castellano\n\n* GL: practice repo w/ fake data for people to play in - ready by fri 7th\n* IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it. no date yet\n* IM: AI usage policy still on track for tue\n* RC: audit logging for cloud admin accounts, he takes it, target tue 18th\n* GL wants to buy a GPU box to run models locally -> rejected (cost)\n* offsite: vote for lake or mountains by friday!!\n",
+    "tickets": {}
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "ai-practice-repo",
+      "title": "Practice repo with fake data for engineers",
+      "initiative": "ai_engineering",
+      "owner": "GL",
+      "date_text": "fri 7th",
+      "status": "open",
+      "quote": "GL: practice repo w/ fake data for people to play in - ready by fri 7th"
+     },
+     {
+      "key": "hands-on-dev-training",
+      "title": "Hands-on AI training for developers",
+      "initiative": "ai_engineering",
+      "owner": "IM",
+      "date_text": null,
+      "status": "open",
+      "quote": "IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it."
+     },
+     {
+      "key": "coding-assistant-usage-rules",
+      "title": "Usage rules for coding assistant",
+      "initiative": "ai_engineering",
+      "owner": "IM",
+      "date_text": "tue",
+      "status": "open",
+      "quote": "IM: AI usage policy still on track for tue"
+     },
+     {
+      "key": "cloud-admin-audit-logging",
+      "title": "Audit logging for cloud admin accounts",
+      "initiative": "cloud_move",
+      "owner": "RC",
+      "date_text": "tue 18th",
+      "status": "open",
+      "quote": "RC: audit logging for cloud admin accounts, he takes it, target tue 18th"
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "customer-migration",
+      "first": [
+       "pen-test-new-tenant"
+      ],
+      "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones"
+     },
+     {
+      "waiting": "old-rack-shutdown",
+      "first": [
+       "restore-drill"
+      ],
+      "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once."
+     },
+     {
+      "waiting": "coding-assistant-seats",
+      "first": [
+       "coding-assistant-usage-rules"
+      ],
+      "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)"
+     },
+     {
+      "waiting": "customer-beta-open",
+      "first": [
+       "assistant-dpa"
+      ],
+      "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+     },
+     {
+      "waiting": "assistant-newsletter-announcement",
+      "first": [
+       "assistant-eval-question-set"
+      ],
+      "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok."
+     },
+     {
+      "waiting": "hands-on-dev-training",
+      "first": [
+       "ai-practice-repo"
+      ],
+      "quote": "IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it. no date yet"
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "pen-test-new-tenant": {
+     "key": "pen-test-new-tenant",
+     "title": "External pen test on new tenant environment",
+     "initiative": "cloud_move",
+     "owner": "Hanne Dijkstra",
+     "due": "2027-05-14",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "HD: external pen test on the new tenant env - vendor booked, sign-off expected fri 14th. Hanne owns"
+      }
+     ]
+    },
+    "customer-migration": {
+     "key": "customer-migration",
+     "title": "Move customers to new cloud tenant",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "pen-test-new-tenant"
+       ],
+       "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones"
+      }
+     ]
+    },
+    "restore-drill": {
+     "key": "restore-drill",
+     "title": "Restore-from-backup drill to clean environment",
+     "initiative": "cloud_move",
+     "owner": "Rui Castellano",
+     "due": "2027-05-07",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Rui will do the restore-from-backup drill this week (cloud snapshots -> clean env)"
+      }
+     ]
+    },
+    "old-rack-shutdown": {
+     "key": "old-rack-shutdown",
+     "title": "Shut down old Frankfurt rack",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "restore-drill"
+       ],
+       "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once.",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once. who/when for shutdown = later"
+      }
+     ]
+    },
+    "coding-assistant-usage-rules": {
+     "key": "coding-assistant-usage-rules",
+     "title": "Usage rules for coding assistant",
+     "initiative": "ai_engineering",
+     "owner": "Ines Moreau",
+     "due": "2027-05-11",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Ines drafting usage rules for the coding assistant, aim tue 11th"
+      },
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "IM: AI usage policy still on track for tue"
+      }
+     ]
+    },
+    "coding-assistant-seats": {
+     "key": "coding-assistant-seats",
+     "title": "Hand out coding assistant seats",
+     "initiative": "ai_engineering",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "coding-assistant-usage-rules"
+       ],
+       "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)"
+      }
+     ]
+    },
+    "assistant-dpa": {
+     "key": "assistant-dpa",
+     "title": "Updated data processing addendum for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Clara Nyberg",
+     "due": "2027-05-13",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Clara: updated data processing addendum for the assistant, legal countersign thu 13th"
+      },
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+      }
+     ]
+    },
+    "assistant-eval-question-set": {
+     "key": "assistant-eval-question-set",
+     "title": "Golden question set and eval for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Pavel Sorin",
+     "due": "2027-05-12",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Pavel - golden question set / eval for the assistant, mid next wk, will confirm"
+      },
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Pavel - can you commit to wed 12th for the golden Qs + scoring run?"
+      }
+     ]
+    },
+    "customer-beta-open": {
+     "key": "customer-beta-open",
+     "title": "Open customer beta of the assistant",
+     "initiative": "ai_assistant",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "assistant-dpa"
+       ],
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned.",
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+      }
+     ]
+    },
+    "assistant-newsletter-announcement": {
+     "key": "assistant-newsletter-announcement",
+     "title": "Newsletter announcement about the assistant",
+     "initiative": "ai_assistant",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "assistant-eval-question-set"
+       ],
+       "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok.",
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok."
+      }
+     ]
+    },
+    "ai-practice-repo": {
+     "key": "ai-practice-repo",
+     "title": "Practice repo with fake data for engineers",
+     "initiative": "ai_engineering",
+     "owner": "Gregor Lindt",
+     "due": "2027-05-07",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "GL: practice repo w/ fake data for people to play in - ready by fri 7th"
+      }
+     ]
+    },
+    "hands-on-dev-training": {
+     "key": "hands-on-dev-training",
+     "title": "Hands-on AI training for developers",
+     "initiative": "ai_engineering",
+     "owner": "Ines Moreau",
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "ai-practice-repo"
+       ],
+       "quote": "IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it. no date yet",
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it."
+      }
+     ]
+    },
+    "cloud-admin-audit-logging": {
+     "key": "cloud-admin-audit-logging",
+     "title": "Audit logging for cloud admin accounts",
+     "initiative": "cloud_move",
+     "owner": "Rui Castellano",
+     "due": "2027-05-18",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "RC: audit logging for cloud admin accounts, he takes it, target tue 18th"
+      }
+     ]
+    }
+   },
+   "loose": [],
+   "pushed": [],
+   "watch": [
+    {
+     "key": "customer-migration",
+     "why": "Has to wait for 'External pen test on new tenant environment', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "customer-migration",
+     "why": "No owner yet."
+    },
+    {
+     "key": "old-rack-shutdown",
+     "why": "Has to wait for 'Restore-from-backup drill to clean environment', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "old-rack-shutdown",
+     "why": "No owner yet."
+    },
+    {
+     "key": "coding-assistant-seats",
+     "why": "Has to wait for 'Usage rules for coding assistant', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "coding-assistant-seats",
+     "why": "No owner yet."
+    },
+    {
+     "key": "customer-beta-open",
+     "why": "Has to wait for 'Updated data processing addendum for assistant', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "customer-beta-open",
+     "why": "No owner yet."
+    },
+    {
+     "key": "assistant-newsletter-announcement",
+     "why": "Has to wait for 'Golden question set and eval for assistant', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "assistant-newsletter-announcement",
+     "why": "No owner yet."
+    },
+    {
+     "key": "hands-on-dev-training",
+     "why": "Has to wait for 'Practice repo with fake data for engineers', but a date is missing or unclear, so the order cannot be checked."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "at risk",
+    "ai_assistant": "at risk",
+    "ai_engineering": "at risk"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-05-07_jira_export.json",
+    "date": "2027-05-07",
+    "name": "Jira",
+    "kind": "Jira",
+    "notes": "NX-201 Pentest - new tenant environment (external vendor) | assignee: Hanne Dijkstra | due: 2027-05-14 | status: In progress | comment by Hanne Dijkstra: vendor has creds, kickoff done\nNX-202 Backup restore drill, cloud snapshots | assignee: Rui Castellano | due: 2027-05-07 | status: Done | comment by Rui Castellano: worked 2nd try. 3h40 end to end. writeup in wiki\nNX-207 Sandbox repository with synthetic data | assignee: Gregor Lindt | due: 2027-05-07 | status: Done\nNX-209 Coding assistant usage policy | assignee: Ines Moreau | due: 2027-05-11 | status: In progress | comment by Ines Moreau: draft 1 out to Clara for comments\nNX-211 DPA addendum for assistant - legal countersignature | assignee: Clara Nyberg | due: 2027-05-13 | status: In progress\nNX-212 Eval golden set + scoring run | assignee: Pavel Sorin | due: 2027-05-12 | status: In progress | comment by Pavel Sorin: 140 of 200 questions written\nNX-214 Admin audit logging (cloud accounts) | assignee: Rui Castellano | due: 2027-05-18 | status: To do\nNX-215 Usage analytics dashboard for assistant | assignee: Noor Haddad | due: 2027-05-21 | status: Cancelled | comment by Noor Haddad: killing this, the vendor console already shows it",
+    "tickets": {
+     "NX-201": {
+      "id": "NX-201",
+      "summary": "Pentest - new tenant environment (external vendor)",
+      "assignee": "Hanne Dijkstra",
+      "due": "2027-05-14",
+      "status": "In progress",
+      "blocked_by": [],
+      "comment": {
+       "by": "Hanne Dijkstra",
+       "text": "vendor has creds, kickoff done"
+      }
+     },
+     "NX-202": {
+      "id": "NX-202",
+      "summary": "Backup restore drill, cloud snapshots",
+      "assignee": "Rui Castellano",
+      "due": "2027-05-07",
+      "status": "Done",
+      "blocked_by": [],
+      "comment": {
+       "by": "Rui Castellano",
+       "text": "worked 2nd try. 3h40 end to end. writeup in wiki"
+      }
+     },
+     "NX-207": {
+      "id": "NX-207",
+      "summary": "Sandbox repository with synthetic data",
+      "assignee": "Gregor Lindt",
+      "due": "2027-05-07",
+      "status": "Done",
+      "blocked_by": [],
+      "comment": null
+     },
+     "NX-209": {
+      "id": "NX-209",
+      "summary": "Coding assistant usage policy",
+      "assignee": "Ines Moreau",
+      "due": "2027-05-11",
+      "status": "In progress",
+      "blocked_by": [],
+      "comment": {
+       "by": "Ines Moreau",
+       "text": "draft 1 out to Clara for comments"
+      }
+     },
+     "NX-211": {
+      "id": "NX-211",
+      "summary": "DPA addendum for assistant - legal countersignature",
+      "assignee": "Clara Nyberg",
+      "due": "2027-05-13",
+      "status": "In progress",
+      "blocked_by": [],
+      "comment": null
+     },
+     "NX-212": {
+      "id": "NX-212",
+      "summary": "Eval golden set + scoring run",
+      "assignee": "Pavel Sorin",
+      "due": "2027-05-12",
+      "status": "In progress",
+      "blocked_by": [],
+      "comment": {
+       "by": "Pavel Sorin",
+       "text": "140 of 200 questions written"
+      }
+     },
+     "NX-214": {
+      "id": "NX-214",
+      "summary": "Admin audit logging (cloud accounts)",
+      "assignee": "Rui Castellano",
+      "due": "2027-05-18",
+      "status": "To do",
+      "blocked_by": [],
+      "comment": null
+     },
+     "NX-215": {
+      "id": "NX-215",
+      "summary": "Usage analytics dashboard for assistant",
+      "assignee": "Noor Haddad",
+      "due": "2027-05-21",
+      "status": "Cancelled",
+      "blocked_by": [],
+      "comment": {
+       "by": "Noor Haddad",
+       "text": "killing this, the vendor console already shows it"
+      }
+     }
+    }
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "pen-test-new-tenant",
+      "title": "External pen test on new tenant",
+      "initiative": "cloud_move",
+      "owner": "Hanne Dijkstra",
+      "date_text": "2027-05-14",
+      "status": "open",
+      "quote": "NX-201 Pentest - new tenant environment (external vendor) | assignee: Hanne Dijkstra | due: 2027-05-14 | status: In progress | comment by Hanne Dijkstra: vendor has creds, kickoff done"
+     },
+     {
+      "key": "restore-drill",
+      "title": "Restore-from-backup drill to clean environment",
+      "initiative": "cloud_move",
+      "owner": "Rui Castellano",
+      "date_text": "2027-05-07",
+      "status": "done",
+      "quote": "NX-202 Backup restore drill, cloud snapshots | assignee: Rui Castellano | due: 2027-05-07 | status: Done | comment by Rui Castellano: worked 2nd try. 3h40 end to end. writeup in wiki"
+     },
+     {
+      "key": "ai-practice-repo",
+      "title": "Practice repo with fake data for engineers",
+      "initiative": "ai_engineering",
+      "owner": "Gregor Lindt",
+      "date_text": "2027-05-07",
+      "status": "done",
+      "quote": "NX-207 Sandbox repository with synthetic data | assignee: Gregor Lindt | due: 2027-05-07 | status: Done"
+     },
+     {
+      "key": "coding-assistant-usage-rules",
+      "title": "Usage rules for coding assistant",
+      "initiative": "ai_engineering",
+      "owner": "Ines Moreau",
+      "date_text": "2027-05-11",
+      "status": "open",
+      "quote": "NX-209 Coding assistant usage policy | assignee: Ines Moreau | due: 2027-05-11 | status: In progress | comment by Ines Moreau: draft 1 out to Clara for comments"
+     },
+     {
+      "key": "assistant-dpa",
+      "title": "Updated data processing addendum for assistant",
+      "initiative": "ai_assistant",
+      "owner": "Clara Nyberg",
+      "date_text": "2027-05-13",
+      "status": "open",
+      "quote": "NX-211 DPA addendum for assistant - legal countersignature | assignee: Clara Nyberg | due: 2027-05-13 | status: In progress"
+     },
+     {
+      "key": "assistant-eval-question-set",
+      "title": "Golden question set and eval for assistant",
+      "initiative": "ai_assistant",
+      "owner": "Pavel Sorin",
+      "date_text": "2027-05-12",
+      "status": "open",
+      "quote": "NX-212 Eval golden set + scoring run | assignee: Pavel Sorin | due: 2027-05-12 | status: In progress | comment by Pavel Sorin: 140 of 200 questions written"
+     },
+     {
+      "key": "cloud-admin-audit-logging",
+      "title": "Audit logging for cloud admin accounts",
+      "initiative": "cloud_move",
+      "owner": "Rui Castellano",
+      "date_text": "2027-05-18",
+      "status": "open",
+      "quote": "NX-214 Admin audit logging (cloud accounts) | assignee: Rui Castellano | due: 2027-05-18 | status: To do"
+     },
+     {
+      "key": "usage-analytics-dashboard",
+      "title": "Usage analytics dashboard for assistant",
+      "initiative": "ai_assistant",
+      "owner": "Noor Haddad",
+      "date_text": "2027-05-21",
+      "status": "dropped",
+      "quote": "NX-215 Usage analytics dashboard for assistant | assignee: Noor Haddad | due: 2027-05-21 | status: Cancelled | comment by Noor Haddad: killing this, the vendor console already shows it"
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "customer-migration",
+      "first": [
+       "pen-test-new-tenant"
+      ],
+      "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones"
+     },
+     {
+      "waiting": "old-rack-shutdown",
+      "first": [
+       "restore-drill"
+      ],
+      "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once."
+     },
+     {
+      "waiting": "coding-assistant-seats",
+      "first": [
+       "coding-assistant-usage-rules"
+      ],
+      "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)"
+     },
+     {
+      "waiting": "customer-beta-open",
+      "first": [
+       "assistant-dpa"
+      ],
+      "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+     },
+     {
+      "waiting": "assistant-newsletter-announcement",
+      "first": [
+       "assistant-eval-question-set"
+      ],
+      "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok."
+     },
+     {
+      "waiting": "hands-on-dev-training",
+      "first": [
+       "ai-practice-repo"
+      ],
+      "quote": "IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it. no date yet"
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "pen-test-new-tenant": {
+     "key": "pen-test-new-tenant",
+     "title": "External pen test on new tenant environment",
+     "initiative": "cloud_move",
+     "owner": "Hanne Dijkstra",
+     "due": "2027-05-14",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-201",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "HD: external pen test on the new tenant env - vendor booked, sign-off expected fri 14th. Hanne owns"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-201 Pentest - new tenant environment (external vendor) | assignee: Hanne Dijkstra | due: 2027-05-14 | status: In progress | comment by Hanne Dijkstra: vendor has creds, kickoff done"
+      }
+     ]
+    },
+    "customer-migration": {
+     "key": "customer-migration",
+     "title": "Move customers to new cloud tenant",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "pen-test-new-tenant"
+       ],
+       "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones"
+      }
+     ]
+    },
+    "restore-drill": {
+     "key": "restore-drill",
+     "title": "Restore-from-backup drill to clean environment",
+     "initiative": "cloud_move",
+     "owner": "Rui Castellano",
+     "due": "2027-05-07",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "NX-202",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Rui will do the restore-from-backup drill this week (cloud snapshots -> clean env)"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-202 Backup restore drill, cloud snapshots | assignee: Rui Castellano | due: 2027-05-07 | status: Done | comment by Rui Castellano: worked 2nd try. 3h40 end to end. writeup in wiki"
+      }
+     ]
+    },
+    "old-rack-shutdown": {
+     "key": "old-rack-shutdown",
+     "title": "Shut down old Frankfurt rack",
+     "initiative": "cloud_move",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "restore-drill"
+       ],
+       "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once.",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once. who/when for shutdown = later"
+      }
+     ]
+    },
+    "coding-assistant-usage-rules": {
+     "key": "coding-assistant-usage-rules",
+     "title": "Usage rules for coding assistant",
+     "initiative": "ai_engineering",
+     "owner": "Ines Moreau",
+     "due": "2027-05-11",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-209",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Ines drafting usage rules for the coding assistant, aim tue 11th"
+      },
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "IM: AI usage policy still on track for tue"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-209 Coding assistant usage policy | assignee: Ines Moreau | due: 2027-05-11 | status: In progress | comment by Ines Moreau: draft 1 out to Clara for comments"
+      }
+     ]
+    },
+    "coding-assistant-seats": {
+     "key": "coding-assistant-seats",
+     "title": "Hand out coding assistant seats",
+     "initiative": "ai_engineering",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "coding-assistant-usage-rules"
+       ],
+       "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)"
+      }
+     ]
+    },
+    "assistant-dpa": {
+     "key": "assistant-dpa",
+     "title": "Updated data processing addendum for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Clara Nyberg",
+     "due": "2027-05-13",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-211",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Clara: updated data processing addendum for the assistant, legal countersign thu 13th"
+      },
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-211 DPA addendum for assistant - legal countersignature | assignee: Clara Nyberg | due: 2027-05-13 | status: In progress"
+      }
+     ]
+    },
+    "assistant-eval-question-set": {
+     "key": "assistant-eval-question-set",
+     "title": "Golden question set and eval for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Pavel Sorin",
+     "due": "2027-05-12",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-212",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Pavel - golden question set / eval for the assistant, mid next wk, will confirm"
+      },
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Pavel - can you commit to wed 12th for the golden Qs + scoring run?"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-212 Eval golden set + scoring run | assignee: Pavel Sorin | due: 2027-05-12 | status: In progress | comment by Pavel Sorin: 140 of 200 questions written"
+      }
+     ]
+    },
+    "customer-beta-open": {
+     "key": "customer-beta-open",
+     "title": "Open customer beta of the assistant",
+     "initiative": "ai_assistant",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "assistant-dpa"
+       ],
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned.",
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+      }
+     ]
+    },
+    "assistant-newsletter-announcement": {
+     "key": "assistant-newsletter-announcement",
+     "title": "Newsletter announcement about the assistant",
+     "initiative": "ai_assistant",
+     "owner": null,
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "assistant-eval-question-set"
+       ],
+       "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok.",
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok."
+      }
+     ]
+    },
+    "ai-practice-repo": {
+     "key": "ai-practice-repo",
+     "title": "Practice repo with fake data for engineers",
+     "initiative": "ai_engineering",
+     "owner": "Gregor Lindt",
+     "due": "2027-05-07",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "NX-207",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "GL: practice repo w/ fake data for people to play in - ready by fri 7th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-207 Sandbox repository with synthetic data | assignee: Gregor Lindt | due: 2027-05-07 | status: Done"
+      }
+     ]
+    },
+    "hands-on-dev-training": {
+     "key": "hands-on-dev-training",
+     "title": "Hands-on AI training for developers",
+     "initiative": "ai_engineering",
+     "owner": "Ines Moreau",
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "ai-practice-repo"
+       ],
+       "quote": "IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it. no date yet",
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it."
+      }
+     ]
+    },
+    "cloud-admin-audit-logging": {
+     "key": "cloud-admin-audit-logging",
+     "title": "Audit logging for cloud admin accounts",
+     "initiative": "cloud_move",
+     "owner": "Rui Castellano",
+     "due": "2027-05-18",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-214",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "RC: audit logging for cloud admin accounts, he takes it, target tue 18th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-214 Admin audit logging (cloud accounts) | assignee: Rui Castellano | due: 2027-05-18 | status: To do"
+      }
+     ]
+    },
+    "usage-analytics-dashboard": {
+     "key": "usage-analytics-dashboard",
+     "title": "Usage analytics dashboard for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Noor Haddad",
+     "due": "2027-05-21",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "dropped",
+     "ticket": "NX-215",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-215 Usage analytics dashboard for assistant | assignee: Noor Haddad | due: 2027-05-21 | status: Cancelled | comment by Noor Haddad: killing this, the vendor console already shows it"
+      }
+     ]
+    }
+   },
+   "loose": [],
+   "pushed": [],
+   "watch": [
+    {
+     "key": "customer-migration",
+     "why": "Has to wait for 'External pen test on new tenant environment', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "customer-migration",
+     "why": "No owner yet."
+    },
+    {
+     "key": "old-rack-shutdown",
+     "why": "No owner yet."
+    },
+    {
+     "key": "coding-assistant-seats",
+     "why": "Has to wait for 'Usage rules for coding assistant', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "coding-assistant-seats",
+     "why": "No owner yet."
+    },
+    {
+     "key": "customer-beta-open",
+     "why": "Has to wait for 'Updated data processing addendum for assistant', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "customer-beta-open",
+     "why": "No owner yet."
+    },
+    {
+     "key": "assistant-newsletter-announcement",
+     "why": "Has to wait for 'Golden question set and eval for assistant', but a date is missing or unclear, so the order cannot be checked."
+    },
+    {
+     "key": "assistant-newsletter-announcement",
+     "why": "No owner yet."
+    }
+   ],
+   "initiatives": {
+    "cloud_move": "at risk",
+    "ai_assistant": "at risk",
+    "ai_engineering": "at risk"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-05-10_planning.md",
+    "date": "2027-05-10",
+    "name": "# planning mon 10th\nAnika",
+    "kind": "meeting notes",
+    "notes": "# planning mon 10th\nAnika, Yusuf Aydin, Noor, Ines, Gregor, Rui\n\nCLOUD\n- Yusuf takes wave 1 - first batch of customers goes over thu 20th\n- Rui: switch off the old Frankfurt rack fri 28th, contract ends anyway\n\nASSISTANT\n- beta opens to customers mon 24th (Noor)\n- newsletter piece announcing it: Noor, goes out thu 27th\n\nENG TOOLS\n- Ines: policy draft needs works council input, wont make tomorrow. new date fri 21st\n- dev training session wed 19th, Ines runs it, room 3\n- GL: coding tool seats for all devs, mon 17th. Gregor to sort w/ procurement\n\nAOB\n- coffee machine on 2nd floor is dead again\n- someone floated a slack bot for sales quotes. not now\n",
+    "tickets": {}
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "customer-migration",
+      "title": "Move customers to new cloud tenant",
+      "initiative": "cloud_move",
+      "owner": "Yusuf",
+      "date_text": "thu 20th",
+      "status": "open",
+      "quote": "Yusuf takes wave 1 - first batch of customers goes over thu 20th"
+     },
+     {
+      "key": "old-rack-shutdown",
+      "title": "Shut down old Frankfurt rack",
+      "initiative": "cloud_move",
+      "owner": "Rui",
+      "date_text": "fri 28th",
+      "status": "open",
+      "quote": "Rui: switch off the old Frankfurt rack fri 28th, contract ends anyway"
+     },
+     {
+      "key": "customer-beta-open",
+      "title": "Open customer beta of the assistant",
+      "initiative": "ai_assistant",
+      "owner": "Noor",
+      "date_text": "mon 24th",
+      "status": "open",
+      "quote": "beta opens to customers mon 24th (Noor)"
+     },
+     {
+      "key": "assistant-newsletter-announcement",
+      "title": "Newsletter announcement about the assistant",
+      "initiative": "ai_assistant",
+      "owner": "Noor",
+      "date_text": "thu 27th",
+      "status": "open",
+      "quote": "newsletter piece announcing it: Noor, goes out thu 27th"
+     },
+     {
+      "key": "coding-assistant-usage-rules",
+      "title": "Usage rules for coding assistant",
+      "initiative": "ai_engineering",
+      "owner": "Ines",
+      "date_text": "fri 21st",
+      "status": "open",
+      "quote": "Ines: policy draft needs works council input, wont make tomorrow. new date fri 21st"
+     },
+     {
+      "key": "hands-on-dev-training",
+      "title": "Hands-on AI training for developers",
+      "initiative": "ai_engineering",
+      "owner": "Ines",
+      "date_text": "wed 19th",
+      "status": "open",
+      "quote": "dev training session wed 19th, Ines runs it, room 3"
+     },
+     {
+      "key": "coding-assistant-seats",
+      "title": "Hand out coding assistant seats",
+      "initiative": "ai_engineering",
+      "owner": "GL",
+      "date_text": "mon 17th",
+      "status": "open",
+      "quote": "GL: coding tool seats for all devs, mon 17th."
+     },
+     {
+      "key": "coding-seats-procurement",
+      "title": "Sort coding assistant seats with procurement",
+      "initiative": "ai_engineering",
+      "owner": "Gregor",
+      "date_text": null,
+      "status": "open",
+      "quote": "Gregor to sort w/ procurement"
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "customer-migration",
+      "first": [
+       "pen-test-new-tenant"
+      ],
+      "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones"
+     },
+     {
+      "waiting": "old-rack-shutdown",
+      "first": [
+       "restore-drill"
+      ],
+      "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once."
+     },
+     {
+      "waiting": "coding-assistant-seats",
+      "first": [
+       "coding-assistant-usage-rules"
+      ],
+      "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)"
+     },
+     {
+      "waiting": "customer-beta-open",
+      "first": [
+       "assistant-dpa"
+      ],
+      "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+     },
+     {
+      "waiting": "assistant-newsletter-announcement",
+      "first": [
+       "assistant-eval-question-set"
+      ],
+      "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok."
+     },
+     {
+      "waiting": "hands-on-dev-training",
+      "first": [
+       "ai-practice-repo"
+      ],
+      "quote": "IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it. no date yet"
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "pen-test-new-tenant": {
+     "key": "pen-test-new-tenant",
+     "title": "External pen test on new tenant environment",
+     "initiative": "cloud_move",
+     "owner": "Hanne Dijkstra",
+     "due": "2027-05-14",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-201",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "HD: external pen test on the new tenant env - vendor booked, sign-off expected fri 14th. Hanne owns"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-201 Pentest - new tenant environment (external vendor) | assignee: Hanne Dijkstra | due: 2027-05-14 | status: In progress | comment by Hanne Dijkstra: vendor has creds, kickoff done"
+      }
+     ]
+    },
+    "customer-migration": {
+     "key": "customer-migration",
+     "title": "Move customers to new cloud tenant",
+     "initiative": "cloud_move",
+     "owner": "Yusuf Aydin",
+     "due": "2027-05-20",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "pen-test-new-tenant"
+       ],
+       "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones"
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "Yusuf takes wave 1 - first batch of customers goes over thu 20th"
+      }
+     ]
+    },
+    "restore-drill": {
+     "key": "restore-drill",
+     "title": "Restore-from-backup drill to clean environment",
+     "initiative": "cloud_move",
+     "owner": "Rui Castellano",
+     "due": "2027-05-07",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "NX-202",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Rui will do the restore-from-backup drill this week (cloud snapshots -> clean env)"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-202 Backup restore drill, cloud snapshots | assignee: Rui Castellano | due: 2027-05-07 | status: Done | comment by Rui Castellano: worked 2nd try. 3h40 end to end. writeup in wiki"
+      }
+     ]
+    },
+    "old-rack-shutdown": {
+     "key": "old-rack-shutdown",
+     "title": "Shut down old Frankfurt rack",
+     "initiative": "cloud_move",
+     "owner": "Rui Castellano",
+     "due": "2027-05-28",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "restore-drill"
+       ],
+       "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once.",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once. who/when for shutdown = later"
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "Rui: switch off the old Frankfurt rack fri 28th, contract ends anyway"
+      }
+     ]
+    },
+    "coding-assistant-usage-rules": {
+     "key": "coding-assistant-usage-rules",
+     "title": "Usage rules for coding assistant",
+     "initiative": "ai_engineering",
+     "owner": "Ines Moreau",
+     "due": "2027-05-21",
+     "moved_from": "2027-05-11",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-209",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Ines drafting usage rules for the coding assistant, aim tue 11th"
+      },
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "IM: AI usage policy still on track for tue"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-209 Coding assistant usage policy | assignee: Ines Moreau | due: 2027-05-11 | status: In progress | comment by Ines Moreau: draft 1 out to Clara for comments"
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "Ines: policy draft needs works council input, wont make tomorrow. new date fri 21st"
+      }
+     ]
+    },
+    "coding-assistant-seats": {
+     "key": "coding-assistant-seats",
+     "title": "Hand out coding assistant seats",
+     "initiative": "ai_engineering",
+     "owner": "Gregor Lindt",
+     "due": "2027-05-17",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "coding-assistant-usage-rules"
+       ],
+       "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)"
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "GL: coding tool seats for all devs, mon 17th."
+      }
+     ]
+    },
+    "assistant-dpa": {
+     "key": "assistant-dpa",
+     "title": "Updated data processing addendum for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Clara Nyberg",
+     "due": "2027-05-13",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-211",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Clara: updated data processing addendum for the assistant, legal countersign thu 13th"
+      },
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-211 DPA addendum for assistant - legal countersignature | assignee: Clara Nyberg | due: 2027-05-13 | status: In progress"
+      }
+     ]
+    },
+    "assistant-eval-question-set": {
+     "key": "assistant-eval-question-set",
+     "title": "Golden question set and eval for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Pavel Sorin",
+     "due": "2027-05-12",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-212",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Pavel - golden question set / eval for the assistant, mid next wk, will confirm"
+      },
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Pavel - can you commit to wed 12th for the golden Qs + scoring run?"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-212 Eval golden set + scoring run | assignee: Pavel Sorin | due: 2027-05-12 | status: In progress | comment by Pavel Sorin: 140 of 200 questions written"
+      }
+     ]
+    },
+    "customer-beta-open": {
+     "key": "customer-beta-open",
+     "title": "Open customer beta of the assistant",
+     "initiative": "ai_assistant",
+     "owner": "Noor Haddad",
+     "due": "2027-05-24",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "assistant-dpa"
+       ],
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned.",
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "beta opens to customers mon 24th (Noor)"
+      }
+     ]
+    },
+    "assistant-newsletter-announcement": {
+     "key": "assistant-newsletter-announcement",
+     "title": "Newsletter announcement about the assistant",
+     "initiative": "ai_assistant",
+     "owner": "Noor Haddad",
+     "due": "2027-05-27",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "assistant-eval-question-set"
+       ],
+       "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok.",
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok."
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "newsletter piece announcing it: Noor, goes out thu 27th"
+      }
+     ]
+    },
+    "ai-practice-repo": {
+     "key": "ai-practice-repo",
+     "title": "Practice repo with fake data for engineers",
+     "initiative": "ai_engineering",
+     "owner": "Gregor Lindt",
+     "due": "2027-05-07",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "NX-207",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "GL: practice repo w/ fake data for people to play in - ready by fri 7th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-207 Sandbox repository with synthetic data | assignee: Gregor Lindt | due: 2027-05-07 | status: Done"
+      }
+     ]
+    },
+    "hands-on-dev-training": {
+     "key": "hands-on-dev-training",
+     "title": "Hands-on AI training for developers",
+     "initiative": "ai_engineering",
+     "owner": "Ines Moreau",
+     "due": "2027-05-19",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "ai-practice-repo"
+       ],
+       "quote": "IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it. no date yet",
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it."
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "dev training session wed 19th, Ines runs it, room 3"
+      }
+     ]
+    },
+    "cloud-admin-audit-logging": {
+     "key": "cloud-admin-audit-logging",
+     "title": "Audit logging for cloud admin accounts",
+     "initiative": "cloud_move",
+     "owner": "Rui Castellano",
+     "due": "2027-05-18",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-214",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "RC: audit logging for cloud admin accounts, he takes it, target tue 18th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-214 Admin audit logging (cloud accounts) | assignee: Rui Castellano | due: 2027-05-18 | status: To do"
+      }
+     ]
+    },
+    "usage-analytics-dashboard": {
+     "key": "usage-analytics-dashboard",
+     "title": "Usage analytics dashboard for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Noor Haddad",
+     "due": "2027-05-21",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "dropped",
+     "ticket": "NX-215",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-215 Usage analytics dashboard for assistant | assignee: Noor Haddad | due: 2027-05-21 | status: Cancelled | comment by Noor Haddad: killing this, the vendor console already shows it"
+      }
+     ]
+    },
+    "coding-seats-procurement": {
+     "key": "coding-seats-procurement",
+     "title": "Sort coding assistant seats with procurement",
+     "initiative": "ai_engineering",
+     "owner": "Gregor Lindt",
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "Gregor to sort w/ procurement"
+      }
+     ]
+    }
+   },
+   "loose": [],
+   "pushed": [
+    {
+     "kind": "wrong_order",
+     "waits": "coding-assistant-seats",
+     "first": "coding-assistant-usage-rules",
+     "gap_days": 4,
+     "decide_by": "2027-05-13",
+     "rule_quote": {
+      "key": "coding-assistant-usage-rules",
+      "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)",
+      "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+      "date": "2027-05-03"
+     },
+     "change_quote": {
+      "meeting": "# planning mon 10th\nAnika",
+      "date": "2027-05-10",
+      "quote": "Ines: policy draft needs works council input, wont make tomorrow. new date fri 21st"
+     }
+    }
+   ],
+   "watch": [],
+   "initiatives": {
+    "cloud_move": "on track",
+    "ai_assistant": "on track",
+    "ai_engineering": "blocked"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-05-12_vendor_slip.txt",
+    "date": "2027-05-12",
+    "name": "Email from Hanne Dijkstra",
+    "kind": "email",
+    "notes": "From: Hanne Dijkstra\nTo: Anika Vogel\nDate: Wed, 12 May 2027 08:15\nSubject: vendor update\n\nAnika,\n\nbad news from the testers. Their lead is out sick, so the penetration test wraps up later: signed report now tue 25th, not this friday. I pushed back, this is the best they can do.\nScope unchanged, no extra cost.\n\nSeparately, lunch thursday?\n\nH.\n",
+    "tickets": {}
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "pen-test-new-tenant",
+      "title": "External pen test on new tenant environment",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": "tue 25th",
+      "status": "open",
+      "quote": "Their lead is out sick, so the penetration test wraps up later: signed report now tue 25th, not this friday."
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "customer-migration",
+      "first": [
+       "pen-test-new-tenant"
+      ],
+      "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones"
+     },
+     {
+      "waiting": "old-rack-shutdown",
+      "first": [
+       "restore-drill"
+      ],
+      "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once."
+     },
+     {
+      "waiting": "coding-assistant-seats",
+      "first": [
+       "coding-assistant-usage-rules"
+      ],
+      "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)"
+     },
+     {
+      "waiting": "customer-beta-open",
+      "first": [
+       "assistant-dpa"
+      ],
+      "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+     },
+     {
+      "waiting": "assistant-newsletter-announcement",
+      "first": [
+       "assistant-eval-question-set"
+      ],
+      "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok."
+     },
+     {
+      "waiting": "hands-on-dev-training",
+      "first": [
+       "ai-practice-repo"
+      ],
+      "quote": "IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it. no date yet"
+     }
+    ]
+   },
+   "problems": [],
+   "board": {
+    "pen-test-new-tenant": {
+     "key": "pen-test-new-tenant",
+     "title": "External pen test on new tenant environment",
+     "initiative": "cloud_move",
+     "owner": "Hanne Dijkstra",
+     "due": "2027-05-25",
+     "moved_from": "2027-05-14",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-201",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "HD: external pen test on the new tenant env - vendor booked, sign-off expected fri 14th. Hanne owns"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-201 Pentest - new tenant environment (external vendor) | assignee: Hanne Dijkstra | due: 2027-05-14 | status: In progress | comment by Hanne Dijkstra: vendor has creds, kickoff done"
+      },
+      {
+       "meeting": "Email from Hanne Dijkstra",
+       "date": "2027-05-12",
+       "quote": "Their lead is out sick, so the penetration test wraps up later: signed report now tue 25th, not this friday."
+      }
+     ]
+    },
+    "customer-migration": {
+     "key": "customer-migration",
+     "title": "Move customers to new cloud tenant",
+     "initiative": "cloud_move",
+     "owner": "Yusuf Aydin",
+     "due": "2027-05-20",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "pen-test-new-tenant"
+       ],
+       "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones"
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "Yusuf takes wave 1 - first batch of customers goes over thu 20th"
+      }
+     ]
+    },
+    "restore-drill": {
+     "key": "restore-drill",
+     "title": "Restore-from-backup drill to clean environment",
+     "initiative": "cloud_move",
+     "owner": "Rui Castellano",
+     "due": "2027-05-07",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "NX-202",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Rui will do the restore-from-backup drill this week (cloud snapshots -> clean env)"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-202 Backup restore drill, cloud snapshots | assignee: Rui Castellano | due: 2027-05-07 | status: Done | comment by Rui Castellano: worked 2nd try. 3h40 end to end. writeup in wiki"
+      }
+     ]
+    },
+    "old-rack-shutdown": {
+     "key": "old-rack-shutdown",
+     "title": "Shut down old Frankfurt rack",
+     "initiative": "cloud_move",
+     "owner": "Rui Castellano",
+     "due": "2027-05-28",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "restore-drill"
+       ],
+       "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once.",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once. who/when for shutdown = later"
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "Rui: switch off the old Frankfurt rack fri 28th, contract ends anyway"
+      }
+     ]
+    },
+    "coding-assistant-usage-rules": {
+     "key": "coding-assistant-usage-rules",
+     "title": "Usage rules for coding assistant",
+     "initiative": "ai_engineering",
+     "owner": "Ines Moreau",
+     "due": "2027-05-21",
+     "moved_from": "2027-05-11",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-209",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Ines drafting usage rules for the coding assistant, aim tue 11th"
+      },
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "IM: AI usage policy still on track for tue"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-209 Coding assistant usage policy | assignee: Ines Moreau | due: 2027-05-11 | status: In progress | comment by Ines Moreau: draft 1 out to Clara for comments"
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "Ines: policy draft needs works council input, wont make tomorrow. new date fri 21st"
+      }
+     ]
+    },
+    "coding-assistant-seats": {
+     "key": "coding-assistant-seats",
+     "title": "Hand out coding assistant seats",
+     "initiative": "ai_engineering",
+     "owner": "Gregor Lindt",
+     "due": "2027-05-17",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "coding-assistant-usage-rules"
+       ],
+       "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)"
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "GL: coding tool seats for all devs, mon 17th."
+      }
+     ]
+    },
+    "assistant-dpa": {
+     "key": "assistant-dpa",
+     "title": "Updated data processing addendum for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Clara Nyberg",
+     "due": "2027-05-13",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-211",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Clara: updated data processing addendum for the assistant, legal countersign thu 13th"
+      },
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-211 DPA addendum for assistant - legal countersignature | assignee: Clara Nyberg | due: 2027-05-13 | status: In progress"
+      }
+     ]
+    },
+    "assistant-eval-question-set": {
+     "key": "assistant-eval-question-set",
+     "title": "Golden question set and eval for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Pavel Sorin",
+     "due": "2027-05-12",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-212",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Pavel - golden question set / eval for the assistant, mid next wk, will confirm"
+      },
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Pavel - can you commit to wed 12th for the golden Qs + scoring run?"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-212 Eval golden set + scoring run | assignee: Pavel Sorin | due: 2027-05-12 | status: In progress | comment by Pavel Sorin: 140 of 200 questions written"
+      }
+     ]
+    },
+    "customer-beta-open": {
+     "key": "customer-beta-open",
+     "title": "Open customer beta of the assistant",
+     "initiative": "ai_assistant",
+     "owner": "Noor Haddad",
+     "due": "2027-05-24",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "assistant-dpa"
+       ],
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned.",
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "beta opens to customers mon 24th (Noor)"
+      }
+     ]
+    },
+    "assistant-newsletter-announcement": {
+     "key": "assistant-newsletter-announcement",
+     "title": "Newsletter announcement about the assistant",
+     "initiative": "ai_assistant",
+     "owner": "Noor Haddad",
+     "due": "2027-05-27",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "assistant-eval-question-set"
+       ],
+       "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok.",
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok."
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "newsletter piece announcing it: Noor, goes out thu 27th"
+      }
+     ]
+    },
+    "ai-practice-repo": {
+     "key": "ai-practice-repo",
+     "title": "Practice repo with fake data for engineers",
+     "initiative": "ai_engineering",
+     "owner": "Gregor Lindt",
+     "due": "2027-05-07",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "NX-207",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "GL: practice repo w/ fake data for people to play in - ready by fri 7th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-207 Sandbox repository with synthetic data | assignee: Gregor Lindt | due: 2027-05-07 | status: Done"
+      }
+     ]
+    },
+    "hands-on-dev-training": {
+     "key": "hands-on-dev-training",
+     "title": "Hands-on AI training for developers",
+     "initiative": "ai_engineering",
+     "owner": "Ines Moreau",
+     "due": "2027-05-19",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "ai-practice-repo"
+       ],
+       "quote": "IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it. no date yet",
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it."
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "dev training session wed 19th, Ines runs it, room 3"
+      }
+     ]
+    },
+    "cloud-admin-audit-logging": {
+     "key": "cloud-admin-audit-logging",
+     "title": "Audit logging for cloud admin accounts",
+     "initiative": "cloud_move",
+     "owner": "Rui Castellano",
+     "due": "2027-05-18",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-214",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "RC: audit logging for cloud admin accounts, he takes it, target tue 18th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-214 Admin audit logging (cloud accounts) | assignee: Rui Castellano | due: 2027-05-18 | status: To do"
+      }
+     ]
+    },
+    "usage-analytics-dashboard": {
+     "key": "usage-analytics-dashboard",
+     "title": "Usage analytics dashboard for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Noor Haddad",
+     "due": "2027-05-21",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "dropped",
+     "ticket": "NX-215",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-215 Usage analytics dashboard for assistant | assignee: Noor Haddad | due: 2027-05-21 | status: Cancelled | comment by Noor Haddad: killing this, the vendor console already shows it"
+      }
+     ]
+    },
+    "coding-seats-procurement": {
+     "key": "coding-seats-procurement",
+     "title": "Sort coding assistant seats with procurement",
+     "initiative": "ai_engineering",
+     "owner": "Gregor Lindt",
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "Gregor to sort w/ procurement"
+      }
+     ]
+    }
+   },
+   "loose": [],
+   "pushed": [
+    {
+     "kind": "wrong_order",
+     "waits": "customer-migration",
+     "first": "pen-test-new-tenant",
+     "gap_days": 5,
+     "decide_by": "2027-05-18",
+     "rule_quote": {
+      "key": "pen-test-new-tenant",
+      "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones",
+      "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+      "date": "2027-05-03"
+     },
+     "change_quote": {
+      "meeting": "Email from Hanne Dijkstra",
+      "date": "2027-05-12",
+      "quote": "Their lead is out sick, so the penetration test wraps up later: signed report now tue 25th, not this friday."
+     }
+    },
+    {
+     "kind": "wrong_order",
+     "waits": "coding-assistant-seats",
+     "first": "coding-assistant-usage-rules",
+     "gap_days": 4,
+     "decide_by": "2027-05-13",
+     "rule_quote": {
+      "key": "coding-assistant-usage-rules",
+      "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)",
+      "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+      "date": "2027-05-03"
+     },
+     "change_quote": {
+      "meeting": "# planning mon 10th\nAnika",
+      "date": "2027-05-10",
+      "quote": "Ines: policy draft needs works council input, wont make tomorrow. new date fri 21st"
+     }
+    }
+   ],
+   "watch": [],
+   "initiatives": {
+    "cloud_move": "blocked",
+    "ai_assistant": "on track",
+    "ai_engineering": "blocked"
+   }
+  },
+  {
+   "meeting": {
+    "file": "2027-05-14_friday_wrap.md",
+    "date": "2027-05-14",
+    "name": "# friday wrap",
+    "kind": "meeting notes",
+    "notes": "# friday wrap, 14 May\n\n(Anika taking notes, everyone half gone already)\n\n- Clara: addendum countersigned yesterday, done. champagne\n- PS: eval run finished wed, scores green\n- Gregor: licences went out thu 13th, procurement was faster than expected. all devs have access\n- Ines: usage rules now with works council, still fri 21st\n- IM: training wed 19th, 34 signed up\n- Yusuf: W1 migration still on for the 20th, runbook reviewed\n- Hanne: testers back at it since this morning, report date 25th holds\n- Rui: admin logging slips to fri 21st (waiting on SIEM access)\n- Rui: rack shutdown moves to fri 4 June, hosting gave us an extra week free\n- Noor: beta date unchanged, mon 24th\n- Noor: announcement text half written\n\nnoise: offsite = lake. cake in kitchen (Pavel Sorin's bday)\n",
+    "tickets": {}
+   },
+   "raw_answer": {
+    "items": [
+     {
+      "key": "assistant-dpa",
+      "title": "Updated data processing addendum for assistant",
+      "initiative": "ai_assistant",
+      "owner": "Clara",
+      "date_text": "yesterday",
+      "status": "done",
+      "quote": "Clara: addendum countersigned yesterday, done. champagne"
+     },
+     {
+      "key": "assistant-eval-question-set",
+      "title": "Golden question set and eval for assistant",
+      "initiative": "ai_assistant",
+      "owner": "PS",
+      "date_text": "wed",
+      "status": "done",
+      "quote": "PS: eval run finished wed, scores green"
+     },
+     {
+      "key": "coding-assistant-seats",
+      "title": "Hand out coding assistant seats",
+      "initiative": "ai_engineering",
+      "owner": "Gregor",
+      "date_text": "thu 13th",
+      "status": "done",
+      "quote": "Gregor: licences went out thu 13th, procurement was faster than expected. all devs have access"
+     },
+     {
+      "key": "coding-seats-procurement",
+      "title": "Sort coding assistant seats with procurement",
+      "initiative": "ai_engineering",
+      "owner": "Gregor",
+      "date_text": "thu 13th",
+      "status": "done",
+      "quote": "Gregor: licences went out thu 13th, procurement was faster than expected. all devs have access"
+     },
+     {
+      "key": "coding-assistant-usage-rules",
+      "title": "Usage rules for coding assistant",
+      "initiative": "ai_engineering",
+      "owner": "Ines",
+      "date_text": "fri 21st",
+      "status": "open",
+      "quote": "Ines: usage rules now with works council, still fri 21st"
+     },
+     {
+      "key": "hands-on-dev-training",
+      "title": "Hands-on AI training for developers",
+      "initiative": "ai_engineering",
+      "owner": "IM",
+      "date_text": "wed 19th",
+      "status": "open",
+      "quote": "IM: training wed 19th, 34 signed up"
+     },
+     {
+      "key": "customer-migration",
+      "title": "Move customers to new cloud tenant",
+      "initiative": "cloud_move",
+      "owner": "Yusuf",
+      "date_text": "20th",
+      "status": "open",
+      "quote": "Yusuf: W1 migration still on for the 20th, runbook reviewed"
+     },
+     {
+      "key": "pen-test-new-tenant",
+      "title": "External pen test on new tenant environment",
+      "initiative": "cloud_move",
+      "owner": null,
+      "date_text": "25th",
+      "status": "open",
+      "quote": "Hanne: testers back at it since this morning, report date 25th holds"
+     },
+     {
+      "key": "cloud-admin-audit-logging",
+      "title": "Audit logging for cloud admin accounts",
+      "initiative": "cloud_move",
+      "owner": "Rui",
+      "date_text": "fri 21st",
+      "status": "open",
+      "quote": "Rui: admin logging slips to fri 21st (waiting on SIEM access)"
+     },
+     {
+      "key": "old-rack-shutdown",
+      "title": "Shut down old Frankfurt rack",
+      "initiative": "cloud_move",
+      "owner": "Rui",
+      "date_text": "fri 4 June",
+      "status": "open",
+      "quote": "Rui: rack shutdown moves to fri 4 June, hosting gave us an extra week free"
+     },
+     {
+      "key": "customer-beta-open",
+      "title": "Open customer beta of the assistant",
+      "initiative": "ai_assistant",
+      "owner": "Noor",
+      "date_text": "mon 24th",
+      "status": "open",
+      "quote": "Noor: beta date unchanged, mon 24th"
+     },
+     {
+      "key": "assistant-newsletter-announcement",
+      "title": "Newsletter announcement about the assistant",
+      "initiative": "ai_assistant",
+      "owner": "Noor",
+      "date_text": null,
+      "status": "open",
+      "quote": "Noor: announcement text half written"
+     }
+    ]
+   },
+   "raw_links": {
+    "conditions": [
+     {
+      "waiting": "customer-migration",
+      "first": [
+       "pen-test-new-tenant"
+      ],
+      "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones"
+     },
+     {
+      "waiting": "old-rack-shutdown",
+      "first": [
+       "restore-drill"
+      ],
+      "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once."
+     },
+     {
+      "waiting": "coding-assistant-seats",
+      "first": [
+       "coding-assistant-usage-rules"
+      ],
+      "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)"
+     },
+     {
+      "waiting": "customer-beta-open",
+      "first": [
+       "assistant-dpa"
+      ],
+      "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+     },
+     {
+      "waiting": "assistant-newsletter-announcement",
+      "first": [
+       "assistant-eval-question-set"
+      ],
+      "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok."
+     },
+     {
+      "waiting": "hands-on-dev-training",
+      "first": [
+       "ai-practice-repo"
+      ],
+      "quote": "IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it."
+     },
+     {
+      "waiting": "cloud-admin-audit-logging",
+      "first": [],
+      "quote": "Rui: admin logging slips to fri 21st (waiting on SIEM access)"
+     }
+    ]
+   },
+   "problems": [
+    "Condition could not be checked: \"IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it.\"",
+    "'Audit logging for cloud admin accounts' waits for something that is not on the board: \"Rui: admin logging slips to fri 21st (waiting on SIEM access)\""
+   ],
+   "board": {
+    "pen-test-new-tenant": {
+     "key": "pen-test-new-tenant",
+     "title": "External pen test on new tenant environment",
+     "initiative": "cloud_move",
+     "owner": "Hanne Dijkstra",
+     "due": "2027-05-25",
+     "moved_from": "2027-05-14",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-201",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "HD: external pen test on the new tenant env - vendor booked, sign-off expected fri 14th. Hanne owns"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-201 Pentest - new tenant environment (external vendor) | assignee: Hanne Dijkstra | due: 2027-05-14 | status: In progress | comment by Hanne Dijkstra: vendor has creds, kickoff done"
+      },
+      {
+       "meeting": "Email from Hanne Dijkstra",
+       "date": "2027-05-12",
+       "quote": "Their lead is out sick, so the penetration test wraps up later: signed report now tue 25th, not this friday."
+      },
+      {
+       "meeting": "# friday wrap",
+       "date": "2027-05-14",
+       "quote": "Hanne: testers back at it since this morning, report date 25th holds"
+      }
+     ]
+    },
+    "customer-migration": {
+     "key": "customer-migration",
+     "title": "Move customers to new cloud tenant",
+     "initiative": "cloud_move",
+     "owner": "Yusuf Aydin",
+     "due": "2027-05-20",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "pen-test-new-tenant"
+       ],
+       "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones"
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "Yusuf takes wave 1 - first batch of customers goes over thu 20th"
+      },
+      {
+       "meeting": "# friday wrap",
+       "date": "2027-05-14",
+       "quote": "Yusuf: W1 migration still on for the 20th, runbook reviewed"
+      }
+     ]
+    },
+    "restore-drill": {
+     "key": "restore-drill",
+     "title": "Restore-from-backup drill to clean environment",
+     "initiative": "cloud_move",
+     "owner": "Rui Castellano",
+     "due": "2027-05-07",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "NX-202",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Rui will do the restore-from-backup drill this week (cloud snapshots -> clean env)"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-202 Backup restore drill, cloud snapshots | assignee: Rui Castellano | due: 2027-05-07 | status: Done | comment by Rui Castellano: worked 2nd try. 3h40 end to end. writeup in wiki"
+      }
+     ]
+    },
+    "old-rack-shutdown": {
+     "key": "old-rack-shutdown",
+     "title": "Shut down old Frankfurt rack",
+     "initiative": "cloud_move",
+     "owner": "Rui Castellano",
+     "due": "2027-06-04",
+     "moved_from": "2027-05-28",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "restore-drill"
+       ],
+       "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once.",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "old rack in the Frankfurt hall: we do NOT pull the plug before a restore has actually worked once. who/when for shutdown = later"
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "Rui: switch off the old Frankfurt rack fri 28th, contract ends anyway"
+      },
+      {
+       "meeting": "# friday wrap",
+       "date": "2027-05-14",
+       "quote": "Rui: rack shutdown moves to fri 4 June, hosting gave us an extra week free"
+      }
+     ]
+    },
+    "coding-assistant-usage-rules": {
+     "key": "coding-assistant-usage-rules",
+     "title": "Usage rules for coding assistant",
+     "initiative": "ai_engineering",
+     "owner": "Ines Moreau",
+     "due": "2027-05-21",
+     "moved_from": "2027-05-11",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-209",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Ines drafting usage rules for the coding assistant, aim tue 11th"
+      },
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "IM: AI usage policy still on track for tue"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-209 Coding assistant usage policy | assignee: Ines Moreau | due: 2027-05-11 | status: In progress | comment by Ines Moreau: draft 1 out to Clara for comments"
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "Ines: policy draft needs works council input, wont make tomorrow. new date fri 21st"
+      },
+      {
+       "meeting": "# friday wrap",
+       "date": "2027-05-14",
+       "quote": "Ines: usage rules now with works council, still fri 21st"
+      }
+     ]
+    },
+    "coding-assistant-seats": {
+     "key": "coding-assistant-seats",
+     "title": "Hand out coding assistant seats",
+     "initiative": "ai_engineering",
+     "owner": "Gregor Lindt",
+     "due": "2027-05-17",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "coding-assistant-usage-rules"
+       ],
+       "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)",
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)"
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "GL: coding tool seats for all devs, mon 17th."
+      },
+      {
+       "meeting": "# friday wrap",
+       "date": "2027-05-14",
+       "quote": "Gregor: licences went out thu 13th, procurement was faster than expected. all devs have access"
+      }
+     ]
+    },
+    "assistant-dpa": {
+     "key": "assistant-dpa",
+     "title": "Updated data processing addendum for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Clara Nyberg",
+     "due": "2027-05-13",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "NX-211",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Clara: updated data processing addendum for the assistant, legal countersign thu 13th"
+      },
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-211 DPA addendum for assistant - legal countersignature | assignee: Clara Nyberg | due: 2027-05-13 | status: In progress"
+      },
+      {
+       "meeting": "# friday wrap",
+       "date": "2027-05-14",
+       "quote": "Clara: addendum countersigned yesterday, done. champagne"
+      }
+     ]
+    },
+    "assistant-eval-question-set": {
+     "key": "assistant-eval-question-set",
+     "title": "Golden question set and eval for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Pavel Sorin",
+     "due": "2027-05-12",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "NX-212",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+       "date": "2027-05-03",
+       "quote": "Pavel - golden question set / eval for the assistant, mid next wk, will confirm"
+      },
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Pavel - can you commit to wed 12th for the golden Qs + scoring run?"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-212 Eval golden set + scoring run | assignee: Pavel Sorin | due: 2027-05-12 | status: In progress | comment by Pavel Sorin: 140 of 200 questions written"
+      },
+      {
+       "meeting": "# friday wrap",
+       "date": "2027-05-14",
+       "quote": "PS: eval run finished wed, scores green"
+      }
+     ]
+    },
+    "customer-beta-open": {
+     "key": "customer-beta-open",
+     "title": "Open customer beta of the assistant",
+     "initiative": "ai_assistant",
+     "owner": "Noor Haddad",
+     "due": "2027-05-24",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "assistant-dpa"
+       ],
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned.",
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Clara, just so we're all aligned: the customer beta of the assistant stays shut until your DPA addendum is countersigned."
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "beta opens to customers mon 24th (Noor)"
+      },
+      {
+       "meeting": "# friday wrap",
+       "date": "2027-05-14",
+       "quote": "Noor: beta date unchanged, mon 24th"
+      }
+     ]
+    },
+    "assistant-newsletter-announcement": {
+     "key": "assistant-newsletter-announcement",
+     "title": "Newsletter announcement about the assistant",
+     "initiative": "ai_assistant",
+     "owner": "Noor Haddad",
+     "due": "2027-05-27",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "assistant-eval-question-set"
+       ],
+       "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok.",
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "Email from Noor Haddad",
+       "date": "2027-05-04",
+       "quote": "Also no newsletter announcement about the assistant before the eval scores are in and look ok."
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "newsletter piece announcing it: Noor, goes out thu 27th"
+      },
+      {
+       "meeting": "# friday wrap",
+       "date": "2027-05-14",
+       "quote": "Noor: announcement text half written"
+      }
+     ]
+    },
+    "ai-practice-repo": {
+     "key": "ai-practice-repo",
+     "title": "Practice repo with fake data for engineers",
+     "initiative": "ai_engineering",
+     "owner": "Gregor Lindt",
+     "due": "2027-05-07",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": "NX-207",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "GL: practice repo w/ fake data for people to play in - ready by fri 7th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-207 Sandbox repository with synthetic data | assignee: Gregor Lindt | due: 2027-05-07 | status: Done"
+      }
+     ]
+    },
+    "hands-on-dev-training": {
+     "key": "hands-on-dev-training",
+     "title": "Hands-on AI training for developers",
+     "initiative": "ai_engineering",
+     "owner": "Ines Moreau",
+     "due": "2027-05-19",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "open",
+     "ticket": null,
+     "conditions": [
+      {
+       "first": [
+        "ai-practice-repo"
+       ],
+       "quote": "IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it. no date yet",
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "IM: hands-on training for devs is great BUT only once the sandbox repo exists, otherwise they paste prod code into it."
+      },
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "dev training session wed 19th, Ines runs it, room 3"
+      },
+      {
+       "meeting": "# friday wrap",
+       "date": "2027-05-14",
+       "quote": "IM: training wed 19th, 34 signed up"
+      }
+     ]
+    },
+    "cloud-admin-audit-logging": {
+     "key": "cloud-admin-audit-logging",
+     "title": "Audit logging for cloud admin accounts",
+     "initiative": "cloud_move",
+     "owner": "Rui Castellano",
+     "due": "2027-05-21",
+     "moved_from": "2027-05-18",
+     "date_unclear": false,
+     "status": "open",
+     "ticket": "NX-214",
+     "conditions": [
+      {
+       "first": [],
+       "quote": "Rui: admin logging slips to fri 21st (waiting on SIEM access)",
+       "meeting": "# friday wrap",
+       "date": "2027-05-14"
+      }
+     ],
+     "proof": [
+      {
+       "meeting": "# AI for engineers - catch up (wed 5th)\n\nGregor Lindt",
+       "date": "2027-05-05",
+       "quote": "RC: audit logging for cloud admin accounts, he takes it, target tue 18th"
+      },
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-214 Admin audit logging (cloud accounts) | assignee: Rui Castellano | due: 2027-05-18 | status: To do"
+      },
+      {
+       "meeting": "# friday wrap",
+       "date": "2027-05-14",
+       "quote": "Rui: admin logging slips to fri 21st (waiting on SIEM access)"
+      }
+     ]
+    },
+    "usage-analytics-dashboard": {
+     "key": "usage-analytics-dashboard",
+     "title": "Usage analytics dashboard for assistant",
+     "initiative": "ai_assistant",
+     "owner": "Noor Haddad",
+     "due": "2027-05-21",
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "dropped",
+     "ticket": "NX-215",
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "Jira",
+       "date": "2027-05-07",
+       "quote": "NX-215 Usage analytics dashboard for assistant | assignee: Noor Haddad | due: 2027-05-21 | status: Cancelled | comment by Noor Haddad: killing this, the vendor console already shows it"
+      }
+     ]
+    },
+    "coding-seats-procurement": {
+     "key": "coding-seats-procurement",
+     "title": "Sort coding assistant seats with procurement",
+     "initiative": "ai_engineering",
+     "owner": "Gregor Lindt",
+     "due": null,
+     "moved_from": null,
+     "date_unclear": false,
+     "status": "done",
+     "ticket": null,
+     "conditions": [],
+     "proof": [
+      {
+       "meeting": "# planning mon 10th\nAnika",
+       "date": "2027-05-10",
+       "quote": "Gregor to sort w/ procurement"
+      },
+      {
+       "meeting": "# friday wrap",
+       "date": "2027-05-14",
+       "quote": "Gregor: licences went out thu 13th, procurement was faster than expected. all devs have access"
+      }
+     ]
+    }
+   },
+   "loose": [],
+   "pushed": [
+    {
+     "kind": "wrong_order",
+     "waits": "customer-migration",
+     "first": "pen-test-new-tenant",
+     "gap_days": 5,
+     "decide_by": "2027-05-18",
+     "rule_quote": {
+      "key": "pen-test-new-tenant",
+      "quote": "Anika, loud and clear: not one customer gets moved over until the pentest is signed off. no exceptions, not even the friendly ones",
+      "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+      "date": "2027-05-03"
+     },
+     "change_quote": {
+      "meeting": "# friday wrap",
+      "date": "2027-05-14",
+      "quote": "Hanne: testers back at it since this morning, report date 25th holds"
+     }
+    },
+    {
+     "kind": "done_early",
+     "waits": "coding-assistant-seats",
+     "first": "coding-assistant-usage-rules",
+     "gap_days": 4,
+     "decide_by": "2027-05-14",
+     "rule_quote": {
+      "key": "coding-assistant-usage-rules",
+      "quote": "and pls: nobody hands out seats for that thing before those rules are published (Anika + Clara agree)",
+      "meeting": "# Leads sync - mon 3rd May\n\nthere: Anika Vogel",
+      "date": "2027-05-03"
+     },
+     "change_quote": {
+      "meeting": "# friday wrap",
+      "date": "2027-05-14",
+      "quote": "Ines: usage rules now with works council, still fri 21st"
+     }
+    }
+   ],
+   "watch": [],
+   "initiatives": {
+    "cloud_move": "blocked",
+    "ai_assistant": "on track",
+    "ai_engineering": "blocked"
+   }
+  }
+ ]
+}

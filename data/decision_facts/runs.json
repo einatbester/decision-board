@@ -1,0 +1,1076 @@
+[
+ {
+  "run": 1,
+  "case": "e1",
+  "answer": {
+   "finishes": [
+    {
+     "step": "sso-setup",
+     "possible": true,
+     "date_text": "fri 17th",
+     "cost_text": "4k",
+     "answer_by_text": "Thu 9/9",
+     "quote": "I can pull it in to fri 17th if we bring the contractor back, that's 4k on top and I need your yes by Thu 9/9 or he takes another gig."
+    }
+   ],
+   "promises": [
+    {
+     "task": "portal-launch",
+     "exists": true,
+     "date_text": "20 Sept",
+     "who_text": "we",
+     "cost_text": "2.500 euros",
+     "quote": "I checked the order form: we committed in writing that the portal is live on 20 Sept, and there's a 2.500 euros credit to them if we miss it."
+    }
+   ],
+   "expects": [
+    {
+     "task": "portal-launch",
+     "quote": "Their team already booked user training for Tue 21 Sept, Julia Brandt told me on the phone."
+    }
+   ]
+  },
+  "wrong": {
+   "finish sso-setup": {
+    "got": null,
+    "expected": [
+     true,
+     "2027-09-17",
+     4000,
+     "2027-09-09"
+    ]
+   },
+   "promise": {
+    "got": null,
+    "expected": [
+     true,
+     "2027-09-20",
+     2500
+    ]
+   }
+  },
+  "for_a_person": [
+   "The new finish date is not clear: \"I can pull it in to fri 17th if we bring the contractor back, that's 4k on top and I need your yes by Thu 9/9 or he takes another gig.\"",
+   "The promised date is not clear: \"I checked the order form: we committed in writing that the portal is live on 20 Sept, and there's a 2.500 euros credit to them if we miss it.\""
+  ]
+ },
+ {
+  "run": 1,
+  "case": "e2",
+  "answer": {
+   "finishes": [
+    {
+     "step": "data-cleanup",
+     "possible": false,
+     "date_text": null,
+     "cost_text": null,
+     "answer_by_text": null,
+     "quote": "JW: data cleanup cant be done before 9 April, two people out, no way to compress it. Not a money issue."
+    },
+    {
+     "step": "bank-interface",
+     "possible": true,
+     "date_text": "Fri 26 March",
+     "cost_text": "EUR 1,200",
+     "answer_by_text": "Monday 15 March",
+     "quote": "They can give us a test slot so the interface test is done by Fri 26 March."
+    }
+   ],
+   "promises": [],
+   "expects": []
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 1,
+  "case": "e3",
+  "answer": {
+   "finishes": [],
+   "promises": [],
+   "expects": []
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 1,
+  "case": "e4",
+  "answer": {
+   "finishes": [
+    {
+     "step": "pen-test",
+     "possible": true,
+     "date_text": "13/10",
+     "cost_text": "EUR 7,200",
+     "answer_by_text": "tomorrow",
+     "quote": "L. - correction from the vendor this morning: it's EUR 7,200 not 5,500, they forgot the retest."
+    }
+   ],
+   "promises": [
+    {
+     "task": "audit-pack",
+     "exists": false,
+     "date_text": null,
+     "who_text": null,
+     "cost_text": null,
+     "quote": "we never gave them a date for the evidence pack. Nothing promised, no penalty."
+    }
+   ],
+   "expects": []
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 1,
+  "case": "e5",
+  "answer": {
+   "finishes": [
+    {
+     "step": "venue-contract",
+     "possible": true,
+     "date_text": "Tue 22/6",
+     "cost_text": null,
+     "answer_by_text": null,
+     "quote": "Venue contract will be signed on Tue 22/6 instead of the 28th."
+    },
+    {
+     "step": "agenda",
+     "possible": true,
+     "date_text": "Fri 18th",
+     "cost_text": "Costs nothing",
+     "answer_by_text": "end of day Thursday 17 June",
+     "quote": "MT: agenda - if I drop the second panel I can have it by Fri 18th. Costs nothing. Carla to decide by end of day Thursday 17 June."
+    }
+   ],
+   "promises": [
+    {
+     "task": "event-invites",
+     "exists": true,
+     "date_text": "the 21st",
+     "who_text": "the partners",
+     "cost_text": null,
+     "quote": "FYI the partners have already been told invitations arrive on the 21st, several are holding their calendars and waiting for it."
+    }
+   ],
+   "expects": [
+    {
+     "task": "event-invites",
+     "quote": "FYI the partners have already been told invitations arrive on the 21st, several are holding their calendars and waiting for it."
+    }
+   ]
+  },
+  "wrong": {
+   "finish agenda": {
+    "got": [
+     true,
+     "2027-06-18",
+     null,
+     "2027-06-17"
+    ],
+    "expected": [
+     true,
+     "2027-06-18",
+     0,
+     "2027-06-17"
+    ]
+   },
+   "promise": {
+    "got": [
+     true,
+     "2027-06-21",
+     null
+    ],
+    "expected": null
+   }
+  },
+  "for_a_person": []
+ },
+ {
+  "run": 1,
+  "case": "e6",
+  "answer": {
+   "finishes": [
+    {
+     "step": "security-review",
+     "possible": false,
+     "date_text": null,
+     "cost_text": null,
+     "answer_by_text": null,
+     "quote": "The 19th is the earliest, full stop."
+    }
+   ],
+   "promises": [
+    {
+     "task": "app-release",
+     "exists": true,
+     "date_text": "Mon 15 November",
+     "who_text": null,
+     "cost_text": "four thousand euros",
+     "quote": "Nina, on Ferro: the signed SOW says the update is delivered by Mon 15 November. Penalty is four thousand euros if later."
+    }
+   ],
+   "expects": [
+    {
+     "task": "app-release",
+     "quote": "Their drivers are scheduled for the walkthrough on 16 Nov, ops manager Rita Alves confirmed the room."
+    }
+   ]
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 1,
+  "case": "e7",
+  "answer": {
+   "finishes": [
+    {
+     "step": "cost-model",
+     "possible": true,
+     "date_text": "Wed 17 Feb",
+     "cost_text": null,
+     "answer_by_text": "Fri 12th",
+     "quote": "Confirmed, cost model will be with you Wed 17 Feb."
+    }
+   ],
+   "promises": [
+    {
+     "task": "price-list",
+     "exists": false,
+     "date_text": null,
+     "who_text": null,
+     "cost_text": null,
+     "quote": "LC: checked the reseller agreements, there is no date in any of them and we have not promised one to anybody."
+    }
+   ],
+   "expects": []
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 1,
+  "case": "e8",
+  "answer": {
+   "finishes": [
+    {
+     "step": "motor-delivery",
+     "possible": true,
+     "date_text": "Wed 1 Sept",
+     "cost_text": "Extra EUR 3,000",
+     "answer_by_text": "Fri 27/8",
+     "quote": "supplier can air freight the motor so it lands Wed 1 Sept. Extra EUR 3,000, they need a yes by Fri 27/8."
+    },
+    {
+     "step": "safety-cert",
+     "possible": false,
+     "date_text": null,
+     "cost_text": null,
+     "answer_by_text": null,
+     "quote": "S., inspector can't come earlier than planned for line 2, I asked twice."
+    }
+   ],
+   "promises": [
+    {
+     "task": "line-restart",
+     "exists": true,
+     "date_text": "8 Sept",
+     "who_text": "Molkerei Sudfeld",
+     "cost_text": "EUR 12k",
+     "quote": "We promised Molkerei Sudfeld in the supply agreement first pallets from line 2 on 8 Sept. Penalty EUR 12k."
+    }
+   ],
+   "expects": [
+    {
+     "task": "line-restart",
+     "quote": "They have trucks booked for that morning."
+    }
+   ]
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 1,
+  "case": "e9",
+  "answer": {
+   "finishes": [
+    {
+     "step": "translations",
+     "possible": true,
+     "date_text": "Friday 23 April",
+     "cost_text": "EUR 2,750 all in",
+     "answer_by_text": "Mon 19th",
+     "quote": "agency can turn the translations round by Friday 23 April for a rush surcharge."
+    }
+   ],
+   "promises": [
+    {
+     "task": "training-rollout",
+     "exists": false,
+     "date_text": null,
+     "who_text": null,
+     "cost_text": null,
+     "quote": "GO: no external commitment on the 30 April date, its an internal target only. Nothing promised to any customer or the regulator."
+    }
+   ],
+   "expects": [
+    {
+     "task": "training-rollout",
+     "quote": "GO also said site managers have already planned shift cover for training in the first week of May, they expect the modules to be open."
+    }
+   ]
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 1,
+  "case": "e10",
+  "answer": {
+   "finishes": [
+    {
+     "step": "test-env",
+     "possible": true,
+     "date_text": "tue 7/12",
+     "cost_text": "1.800 euros",
+     "answer_by_text": "end of day Thursday 2 December",
+     "quote": "Y. confirmed with infra: test env ready tue 7/12, not the 6th. Cross charge is 1.800 euros. Need your go by end of day Thursday 2 December."
+    }
+   ],
+   "promises": [
+    {
+     "task": "data-migration",
+     "exists": true,
+     "date_text": "Tue 14 Dec",
+     "who_text": "Holm",
+     "cost_text": null,
+     "quote": "Holm has a written commitment from us: migration done by Tue 14 Dec."
+    }
+   ],
+   "expects": [
+    {
+     "task": "data-migration",
+     "quote": "Their claims team is planning to start working in the new system on the 15th."
+    }
+   ]
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 2,
+  "case": "e1",
+  "answer": {
+   "finishes": [
+    {
+     "step": "sso-setup",
+     "possible": true,
+     "date_text": "fri 17th",
+     "cost_text": "4k",
+     "answer_by_text": "Thu 9/9",
+     "quote": "SSO is slipping, I know. I can pull it in to fri 17th if we bring the contractor back,"
+    }
+   ],
+   "promises": [
+    {
+     "task": "portal-launch",
+     "exists": true,
+     "date_text": "20 Sept",
+     "who_text": "we",
+     "cost_text": "2.500 euros",
+     "quote": "I checked the order form: we committed in writing that the portal is live on 20 Sept,"
+    }
+   ],
+   "expects": [
+    {
+     "task": "portal-launch",
+     "quote": "Their team already booked user training for Tue 21 Sept, Julia Brandt told me on the phone."
+    }
+   ]
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 2,
+  "case": "e2",
+  "answer": {
+   "finishes": [
+    {
+     "step": "data-cleanup",
+     "possible": false,
+     "date_text": null,
+     "cost_text": null,
+     "answer_by_text": null,
+     "quote": "JW: data cleanup cant be done before 9 April, two people out, no way to compress it. Not a money issue."
+    },
+    {
+     "step": "bank-interface",
+     "possible": true,
+     "date_text": "Fri 26 March",
+     "cost_text": "EUR 1,200",
+     "answer_by_text": "end of day Monday 15 March",
+     "quote": "They can give us a test slot so the interface test is done by Fri 26 March."
+    }
+   ],
+   "promises": [],
+   "expects": []
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 2,
+  "case": "e3",
+  "answer": {
+   "finishes": [],
+   "promises": [],
+   "expects": []
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 2,
+  "case": "e4",
+  "answer": {
+   "finishes": [
+    {
+     "step": "pen-test",
+     "possible": true,
+     "date_text": "Wed 13 Oct",
+     "cost_text": "EUR 7,200",
+     "answer_by_text": "Wed 6th",
+     "quote": "L. - correction from the vendor this morning: it's EUR 7,200 not 5,500, they forgot the retest."
+    }
+   ],
+   "promises": [
+    {
+     "task": "audit-pack",
+     "exists": false,
+     "date_text": null,
+     "who_text": null,
+     "cost_text": null,
+     "quote": "Nothing promised, no penalty."
+    }
+   ],
+   "expects": []
+  },
+  "wrong": {
+   "finish pen-test": {
+    "got": null,
+    "expected": [
+     true,
+     "2027-10-13",
+     7200,
+     "2027-10-06"
+    ]
+   }
+  },
+  "for_a_person": [
+   "The new finish date is not clear: \"L. - correction from the vendor this morning: it's EUR 7,200 not 5,500, they forgot the retest.\""
+  ]
+ },
+ {
+  "run": 2,
+  "case": "e5",
+  "answer": {
+   "finishes": [
+    {
+     "step": "venue-contract",
+     "possible": true,
+     "date_text": "Tue 22/6",
+     "cost_text": null,
+     "answer_by_text": null,
+     "quote": "Venue contract will be signed on Tue 22/6 instead of the 28th."
+    },
+    {
+     "step": "agenda",
+     "possible": true,
+     "date_text": "Fri 18th",
+     "cost_text": null,
+     "answer_by_text": "Thursday 17 June",
+     "quote": "MT: agenda - if I drop the second panel I can have it by Fri 18th. Costs nothing. Carla to decide by end of day Thursday 17 June."
+    }
+   ],
+   "promises": [
+    {
+     "task": "event-invites",
+     "exists": true,
+     "date_text": "the 21st",
+     "who_text": "the partners",
+     "cost_text": null,
+     "quote": "FYI the partners have already been told invitations arrive on the 21st, several are holding their calendars and waiting for it."
+    }
+   ],
+   "expects": [
+    {
+     "task": "event-invites",
+     "quote": "FYI the partners have already been told invitations arrive on the 21st, several are holding their calendars and waiting for it."
+    }
+   ]
+  },
+  "wrong": {
+   "finish agenda": {
+    "got": [
+     true,
+     "2027-06-18",
+     null,
+     "2027-06-17"
+    ],
+    "expected": [
+     true,
+     "2027-06-18",
+     0,
+     "2027-06-17"
+    ]
+   },
+   "promise": {
+    "got": [
+     true,
+     "2027-06-21",
+     null
+    ],
+    "expected": null
+   }
+  },
+  "for_a_person": []
+ },
+ {
+  "run": 2,
+  "case": "e6",
+  "answer": {
+   "finishes": [
+    {
+     "step": "security-review",
+     "possible": false,
+     "date_text": null,
+     "cost_text": null,
+     "answer_by_text": null,
+     "quote": "The 19th is the earliest, full stop. No amount of money changes it."
+    }
+   ],
+   "promises": [
+    {
+     "task": "app-release",
+     "exists": true,
+     "date_text": "Mon 15 November",
+     "who_text": "Ferro",
+     "cost_text": "four thousand euros",
+     "quote": "Nina, on Ferro: the signed SOW says the update is delivered by Mon 15 November. Penalty is four thousand euros if later."
+    }
+   ],
+   "expects": [
+    {
+     "task": "app-release",
+     "quote": "Their drivers are scheduled for the walkthrough on 16 Nov, ops manager Rita Alves confirmed the room."
+    }
+   ]
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 2,
+  "case": "e7",
+  "answer": {
+   "finishes": [
+    {
+     "step": "cost-model",
+     "possible": true,
+     "date_text": "Wed 17 Feb",
+     "cost_text": null,
+     "answer_by_text": "Fri 12th",
+     "quote": "Confirmed, cost model will be with you Wed 17 Feb."
+    }
+   ],
+   "promises": [
+    {
+     "task": "price-list",
+     "exists": false,
+     "date_text": null,
+     "who_text": null,
+     "cost_text": null,
+     "quote": "LC: checked the reseller agreements, there is no date in any of them and we have not promised one to anybody."
+    }
+   ],
+   "expects": []
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 2,
+  "case": "e8",
+  "answer": {
+   "finishes": [
+    {
+     "step": "motor-delivery",
+     "possible": true,
+     "date_text": "Wed 1 Sept",
+     "cost_text": "EUR 3,000",
+     "answer_by_text": "Fri 27/8",
+     "quote": "supplier can air freight the motor so it lands Wed 1 Sept. Extra EUR 3,000, they need a yes by Fri 27/8."
+    },
+    {
+     "step": "safety-cert",
+     "possible": false,
+     "date_text": null,
+     "cost_text": null,
+     "answer_by_text": null,
+     "quote": "S., inspector can't come earlier than planned for line 2, I asked twice. 15 Sept it is."
+    }
+   ],
+   "promises": [
+    {
+     "task": "line-restart",
+     "exists": true,
+     "date_text": "8 Sept",
+     "who_text": "Molkerei Sudfeld",
+     "cost_text": "EUR 12k",
+     "quote": "We promised Molkerei Sudfeld in the supply agreement first pallets from line 2 on 8 Sept. Penalty EUR 12k."
+    }
+   ],
+   "expects": [
+    {
+     "task": "line-restart",
+     "quote": "They have trucks booked for that morning."
+    }
+   ]
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 2,
+  "case": "e9",
+  "answer": {
+   "finishes": [
+    {
+     "step": "translations",
+     "possible": true,
+     "date_text": "Friday 23 April",
+     "cost_text": "EUR 2,750",
+     "answer_by_text": "Mon 19th",
+     "quote": "agency can turn the translations round by Friday 23 April for a rush surcharge."
+    }
+   ],
+   "promises": [
+    {
+     "task": "training-rollout",
+     "exists": false,
+     "date_text": null,
+     "who_text": null,
+     "cost_text": null,
+     "quote": "GO: no external commitment on the 30 April date, its an internal target only. Nothing promised to any customer or the regulator."
+    }
+   ],
+   "expects": [
+    {
+     "task": "training-rollout",
+     "quote": "GO also said site managers have already planned shift cover for training in the first week of May, they expect the modules to be open."
+    }
+   ]
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 2,
+  "case": "e10",
+  "answer": {
+   "finishes": [
+    {
+     "step": "test-env",
+     "possible": true,
+     "date_text": "tue 7/12",
+     "cost_text": "1.800 euros",
+     "answer_by_text": "end of day Thursday 2 December",
+     "quote": "Y. confirmed with infra: test env ready tue 7/12, not the 6th. Cross charge is 1.800 euros. Need your go by end of day Thursday 2 December."
+    }
+   ],
+   "promises": [
+    {
+     "task": "data-migration",
+     "exists": true,
+     "date_text": "Tue 14 Dec",
+     "who_text": "Holm",
+     "cost_text": null,
+     "quote": "Holm has a written commitment from us: migration done by Tue 14 Dec."
+    }
+   ],
+   "expects": [
+    {
+     "task": "data-migration",
+     "quote": "Their claims team is planning to start working in the new system on the 15th."
+    }
+   ]
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 3,
+  "case": "e1",
+  "answer": {
+   "finishes": [
+    {
+     "step": "sso-setup",
+     "possible": true,
+     "date_text": "fri 17th",
+     "cost_text": "4k",
+     "answer_by_text": "Thu 9/9",
+     "quote": "I can pull it in to fri 17th if we bring the contractor back, that's 4k on top and I need your yes by Thu 9/9 or he takes another gig."
+    }
+   ],
+   "promises": [
+    {
+     "task": "portal-launch",
+     "exists": true,
+     "date_text": "20 Sept",
+     "who_text": "we",
+     "cost_text": "2.500 euros",
+     "quote": "we committed in writing that the portal is live on 20 Sept, and there's a 2.500 euros credit to them if we miss it."
+    }
+   ],
+   "expects": [
+    {
+     "task": "portal-launch",
+     "quote": "Their team already booked user training for Tue 21 Sept, Julia Brandt told me on the phone."
+    }
+   ]
+  },
+  "wrong": {
+   "finish sso-setup": {
+    "got": null,
+    "expected": [
+     true,
+     "2027-09-17",
+     4000,
+     "2027-09-09"
+    ]
+   },
+   "promise": {
+    "got": null,
+    "expected": [
+     true,
+     "2027-09-20",
+     2500
+    ]
+   }
+  },
+  "for_a_person": [
+   "The new finish date is not clear: \"I can pull it in to fri 17th if we bring the contractor back, that's 4k on top and I need your yes by Thu 9/9 or he takes another gig.\"",
+   "The promised date is not clear: \"we committed in writing that the portal is live on 20 Sept, and there's a 2.500 euros credit to them if we miss it.\""
+  ]
+ },
+ {
+  "run": 3,
+  "case": "e2",
+  "answer": {
+   "finishes": [
+    {
+     "step": "data-cleanup",
+     "possible": false,
+     "date_text": null,
+     "cost_text": null,
+     "answer_by_text": null,
+     "quote": "JW: data cleanup cant be done before 9 April, two people out, no way to compress it. Not a money issue."
+    },
+    {
+     "step": "bank-interface",
+     "possible": true,
+     "date_text": "Fri 26 March",
+     "cost_text": "EUR 1,200",
+     "answer_by_text": "end of day Monday 15 March",
+     "quote": "They can give us a test slot so the interface test is done by Fri 26 March."
+    }
+   ],
+   "promises": [],
+   "expects": []
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 3,
+  "case": "e3",
+  "answer": {
+   "finishes": [],
+   "promises": [],
+   "expects": []
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 3,
+  "case": "e4",
+  "answer": {
+   "finishes": [
+    {
+     "step": "pen-test",
+     "possible": true,
+     "date_text": "13/10",
+     "cost_text": "EUR 7,200",
+     "answer_by_text": "tomorrow",
+     "quote": "Date (13/10) and the go by tomorrow stay the same."
+    }
+   ],
+   "promises": [
+    {
+     "task": "audit-pack",
+     "exists": false,
+     "date_text": null,
+     "who_text": null,
+     "cost_text": null,
+     "quote": "Nothing promised, no penalty."
+    }
+   ],
+   "expects": []
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 3,
+  "case": "e5",
+  "answer": {
+   "finishes": [
+    {
+     "step": "venue-contract",
+     "possible": true,
+     "date_text": "Tue 22/6",
+     "cost_text": null,
+     "answer_by_text": null,
+     "quote": "good news, legal moved us up without any fee. Venue contract will be signed on Tue 22/6 instead of the 28th. Nothing needed from you."
+    },
+    {
+     "step": "agenda",
+     "possible": true,
+     "date_text": "Fri 18th",
+     "cost_text": null,
+     "answer_by_text": "end of day Thursday 17 June",
+     "quote": "MT: agenda - if I drop the second panel I can have it by Fri 18th. Costs nothing. Carla to decide by end of day Thursday 17 June."
+    }
+   ],
+   "promises": [
+    {
+     "task": "event-invites",
+     "exists": true,
+     "date_text": "the 21st",
+     "who_text": "the partners",
+     "cost_text": null,
+     "quote": "FYI the partners have already been told invitations arrive on the 21st, several are holding their calendars and waiting for it."
+    }
+   ],
+   "expects": [
+    {
+     "task": "event-invites",
+     "quote": "FYI the partners have already been told invitations arrive on the 21st, several are holding their calendars and waiting for it."
+    }
+   ]
+  },
+  "wrong": {
+   "finish agenda": {
+    "got": [
+     true,
+     "2027-06-18",
+     null,
+     "2027-06-17"
+    ],
+    "expected": [
+     true,
+     "2027-06-18",
+     0,
+     "2027-06-17"
+    ]
+   },
+   "promise": {
+    "got": [
+     true,
+     "2027-06-21",
+     null
+    ],
+    "expected": null
+   }
+  },
+  "for_a_person": []
+ },
+ {
+  "run": 3,
+  "case": "e6",
+  "answer": {
+   "finishes": [
+    {
+     "step": "security-review",
+     "possible": false,
+     "date_text": null,
+     "cost_text": null,
+     "answer_by_text": null,
+     "quote": "The 19th is the earliest, full stop. No amount of money changes it."
+    }
+   ],
+   "promises": [
+    {
+     "task": "app-release",
+     "exists": true,
+     "date_text": "Mon 15 November",
+     "who_text": "Ferro",
+     "cost_text": "four thousand euros",
+     "quote": "Nina, on Ferro: the signed SOW says the update is delivered by Mon 15 November. Penalty is four thousand euros if later."
+    }
+   ],
+   "expects": [
+    {
+     "task": "app-release",
+     "quote": "Their drivers are scheduled for the walkthrough on 16 Nov, ops manager Rita Alves confirmed the room."
+    }
+   ]
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 3,
+  "case": "e7",
+  "answer": {
+   "finishes": [
+    {
+     "step": "cost-model",
+     "possible": true,
+     "date_text": "Wed 17 Feb",
+     "cost_text": null,
+     "answer_by_text": "Fri 12th",
+     "quote": "Confirmed, cost model will be with you Wed 17 Feb."
+    }
+   ],
+   "promises": [
+    {
+     "task": "price-list",
+     "exists": false,
+     "date_text": null,
+     "who_text": null,
+     "cost_text": null,
+     "quote": "LC: checked the reseller agreements, there is no date in any of them and we have not promised one to anybody."
+    }
+   ],
+   "expects": []
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 3,
+  "case": "e8",
+  "answer": {
+   "finishes": [
+    {
+     "step": "motor-delivery",
+     "possible": true,
+     "date_text": "Wed 1 Sept",
+     "cost_text": "EUR 3,000",
+     "answer_by_text": "Fri 27/8",
+     "quote": "supplier can air freight the motor so it lands Wed 1 Sept. Extra EUR 3,000, they need a yes by Fri 27/8."
+    },
+    {
+     "step": "safety-cert",
+     "possible": false,
+     "date_text": null,
+     "cost_text": null,
+     "answer_by_text": null,
+     "quote": "S., inspector can't come earlier than planned for line 2, I asked twice."
+    }
+   ],
+   "promises": [
+    {
+     "task": "line-restart",
+     "exists": true,
+     "date_text": "8 Sept",
+     "who_text": "Molkerei Sudfeld",
+     "cost_text": "EUR 12k",
+     "quote": "We promised Molkerei Sudfeld in the supply agreement first pallets from line 2 on 8 Sept. Penalty EUR 12k."
+    }
+   ],
+   "expects": [
+    {
+     "task": "line-restart",
+     "quote": "They have trucks booked for that morning."
+    }
+   ]
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 3,
+  "case": "e9",
+  "answer": {
+   "finishes": [
+    {
+     "step": "translations",
+     "possible": true,
+     "date_text": "Friday 23 April",
+     "cost_text": "EUR 2,750 all in",
+     "answer_by_text": "Mon 19th",
+     "quote": "agency can turn the translations round by Friday 23 April for a rush surcharge."
+    }
+   ],
+   "promises": [
+    {
+     "task": "training-rollout",
+     "exists": false,
+     "date_text": null,
+     "who_text": null,
+     "cost_text": null,
+     "quote": "GO: no external commitment on the 30 April date, its an internal target only. Nothing promised to any customer or the regulator."
+    }
+   ],
+   "expects": [
+    {
+     "task": "training-rollout",
+     "quote": "GO also said site managers have already planned shift cover for training in the first week of May, they expect the modules to be open."
+    }
+   ]
+  },
+  "wrong": {},
+  "for_a_person": []
+ },
+ {
+  "run": 3,
+  "case": "e10",
+  "answer": {
+   "finishes": [
+    {
+     "step": "test-env",
+     "possible": true,
+     "date_text": "tue 7/12",
+     "cost_text": "1.800 euros",
+     "answer_by_text": "end of day Thursday 2 December",
+     "quote": "Y. confirmed with infra: test env ready tue 7/12, not the 6th. Cross charge is 1.800 euros. Need your go by end of day Thursday 2 December."
+    }
+   ],
+   "promises": [
+    {
+     "task": "data-migration",
+     "exists": true,
+     "date_text": "Tue 14 Dec",
+     "who_text": "Holm",
+     "cost_text": null,
+     "quote": "Holm has a written commitment from us: migration done by Tue 14 Dec."
+    }
+   ],
+   "expects": [
+    {
+     "task": "data-migration",
+     "quote": "Their claims team is planning to start working in the new system on the 15th."
+    }
+   ]
+  },
+  "wrong": {},
+  "for_a_person": []
+ }
+]
